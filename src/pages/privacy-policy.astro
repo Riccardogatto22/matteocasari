@@ -1,0 +1,28 @@
+---
+import Base from "../layouts/Base.astro";
+import { site } from "../data/site";
+const crumbs = [{ name: "Privacy policy", path: "/privacy-policy/" }];
+---
+
+<Base title="Privacy policy | Arch. Matteo Casari" description="Informativa sul trattamento dei dati personali raccolti tramite il sito dello studio di architettura Matteo Casari, ai sensi del Regolamento UE 2016/679 (GDPR)." crumbs={crumbs}>
+  <section class="container-site max-w-4xl py-10 md:py-14">
+    <h1 class="text-h1">Privacy policy</h1>
+    <div class="prose-mc mt-8">
+      <p>Informativa ai sensi degli artt. 13 e 14 del Regolamento (UE) 2016/679 (GDPR) per chi visita questo sito e contatta lo studio tramite il modulo, l’email o il telefono.</p>
+      <h2>Titolare del trattamento</h2>
+      <p>Arch. Matteo Casari, {site.address.street}, {site.address.postalCode} {site.address.city} ({site.address.province}), P. IVA {site.piva}. Email: <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
+      <h2>Dati trattati e finalità</h2>
+      <ul>
+        <li><strong>Dati inviati volontariamente</strong> (nome, email, telefono, Comune, contenuto del messaggio): usati solo per rispondere alla richiesta e, se richiesto, per formulare una proposta professionale. Base giuridica: misure precontrattuali e consenso (art. 6.1 b e a GDPR).</li>
+        <li><strong>Dati di navigazione</strong> (indirizzo IP, browser, pagine visitate) raccolti dai sistemi tecnici del sito per garantirne sicurezza e funzionamento. Base giuridica: legittimo interesse (art. 6.1 f GDPR).</li>
+      </ul>
+      <h2>Conservazione</h2>
+      <p>I dati delle richieste sono conservati per il tempo necessario a gestire il rapporto e, in caso di incarico, per i termini previsti dalla normativa civilistica e fiscale.</p>
+      <h2>Destinatari</h2>
+      <p>I dati non sono diffusi. Possono essere trattati da fornitori tecnici che agiscono come responsabili del trattamento (hosting del sito e gestione dei moduli, posta elettronica), all’interno dell’Unione europea o con garanzie adeguate.</p>
+      <h2>Diritti dell’interessato</h2>
+      <p>Puoi chiedere in ogni momento accesso, rettifica, cancellazione, limitazione, portabilità dei dati e opporti al trattamento scrivendo a <a href={`mailto:${site.email}`}>{site.email}</a>. Hai diritto di proporre reclamo al Garante per la protezione dei dati personali.</p>
+      <p class="text-sm text-stone">Ultimo aggiornamento: ottobre 2026. Testo da verificare con il titolare prima della pubblicazione.</p>
+    </div>
+  </section>
+</Base>

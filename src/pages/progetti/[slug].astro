@@ -1,0 +1,113 @@
+---
+import Base from "../../layouts/Base.astro";
+import PageHero from "../../components/PageHero.astro";
+import Img from "../../components/Img.astro";
+import Video from "../../components/Video.astro";
+import ProjectCard from "../../components/ProjectCard.astro";
+import { progetti, type Progetto } from "../../data/progetti";
+import { servizio } from "../../data/servizi";
+import { md, plain } from "../../lib/md";
+import { abs, imageObject, PERSON, videoObject } from "../../lib/schema";
+import { media } from "../../lib/media";
+
+export function getStaticPaths() {
+  return progetti.map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+const { p } = Astro.props as { p: Progetto };
+const path = Astro.url.pathname;
+const crumbs = [{ name: "Progetti", path: "/progetti/" }, { name: p.name, path }];
+const VISIBILI = 12;
+const primo = p.gallery.slice(0, VISIBILI);
+const altre = p.gallery.slice(VISIBILI);
+const heroImg = media(p.cover);
+const fullHero = heroImg.w >= 1000 && !heroImg.portrait;
+const year = p.year.match(/\d{4}/)?.[0];
+const work = {
+  "@type": "CreativeWork",
+  "@id": `${abs(path)}#progetto`,
+  name: `${p.name} – ${p.city}`,
+  description: plain(p.intro),
+  url: abs(path),
+  ...(year ? { dateCreated: year } : {}),
+  genre: p.categoria,
+  creator: { "@id": PERSON },
+  ...(p.committente ? { funder: { "@type": "Organization", name: p.committente } } : {}),
+  image: [p.cover, ...p.gallery.filter((x) => x !== p.cover).slice(0, 20)].map((id) => imageObject(id)),
+  spatialCoverage: { "@type": "Place", name: `${p.city} (${p.province})`, address: { "@type": "PostalAddress", addressLocality: p.city, addressRegion: p.province, addressCountry: "IT" } },
+  keywords: [p.tipologia, p.categoria, p.city, "Matteo Casari architetto"].join(", "),
+  ...(p.video ? { video: videoObject(p.video, plain(p.intro), year ? `${year}-01-01` : undefined) } : {}),
+};
+const stessi = progetti.filter((x) => x.slug !== p.slug && x.categoria === p.categoria);
+const altri = [...stessi, ...progetti.filter((x) => x.slug !== p.slug && x.categoria !== p.categoria)].slice(0, 3);
+const dati = [["Luogo", `${p.city} (${p.province})`], ["Anno", p.year], ["Intervento", p.tipologia], ...(p.committente ? [["Committente", p.committente]] : []), ["Categoria", p.categoria]].filter(([, v]) => v && v !== "—");
+// title SEO entro ~65 caratteri: città solo se non già nel nome, firma abbreviata se serve
+const base = p.name.toLowerCase().includes(p.city.toLowerCase()) ? p.name : `${p.name}, ${p.city}`;
+const seoTitle = [`${base} | Arch. Matteo Casari`, `${base} | Arch. Casari`, `${p.name} | Arch. Casari`].find((t) => t.length <= 65) ?? p.name;
+---
+
+<Base footerCta={false} title={seoTitle} description={`${plain(p.intro)} ${p.tipologia} a ${p.city} (${p.province}).`} image={p.cover} overlay crumbs={crumbs} pageType="ItemPage" schema={[work]}>
+  <PageHero image={p.cover} split={!fullHero} contain={false} eyebrow={`${p.categoria} · ${p.city} (${p.province})${p.year !== "—" ? ` · ${p.year}` : ""}`} title={p.name} text={p.intro} crumbs={crumbs} />
+
+  <section class="container-site py-10 md:py-14">
+    <div class="grid gap-10 lg:grid-cols-[1fr_2fr] lg:gap-16">
+      <aside class="reveal self-start lg:sticky lg:top-28">
+        <dl class="divide-y divide-line border-y border-line text-sm">
+          {dati.map(([k, v]) => <div class="flex justify-between gap-6 py-3.5"><dt class="text-[0.7rem] font-bold uppercase tracking-[0.14em] text-stone">{k}</dt><dd class="text-right font-bold">{v}</dd></div>)}
+        </dl>
+        <p class="eyebrow mb-3 mt-7">Servizi coinvolti</p>
+        <ul class="flex flex-wrap gap-2">
+          {p.servizi.map((slug) => <li><a href={`/${slug}/`} class="inline-block rounded-full border border-line px-3 py-1.5 text-xs font-bold uppercase tracking-[0.08em] hover:border-ink hover:bg-sun">{servizio(slug).nav}</a></li>)}
+        </ul>
+        <a href="/contatti/#richiesta" class="btn btn-primary mt-7 w-full">Parliamo del tuo progetto</a>
+      </aside>
+      <div class="reveal">
+        <h2 class="text-h2">{p.name} a {p.city}</h2>
+        <div class="prose-mc mt-6">
+          {p.paras.map((x) => <p set:html={md(x)} />)}
+          {p.list?.map((l) => <>{l.title && <h3>{l.title}</h3>}<ul>{l.items.map((it) => <li set:html={md(it)} />)}</ul></>)}
+        </div>
+        {p.video && <Video id={p.video.id} thumb={p.video.thumb} title={p.video.title} class="mt-8" />}
+      </div>
+    </div>
+  </section>
+
+  {p.gallery.length > 1 && (
+    <section class="container-site py-10 md:py-14" aria-labelledby="galleria-title">
+      <h2 id="galleria-title" class="text-h3 mb-5">Galleria <span class="text-stone">· {p.gallery.length} immagini</span></h2>
+      <div data-lightbox-group>
+        <div class="grid grid-cols-2 gap-2.5 md:grid-cols-3 md:gap-3 lg:grid-cols-4">
+          {primo.map((id, i) => (
+            <button type="button" data-lightbox={id} class:list={["group relative block img-r bg-sand", i === 0 && "col-span-2 row-span-2"]} aria-label="Ingrandisci l’immagine">
+              <Img id={id} sizes={i === 0 ? "(min-width:1024px) 50vw, 100vw" : "(min-width:1024px) 25vw, 50vw"} class="zoom-img aspect-[4/3] size-full object-cover" />
+            </button>
+          ))}
+        </div>
+        {altre.length > 0 && (
+          <details class="group mt-3">
+            <summary class="flex cursor-pointer list-none justify-center [&::-webkit-details-marker]:hidden">
+              <span class="btn btn-primary group-open:hidden">Mostra altre {altre.length} foto</span>
+              <span class="btn btn-primary hidden group-open:inline-flex">Nascondi</span>
+            </summary>
+            <div class="mt-3 grid grid-cols-3 gap-2 md:grid-cols-5 lg:grid-cols-6">
+              {altre.map((id) => (
+                <button type="button" data-lightbox={id} class="group block overflow-hidden rounded-lg bg-sand" aria-label="Ingrandisci l’immagine">
+                  <Img id={id} sizes="(min-width:1024px) 16vw, 33vw" class="zoom-img aspect-square size-full object-cover" />
+                </button>
+              ))}
+            </div>
+          </details>
+        )}
+      </div>
+    </section>
+  )}
+
+  <section class="bg-sand-light py-10 md:py-14">
+    <div class="container-site">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <h2 class="text-h2 reveal">Altri progetti</h2>
+        <a href="/progetti/" class="link-arrow">Tutti i progetti <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="mt-8 grid gap-8 md:grid-cols-3 md:gap-6">{altri.map((x) => <ProjectCard p={x} />)}</div>
+    </div>
+  </section>
+</Base>

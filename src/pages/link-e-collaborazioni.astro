@@ -1,0 +1,28 @@
+---
+import Base from "../layouts/Base.astro";
+import { collaborazioni } from "../data/site";
+const crumbs = [{ name: "Link e collaborazioni", path: "/link-e-collaborazioni/" }];
+const groups = [
+  { t: "Professionisti e collaboratori", l: collaborazioni.professionisti },
+  { t: "Enti e istituzioni", l: collaborazioni.enti },
+  { t: "Risorse e portali", l: collaborazioni.risorse },
+];
+---
+
+<Base title="Link utili e collaborazioni | Arch. Matteo Casari" description="Professionisti con cui collabora lo studio di architettura Matteo Casari di Mirandola, enti di riferimento e link utili per l'edilizia." crumbs={crumbs}>
+  <section class="container-site py-10 md:py-14">
+    <p class="eyebrow mb-3">Rete</p>
+    <h1 class="text-h1 max-w-3xl">Link utili e <em class="text-ink">collaborazioni</em></h1>
+    <p class="text-lead mt-4 max-w-2xl text-ink/70">Lo studio collabora costantemente con studi di progettazione e imprese edili: il lavoro di squadra è la via per risultati di eccellenza.</p>
+    <div class="mt-10 grid gap-10 md:grid-cols-3">
+      {groups.map((g) => (
+        <section>
+          <h2 class="eyebrow mb-4">{g.t}</h2>
+          <ul class="divide-y divide-line border-y border-line">
+            {g.l.map(([n, h]) => <li class="py-2.5">{h ? <a href={h} rel="noopener nofollow" target="_blank" class="hover:text-stone">{n} <span class="text-stone">↗</span></a> : n}</li>)}
+          </ul>
+        </section>
+      ))}
+    </div>
+  </section>
+</Base>

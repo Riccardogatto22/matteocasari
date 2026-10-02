@@ -1,0 +1,46 @@
+---
+// Lightbox accessibile (<dialog>) per gallerie e planimetrie: carica la versione più grande dell'immagine.
+import { allMedia } from "../lib/media";
+const map = Object.fromEntries(allMedia().map((m) => [m.id, { src: m.large, alt: m.alt, w: m.w, h: m.h }]));
+---
+
+<dialog id="lightbox" class="m-auto max-h-none max-w-none bg-transparent p-0 backdrop:bg-ink/95" aria-label="Immagine ingrandita">
+  <figure class="flex h-[100svh] w-screen flex-col items-center justify-center gap-4 p-4 md:p-10">
+    <img alt="" class="max-h-[85svh] w-auto max-w-full rounded-2xl object-contain" />
+    <figcaption class="max-w-3xl text-center text-sm text-white/75"></figcaption>
+  </figure>
+  <button type="button" data-close class="absolute right-4 top-4 grid size-12 place-items-center text-3xl text-white hover:text-sun" aria-label="Chiudi">×</button>
+  <button type="button" data-prev class="absolute left-2 top-1/2 grid size-12 -translate-y-1/2 place-items-center text-3xl text-white hover:text-sun md:left-6" aria-label="Immagine precedente">‹</button>
+  <button type="button" data-next class="absolute right-2 top-1/2 grid size-12 -translate-y-1/2 place-items-center text-3xl text-white hover:text-sun md:right-6" aria-label="Immagine successiva">›</button>
+</dialog>
+<script is:inline type="application/json" id="lightbox-data" set:html={JSON.stringify(map)} />
+
+<script>
+  const dlg = document.getElementById("lightbox") as HTMLDialogElement | null;
+  const data = JSON.parse(document.getElementById("lightbox-data")?.textContent || "{}");
+  if (dlg) {
+    const img = dlg.querySelector("img")!;
+    const cap = dlg.querySelector("figcaption")!;
+    let group: string[] = [];
+    let idx = 0;
+    const show = (i: number) => {
+      idx = (i + group.length) % group.length;
+      const m = data[group[idx]];
+      img.src = m.src; img.alt = m.alt; cap.textContent = m.alt;
+      dlg.querySelectorAll<HTMLElement>("[data-prev],[data-next]").forEach((b) => (b.hidden = group.length < 2));
+    };
+    document.addEventListener("click", (e) => {
+      const t = (e.target as HTMLElement).closest<HTMLElement>("[data-lightbox]");
+      if (!t) return;
+      const g = t.closest("[data-lightbox-group]");
+      group = g ? [...g.querySelectorAll<HTMLElement>("[data-lightbox]")].map((el) => el.dataset.lightbox!) : [t.dataset.lightbox!];
+      show(group.indexOf(t.dataset.lightbox!));
+      dlg.showModal();
+    });
+    dlg.querySelector("[data-close]")!.addEventListener("click", () => dlg.close());
+    dlg.querySelector("[data-prev]")!.addEventListener("click", () => show(idx - 1));
+    dlg.querySelector("[data-next]")!.addEventListener("click", () => show(idx + 1));
+    dlg.addEventListener("click", (e) => { if (e.target === dlg || (e.target as HTMLElement).tagName === "FIGURE") dlg.close(); });
+    dlg.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") show(idx - 1); if (e.key === "ArrowRight") show(idx + 1); });
+  }
+</script>

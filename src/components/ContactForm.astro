@@ -1,0 +1,34 @@
+---
+// Modulo contatti (Netlify Forms, nessun cookie di terze parti), al posto del form Weebly originale. Honeypot anti-spam.
+import { servizi } from "../data/servizi";
+const input = "mt-2 block w-full border-0 border-b border-ink/25 bg-transparent px-0 py-3 text-base text-ink placeholder:text-ink/40 focus:border-ink focus:outline-none focus:ring-0";
+const label = "text-[0.7rem] font-bold uppercase tracking-[0.16em] text-ink/70";
+---
+
+<form name="richiesta" method="POST" action="/grazie/" data-netlify="true" netlify-honeypot="sito-web" class="grid gap-x-8 gap-y-6 sm:grid-cols-2">
+  <input type="hidden" name="form-name" value="richiesta" />
+  <p class="hidden"><label>Non compilare: <input name="sito-web" tabindex="-1" autocomplete="off" /></label></p>
+  <label class="block"><span class={label}>Nome e cognome *</span><input class={input} name="nome" autocomplete="name" required /></label>
+  <label class="block"><span class={label}>Email *</span><input class={input} type="email" name="email" autocomplete="email" required /></label>
+  <label class="block"><span class={label}>Telefono</span><input class={input} type="tel" name="telefono" autocomplete="tel" /></label>
+  <label class="block"><span class={label}>Comune dell’immobile o dell’evento</span><input class={input} name="comune" placeholder="es. Mirandola, San Felice sul Panaro" /></label>
+  <label class="block sm:col-span-2">
+    <span class={label}>Di cosa hai bisogno?</span>
+    <select class={input} name="servizio">
+      <option value="">Seleziona un servizio</option>
+      {servizi.map((s) => <option>{s.name}</option>)}
+      <option>Sistemi costruttivi (LSF, Isotex)</option>
+      <option>Consulenza tecnica (CTU / CTP)</option>
+      <option>Altro</option>
+    </select>
+  </label>
+  <label class="block sm:col-span-2"><span class={label}>Messaggio *</span><textarea class={input + " min-h-32 resize-y"} name="messaggio" required placeholder="Tipo di immobile o di intervento, tempi, domande…"></textarea></label>
+  <label class="flex items-start gap-3 text-sm leading-relaxed text-ink/75 sm:col-span-2">
+    <input type="checkbox" name="privacy" value="accettata" required class="mt-1 size-4 shrink-0 accent-[#8d2424]" />
+    <span>Ho letto l’<a href="/privacy-policy/" class="underline underline-offset-2 hover:text-stone">informativa privacy</a> e acconsento al trattamento dei dati per ricevere una risposta. *</span>
+  </label>
+  <div class="flex flex-wrap items-center gap-6 sm:col-span-2">
+    <button type="submit" class="btn btn-primary">Invia la richiesta</button>
+    <p class="text-xs text-ink/60">Sarai ricontattato al più presto. * Campi obbligatori</p>
+  </div>
+</form>

@@ -1,0 +1,122 @@
+---
+import Logo from "./Logo.astro";
+import { servizi } from "../data/servizi";
+
+const path = Astro.url.pathname;
+const isServizi = servizi.some((s) => path.startsWith(`/${s.slug}/`)) || path === "/servizi/";
+const links = [
+  { href: "/sistemi-costruttivi/", label: "Sistemi costruttivi" },
+  { href: "/progetti/", label: "Progetti" },
+  { href: "/blog/", label: "Blog" },
+];
+const active = (href: string) => path.startsWith(href);
+// voce di menu: lineetta gialla sotto il testo, che entra da sinistra verso destra al passaggio del mouse
+// e resta visibile sulla pagina attiva
+const item = (on: boolean) => ["nav-link relative px-2.5 py-2", on && "is-active"];
+---
+
+<header id="site-header" class="fixed inset-x-0 top-0 z-[60] text-white transition-[background-color,box-shadow,height] duration-300" data-solid="false">
+  <div class="logo-bar h-1" aria-hidden="true"></div>
+  <div class="container-site flex h-[5rem] items-center justify-between gap-6 xl:gap-8">
+    <a href="/" class="shrink-0 text-[0.95rem] transition-colors hover:text-sun" aria-label="Matteo Casari Architetto, torna alla home">
+      <Logo />
+    </a>
+
+    <nav aria-label="Menu principale" class="hidden flex-1 items-center justify-end gap-1.5 whitespace-nowrap font-heading text-[0.9rem] uppercase tracking-[0.08em] xl:flex">
+      <a href="/" class:list={item(path === "/")} aria-current={path === "/" ? "page" : undefined}>Home</a>
+      <a href="/chi-sono/" class:list={item(active("/chi-sono/"))} aria-current={active("/chi-sono/") ? "page" : undefined}>Chi sono</a>
+      <div class="group relative" data-dropdown>
+        <button type="button" class:list={[...item(isServizi), "flex items-center gap-1.5 uppercase tracking-[0.08em]"]} aria-expanded="false" aria-controls="menu-servizi">
+          Servizi
+          <svg class="size-3 transition-transform group-[.open]:rotate-180" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5 6 8l4-3.5" fill="none" stroke="currentColor" stroke-width="1.5" /></svg>
+        </button>
+        <div id="menu-servizi" class="invisible absolute left-1/2 top-full w-[23rem] -translate-x-1/2 translate-y-2 pt-3 opacity-0 transition-all duration-200 group-[.open]:visible group-[.open]:translate-y-0 group-[.open]:opacity-100">
+          <ul class="overflow-hidden rounded-xl border border-white/10 bg-ink p-2 font-sans normal-case tracking-normal shadow-2xl">
+            <li>
+              <a href="/servizi/" class="flex items-center justify-between rounded-lg px-4 py-3 font-heading text-[0.85rem] uppercase tracking-[0.1em] text-sun hover:bg-white/5">Tutti i servizi <span aria-hidden="true">→</span></a>
+            </li>
+            {servizi.map((s) => (
+              <li>
+                <a href={`/${s.slug}/`} class:list={["block rounded-lg px-4 py-2 text-[0.92rem] transition-colors hover:bg-white/5 hover:text-sun", active(`/${s.slug}/`) && "text-sun"]}>{s.nav}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      {links.map((l) => <a href={l.href} class:list={item(active(l.href))} aria-current={active(l.href) ? "page" : undefined}>{l.label}</a>)}
+    </nav>
+    <a href="/contatti/" class:list={["btn btn-primary hidden shrink-0 !px-6 !py-3 xl:inline-flex", active("/contatti/") && "!bg-sun-light"]} aria-current={active("/contatti/") ? "page" : undefined}>Contatti</a>
+
+    <button type="button" id="menu-toggle" class="relative z-[60] -mr-2 flex size-11 items-center justify-center xl:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="Apri il menu">
+      <span class="relative block h-3 w-6">
+        <span class="absolute left-0 top-0 h-px w-6 bg-current transition-transform duration-300 [[aria-expanded=true]_&]:translate-y-1.5 [[aria-expanded=true]_&]:rotate-45"></span>
+        <span class="absolute bottom-0 left-0 h-px w-6 bg-current transition-transform duration-300 [[aria-expanded=true]_&]:-translate-y-1.5 [[aria-expanded=true]_&]:-rotate-45"></span>
+      </span>
+    </button>
+  </div>
+</header>
+
+<!-- Menu mobile fuori dall'header: il backdrop-filter dell'header altrimenti lo ritaglierebbe -->
+<div id="mobile-menu" class="invisible fixed inset-0 z-[55] overflow-y-auto overscroll-contain bg-ink text-white opacity-0 transition-opacity duration-300 xl:hidden [&.open]:visible [&.open]:opacity-100">
+  <div class="container-site flex min-h-full flex-col pb-10 pt-28">
+    <nav aria-label="Menu principale mobile" class="flex flex-col items-end gap-1 text-right font-heading text-3xl uppercase">
+      <a href="/" class:list={["py-2", path === "/" && "text-sun"]}>Home</a>
+      <a href="/chi-sono/" class:list={["py-2", active("/chi-sono/") && "text-sun"]}>Chi sono</a>
+      <details class="group w-full py-2">
+        <summary class:list={["flex cursor-pointer list-none items-center justify-end gap-4 [&::-webkit-details-marker]:hidden", isServizi && "text-sun"]}><span class="text-sun transition-transform group-open:rotate-45" aria-hidden="true">+</span>Servizi</summary>
+        <ul class="ml-auto mt-3 space-y-1 border-r border-sun/50 pr-4 font-sans text-base normal-case">
+          <li><a href="/servizi/" class="block py-1.5 text-sun">Tutti i servizi</a></li>
+          {servizi.map((s) => <li><a href={`/${s.slug}/`} class:list={["block py-1.5", active(`/${s.slug}/`) ? "text-sun" : "text-white/85"]}>{s.nav}</a></li>)}
+        </ul>
+      </details>
+      {links.map((l) => <a href={l.href} class:list={["py-2", active(l.href) && "text-sun"]}>{l.label}</a>)}
+    </nav>
+    <div class="mt-10 grid gap-3">
+      <a href="/contatti/" class="btn btn-primary w-full">Contatti</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  const header = document.getElementById("site-header")!;
+  const onScroll = () => (header.dataset.solid = String(window.scrollY > 40));
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+
+  // Dropdown servizi: hover su desktop, click/tastiera ovunque
+  document.querySelectorAll<HTMLElement>("[data-dropdown]").forEach((dd) => {
+    const btn = dd.querySelector("button")!;
+    const set = (open: boolean) => { dd.classList.toggle("open", open); btn.setAttribute("aria-expanded", String(open)); };
+    let t: number | undefined;
+    dd.addEventListener("mouseenter", () => { clearTimeout(t); set(true); });
+    dd.addEventListener("mouseleave", () => { t = window.setTimeout(() => set(false), 150); });
+    btn.addEventListener("click", () => set(!dd.classList.contains("open")));
+    dd.addEventListener("focusout", (e) => { if (!dd.contains(e.relatedTarget as Node)) set(false); });
+    dd.addEventListener("keydown", (e) => { if (e.key === "Escape") { set(false); btn.focus(); } });
+  });
+
+  const toggle = document.getElementById("menu-toggle")!;
+  const menu = document.getElementById("mobile-menu")!;
+  const setMenu = (open: boolean) => {
+    menu.classList.toggle("open", open);
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Chiudi il menu" : "Apri il menu");
+    document.documentElement.style.overflow = open ? "hidden" : "";
+    header.dataset.menu = String(open);
+  };
+  toggle.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
+  menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && menu.classList.contains("open")) { setMenu(false); toggle.focus(); } });
+  matchMedia("(min-width: 1280px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
+</script>
+
+<style>
+  #site-header[data-solid="true"],
+  :global(body[data-header="solid"]) #site-header {
+    background-color: rgb(0 0 0 / 0.92);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 1px 0 rgb(255 255 255 / 0.06);
+  }
+  #site-header[data-solid="true"] > div:nth-child(2) { height: 4.25rem; }
+  #site-header[data-menu="true"] { background-color: var(--color-ink); backdrop-filter: none; box-shadow: none; }
+</style>

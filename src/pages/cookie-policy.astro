@@ -1,0 +1,17 @@
+---
+import Base from "../layouts/Base.astro";
+import { site } from "../data/site";
+const crumbs = [{ name: "Cookie policy", path: "/cookie-policy/" }];
+---
+
+<Base title="Cookie policy | Arch. Matteo Casari" description="Il sito dello studio Matteo Casari non usa cookie di profilazione né strumenti di tracciamento di terze parti." crumbs={crumbs}>
+  <section class="container-site max-w-4xl py-10 md:py-14">
+    <h1 class="text-h1">Cookie policy</h1>
+    <div class="prose-mc mt-8">
+      <p>Questo sito <strong>non utilizza cookie di profilazione, di statistica o di marketing</strong>. Per questo non viene mostrato alcun banner di consenso.</p>
+      <p>I video sono incorporati “a facciata”: finché non premi il pulsante di riproduzione non viene caricato nulla da YouTube. Al clic il video si apre in modalità a privacy avanzata (youtube-nocookie.com), soggetta all’informativa di Google.</p>
+      <p>Possono essere usati solo strumenti tecnici strettamente necessari al funzionamento del sito e all’invio del modulo di contatto, che non richiedono consenso (art. 122 Codice Privacy e Linee guida del Garante del 10 giugno 2021). I link a mappe e social aprono siti esterni, soggetti alle rispettive informative.</p>
+      <p>Per qualsiasi domanda scrivi a <a href={`mailto:${site.email}`}>{site.email}</a>. Vedi anche la <a href="/privacy-policy/">privacy policy</a>.</p>
+    </div>
+  </section>
+</Base>

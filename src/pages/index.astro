@@ -1,0 +1,165 @@
+---
+import Base from "../layouts/Base.astro";
+import Img from "../components/Img.astro";
+import ServiceCard from "../components/ServiceCard.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+import Faq from "../components/Faq.astro";
+import MetodoDeck from "../components/MetodoDeck.astro";
+import MoreButton from "../components/MoreButton.astro";
+import { servizi } from "../data/servizi";
+import { progetti } from "../data/progetti";
+import { qualifiche, site } from "../data/site";
+import { faqGenerali } from "../data/faq";
+import { faqPage } from "../lib/schema";
+import { getCollection } from "astro:content";
+
+// In home 3 elementi per sezione; il resto è nelle pagine dedicate
+const faqHome = [0, 2, 3].map((i) => faqGenerali[i]);
+const inEvidenza = progetti.filter((p) => p.home).slice(0, 3);
+const posts = (await getCollection("blog")).sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
+const fmt = (d: Date) => d.toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" });
+---
+
+<Base
+  title="Studio di architettura a Mirandola | Arch. Matteo Casari"
+  description="Studio di architettura a Mirandola (MO) dell'Arch. Matteo Casari: progettazione e direzione lavori, interni, rendering, acustica, Sisma Bonus, APE, sicurezza cantieri, giardini e valutazioni immobiliari."
+  image="home/architettura"
+  overlay
+  schema={[faqPage("/", faqHome)]}
+>
+  <!-- HERO -->
+  <section data-hero class="on-dark relative isolate flex min-h-svh items-end md:min-h-[92svh] overflow-hidden bg-ink text-white">
+    <Img id="home/architettura" eager sizes="100vw" class="hero-img absolute inset-0 -z-10 size-full object-cover object-[30%_50%]" />
+    <div class="absolute inset-0 -z-10 bg-gradient-to-r from-ink/90 via-ink/55 to-ink/10" aria-hidden="true"></div>
+    <div class="absolute inset-x-0 bottom-0 -z-10 h-2/3 bg-gradient-to-t from-ink/85 to-transparent" aria-hidden="true"></div>
+    <div class="container-site pb-12 pt-36 md:pb-16">
+      <p class="eyebrow mb-5">Matteo Casari @rchitetto · dal {site.since}</p>
+      <h1 class="text-display max-w-5xl">Studio di architettura <em class="text-sun">a Mirandola</em></h1>
+      <p class="text-lead mt-6 max-w-2xl text-white/85">
+        Progettazione urbanistica e architettonica, paesaggio, interni e design, acustica ambientale ed edilizia, direzione lavori e sicurezza in cantiere, certificazione energetica e valutazioni immobiliari, nella bassa modenese.
+      </p>
+      <ul class="mt-10 grid grid-cols-1 gap-5 border-t border-white/15 pt-6 text-sm sm:grid-cols-3 sm:gap-10">
+        {[
+          { k: "Lo studio", v: `Dal ${site.studioSince} nella bassa modenese`, href: "/chi-sono/" },
+          { k: "Acustica", v: "Tecnico competente in acustica ambientale", href: "/acustica/" },
+          { k: "Ordine degli Architetti", v: "Consigliere a Modena dal 2025", href: "/chi-sono/#qualifiche" },
+        ].map((x) => (
+          <li>
+            <a href={x.href} class="group block">
+              <span class="block text-white/55">{x.k}</span>
+              <span class="mt-1 inline-flex items-center gap-2 font-bold transition-colors group-hover:text-sun">{x.v}<span class="text-sun opacity-0 transition-all group-hover:translate-x-1 group-hover:opacity-100" aria-hidden="true">→</span></span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- SERVIZI -->
+  <section class="container-site py-10 md:py-14" aria-labelledby="servizi-title">
+    <div class="grid items-end gap-6 lg:grid-cols-[1.2fr_1fr]">
+      <div class="reveal">
+        <p class="eyebrow mb-3">Servizi</p>
+        <h2 id="servizi-title" class="text-h2">Un unico studio, <em class="text-ink">dal progetto al collaudo</em></h2>
+      </div>
+      <p class="reveal leading-relaxed text-ink/75">Lo studio opera in ambiti diversi ma collegati: chi progetta conosce anche l’acustica, l’energia, la sicurezza del cantiere e le pratiche per i bonus. Per il cliente significa un solo interlocutore.</p>
+    </div>
+    <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {servizi.slice(0, 3).map((s, i) => <ServiceCard s={s} index={i} />)}
+    </div>
+    <ul class="reveal mt-6 flex flex-wrap gap-2" aria-label="Altri servizi">
+      {servizi.slice(3).map((s) => <li><a href={`/${s.slug}/`} class="inline-block rounded-full border border-line px-3.5 py-2 text-xs font-bold uppercase tracking-[0.1em] transition-colors hover:border-ink hover:bg-sun">{s.nav}</a></li>)}
+    </ul>
+    <MoreButton href="/servizi/" count={servizi.length - 3} question="Acustica, Sisma Bonus, APE, sicurezza, giardini…" label="Vedi tutti i servizi" />
+  </section>
+
+  <!-- PROGETTI -->
+  <section class="on-dark relative overflow-hidden bg-ink py-12 text-white md:py-16" aria-labelledby="progetti-title">
+    <span class="watermark -left-6 bottom-0 font-heading text-[18rem] leading-none" aria-hidden="true">@</span>
+    <div class="container-site relative">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <div class="reveal max-w-2xl">
+          <p class="eyebrow mb-3">Progetti</p>
+          <h2 id="progetti-title" class="text-h2">Restauri, opere pubbliche e <em class="text-sun">nuove architetture</em></h2>
+        </div>
+        <a href="/progetti/" class="link-arrow reveal">Tutti i {progetti.length} progetti <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="mt-8 grid gap-8 md:grid-cols-3 md:gap-6">
+        {inEvidenza.map((p) => <ProjectCard p={p} />)}
+      </div>
+      <MoreButton href="/progetti/" count={progetti.length - inEvidenza.length} question="Villa Molza, concorsi, eventi, cantieri post-sisma…" label="Esplora il portfolio" />
+    </div>
+  </section>
+
+  <!-- METODO -->
+  <section class="overflow-x-clip bg-sand-light py-10 md:py-14" aria-labelledby="metodo-title">
+    <div class="container-site">
+      <MetodoDeck />
+    </div>
+  </section>
+
+  <!-- CHI SONO -->
+  <section class="container-site py-10 md:py-14" aria-labelledby="studio-title">
+    <div class="grid items-center gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+      <div class="reveal relative mx-auto w-full max-w-sm">
+        <div class="aspect-[4/5] overflow-hidden rounded-2xl bg-sand"><Img id="chi-sono/ritratto" sizes="(min-width:1024px) 24rem, 80vw" class="size-full object-cover object-top" /></div>
+        <span class="absolute -bottom-3 -right-3 h-24 w-24 border-b-4 border-r-4 border-sun" aria-hidden="true"></span>
+      </div>
+      <div class="reveal">
+        <p class="eyebrow mb-3">Chi sono</p>
+        <h2 id="studio-title" class="text-h2">Architetto, nato e cresciuto <em class="text-ink">nella bassa modenese</em></h2>
+        <div class="prose-mc mt-5">
+          <p>Mi chiamo <strong>Matteo Casari</strong>, sono nato a Mirandola nel 1978 e mi sono laureato in Architettura a Firenze nel 2004. Nel 2007 ho aperto il mio studio a San Felice sul Panaro; oggi la sede è a <strong>Mirandola</strong>. Dal 2025 sono <strong>consigliere dell’Ordine degli Architetti della Provincia di Modena</strong>.</p>
+        </div>
+        <ul class="mt-5 flex flex-wrap gap-2">
+          {qualifiche.slice(1).map((q) => <li class="rounded-full bg-sand px-3 py-1.5 text-xs font-bold text-ink/80">{q}</li>)}
+        </ul>
+        <a href="/chi-sono/" class="btn btn-primary mt-7">Conosci lo studio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SISTEMI COSTRUTTIVI -->
+  <section class="on-dark bg-ink-2 py-10 text-white md:py-14" aria-labelledby="sistemi-title">
+    <div class="container-site grid items-center gap-8 lg:grid-cols-[1fr_1.4fr] lg:gap-14">
+      <div class="reveal">
+        <p class="eyebrow mb-3">Sistemi costruttivi</p>
+        <h2 id="sistemi-title" class="text-h2">Light Steel Frame e Isotex: <em class="text-sun">costruire meglio</em></h2>
+        <p class="mt-4 leading-relaxed text-white/70">Strutture leggere in acciaio zincato e pareti monolitiche in blocchi cassero di legno cemento: tempi di cantiere più brevi, isolamento continuo e ottima risposta sismica.</p>
+        <a href="/sistemi-costruttivi/" class="link-arrow mt-6">Scopri i sistemi <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <a href="/sistemi-costruttivi/#lsf" class="reveal group block"><div class="aspect-[4/3] img-r bg-ink-3"><Img id="sistemi/lsf-01" sizes="(min-width:1024px) 28vw, 50vw" class="zoom-img size-full object-cover" /></div><p class="mt-3 font-heading text-lg uppercase tracking-[0.05em] group-hover:text-sun">Light Steel Frame</p></a>
+        <a href="/sistemi-costruttivi/#isotex" class="reveal group block"><div class="aspect-[4/3] img-r bg-ink-3"><Img id="sistemi/isotex-01" sizes="(min-width:1024px) 28vw, 50vw" class="zoom-img size-full object-cover" /></div><p class="mt-3 font-heading text-lg uppercase tracking-[0.05em] group-hover:text-sun">Isotex</p></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="bg-sand-light py-10 md:py-14" aria-labelledby="blog-title">
+    <div class="container-site">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <div class="reveal max-w-2xl">
+          <p class="eyebrow mb-3">Blog</p>
+          <h2 id="blog-title" class="text-h2">Interviste e <em class="text-ink">Skypass</em>, il primo romanzo</h2>
+        </div>
+        <a href="/blog/" class="link-arrow reveal">Tutti gli articoli <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="mt-8 grid gap-6 md:grid-cols-3">
+        {posts.map((p) => (
+          <a href={`/blog/${p.id}/`} class="reveal group flex gap-4 md:block">
+            <div class="aspect-square w-28 shrink-0 img-r bg-sand md:aspect-[3/2] md:w-full"><Img id={p.data.cover} sizes="(min-width:768px) 31vw, 7rem" class="zoom-img size-full object-cover object-top" /></div>
+            <div>
+              <p class="text-[0.7rem] font-bold uppercase tracking-[0.14em] text-ink md:mt-4">{p.data.category} · <time datetime={p.data.date.toISOString()}>{fmt(p.data.date)}</time></p>
+              <h3 class="mt-1.5 text-[1.25rem] leading-snug transition-colors group-hover:text-stone">{p.data.title}</h3>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <Faq items={faqHome}>
+    <MoreButton href="/chi-sono/#faq" count={faqGenerali.length - faqHome.length} question="Preventivi, sede dello studio, qualifiche…" label="Leggi tutte le domande" />
+  </Faq>
+</Base>

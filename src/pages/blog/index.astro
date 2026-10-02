@@ -1,0 +1,138 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import PageHero from "../../components/PageHero.astro";
+import Img from "../../components/Img.astro";
+import { abs } from "../../lib/schema";
+import { media } from "../../lib/media";
+
+const posts = (await getCollection("blog")).sort((a, b) => +b.data.date - +a.data.date);
+const fmt = (d: Date) => d.toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" });
+const crumbs = [{ name: "Blog", path: "/blog/" }];
+// colori del logo per numeri e segmenti di avanzamento
+const tone = ["bg-logo-red", "bg-logo-yellow", "bg-logo-green", "bg-logo-blue"];
+const toneText = ["bg-logo-red text-white", "bg-logo-yellow text-ink", "bg-logo-green text-white", "bg-logo-blue text-white"];
+const blog = { "@type": "Blog", "@id": abs("/blog/#blog"), name: "Blog di Matteo Casari Architetto", publisher: { "@id": abs("/#studio") }, blogPost: posts.map((p) => ({ "@id": abs(`/blog/${p.id}/#articolo`) })) };
+---
+
+<Base footerCta={false} frames={false}
+  title="Blog: interviste e Skypass | Arch. Matteo Casari"
+  description="Il blog dell'architetto Matteo Casari: interviste su architettura, sisma, acustica ed energia nella bassa modenese e notizie su Skypass, il suo primo romanzo."
+  image="blog/sulpanaro"
+  overlay
+  crumbs={crumbs}
+  pageType="CollectionPage"
+  schema={[blog]}
+>
+  <PageHero image="blog/skypass" split contain={false} eyebrow="Blog" title="Interviste, idee e *Skypass*" text="Architettura, sicurezza sismica, acustica ed energia raccontate dall’Arch. Matteo Casari, e le notizie sul suo romanzo d’esordio." crumbs={crumbs} />
+
+  <!-- Sticky Content Switch: a sinistra il titolo resta fermo, a destra scorrono le copertine;
+       quando una copertina arriva al centro dello schermo il testo a sinistra cambia con lei. -->
+  <section class="container-site py-10 md:py-14" aria-labelledby="articoli-title" data-switch data-no-reveal>
+    <h2 id="articoli-title" class="sr-only">Tutti gli articoli</h2>
+    <div class="grid gap-10 lg:grid-cols-[1fr_1.05fr] lg:gap-16">
+      <!-- pannello fisso (solo desktop): duplicato visivo del testo degli articoli, nascosto agli screen reader -->
+      <div class="hidden lg:block" aria-hidden="true">
+        <div class="sticky top-0 flex h-svh items-center pt-16">
+          <div class="w-full">
+            <div class="flex items-center gap-4">
+              <span class="font-heading text-lg tabular-nums"><span data-switch-n>01</span><span class="text-ink/35"> / {String(posts.length).padStart(2, "0")}</span></span>
+              <span class="flex flex-1 gap-1.5">
+                {posts.map((_, i) => <span class:list={["sw-seg h-1 flex-1 rounded-full", tone[i % 4]]} data-seg={i}></span>)}
+              </span>
+            </div>
+            <div class="sw-stack mt-8">
+              {posts.map((p, i) => (
+                <div class:list={["sw-panel", i === 0 && "is-active"]} data-panel={i}>
+                  <p class="eyebrow mb-4">{p.data.category} · {fmt(p.data.date)}</p>
+                  <p class="text-h1 font-heading">{p.data.title}</p>
+                  <p class="mt-5 max-w-xl text-lead text-ink/70">{p.data.description}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- copertine che scorrono -->
+      <ol class="space-y-12 lg:space-y-[14vh] lg:py-[10vh]">
+        {posts.map((p, i) => {
+          const m = media(p.data.cover);
+          // copertine molto larghe o molto alte (locandine, copertine del libro) intere; le foto a riempire
+          const contain = p.data.cover !== "chi-sono/ritratto" && (m.w / m.h > 1.8 || m.h / m.w > 1.2);
+          return (
+            <li class="sw-item lg:ml-auto lg:max-w-[32rem]" data-item={i}>
+              <a href={`/blog/${p.id}/`} class="group block">
+                <div class:list={["relative aspect-square img-r", contain ? "bg-sand-light ring-1 ring-line" : "bg-sand"]}>
+                  <Img
+                    id={p.data.cover}
+                    eager={i === 0}
+                    sizes="(min-width:1024px) 32rem, 100vw"
+                    position={p.data.cover === "chi-sono/ritratto" ? "50% 6%" : "50% 0%"}
+                    class:list={["zoom-img size-full", contain ? "object-contain p-6" : "object-cover"]}
+                  />
+                  <span class:list={["absolute left-0 top-0 rounded-br-xl px-3 py-1.5 font-heading text-base", toneText[i % 4]]}>{String(i + 1).padStart(2, "0")}</span>
+                </div>
+                <div class="mt-4 lg:sr-only">
+                  <p class="text-[0.7rem] font-bold uppercase tracking-[0.14em] text-ink">{p.data.category} · <time datetime={p.data.date.toISOString()}>{fmt(p.data.date)}</time></p>
+                  <h3 class="mt-1.5 text-h3 transition-colors group-hover:text-stone">{p.data.title}</h3>
+                  <p class="mt-2 text-[0.95rem] leading-relaxed text-ink/65">{p.data.description}</p>
+                </div>
+                <span class="link-arrow mt-4">Leggi l’articolo <span aria-hidden="true">→</span></span>
+              </a>
+            </li>
+          );
+        })}
+      </ol>
+    </div>
+  </section>
+</Base>
+
+<style>
+  @reference "../../styles/global.css";
+  /* pannelli sovrapposti nella stessa cella: l'altezza è quella del testo più lungo */
+  .sw-stack { display: grid; }
+  .sw-panel {
+    grid-area: 1 / 1;
+    opacity: 0;
+    transform: translateY(1.5rem);
+    filter: blur(6px);
+    transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), filter 0.6s;
+  }
+  .sw-panel.is-active { opacity: 1; transform: none; filter: none; transition-delay: 0.12s; }
+  .sw-panel.is-before { transform: translateY(-1.5rem); }
+  .sw-seg { opacity: 0.2; transition: opacity 0.5s; }
+  .sw-seg.is-on { opacity: 1; }
+  @media (min-width: 1024px) {
+    .sw-item { transition: opacity 0.6s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+    [data-switch].is-js .sw-item:not(.is-active) { opacity: 0.4; transform: scale(0.96); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .sw-panel, .sw-item, .sw-seg { transition: none !important; filter: none !important; transform: none !important; }
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>("[data-switch]").forEach((root) => {
+    const items = [...root.querySelectorAll<HTMLElement>("[data-item]")];
+    const panels = [...root.querySelectorAll<HTMLElement>("[data-panel]")];
+    const segs = [...root.querySelectorAll<HTMLElement>("[data-seg]")];
+    const n = root.querySelector<HTMLElement>("[data-switch-n]");
+    let active = -1;
+    const set = (i: number) => {
+      if (i === active) return;
+      active = i;
+      panels.forEach((p, k) => { p.classList.toggle("is-active", k === i); p.classList.toggle("is-before", k < i); });
+      items.forEach((it, k) => it.classList.toggle("is-active", k === i));
+      segs.forEach((s, k) => s.classList.toggle("is-on", k <= i));
+      if (n) n.textContent = String(i + 1).padStart(2, "0");
+    };
+    root.classList.add("is-js");
+    set(0);
+    // la copertina che attraversa la linea centrale dello schermo diventa quella attiva
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) set(+(e.target as HTMLElement).dataset.item!); });
+    }, { rootMargin: "-50% 0px -50% 0px" });
+    items.forEach((it) => io.observe(it));
+  });
+</script>

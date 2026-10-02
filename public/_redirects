@@ -1,0 +1,24 @@
+# URL del vecchio sito Weebly (matteocasariarchitetto.weebly.com) -> nuove pagine. 301 permanenti.
+/index.html                                          /                                              301
+/chi-sono.html                                       /chi-sono/                                     301
+/servizi.html                                        /servizi/                                      301
+/sistemi-costruttivi.html                            /sistemi-costruttivi/                          301
+/progetti.html                                       /progetti/                                     301
+/contatti.html                                       /contatti/                                     301
+/dove-siamo.html                                     /contatti/#dove-siamo                          301
+/dove-siamo                                          /contatti/#dove-siamo                          301
+/blog.html                                           /blog/                                         301
+/link-e-collaborazioni.html                          /link-e-collaborazioni/                        301
+/progettazione-direzione-lavori-e-collaudo.html      /progettazione-direzione-lavori-e-collaudo/    301
+/architettura-dinterni.html                          /architettura-dinterni/                        301
+/rendering-architettonici-esterni-ed-interni.html    /rendering-architettonici-esterni-ed-interni/  301
+/bonus-edilizi.html                                  /bonus-edilizi/                                301
+/acustica.html                                       /acustica/                                     301
+/certificazione-energetica.html                      /certificazione-energetica/                    301
+/progettazione-dei-giardini-e-garden-design.html     /progettazione-dei-giardini-e-garden-design/   301
+/sicurezza-nei-cantieri.html                         /sicurezza-nei-cantieri/                       301
+/valutazioni-immobiliari.html                        /valutazioni-immobiliari/                      301
+/manifestazioni-di-pubblico-spettacolo.html          /manifestazioni-di-pubblico-spettacolo/        301
+/blog/category/*                                     /blog/                                         301
+/blog/archives/*                                     /blog/                                         301
+/blog/feed                                           /blog/                                         301

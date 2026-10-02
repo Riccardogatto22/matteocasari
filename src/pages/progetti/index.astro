@@ -1,0 +1,86 @@
+---
+import Base from "../../layouts/Base.astro";
+import PageHero from "../../components/PageHero.astro";
+import ProjectCard from "../../components/ProjectCard.astro";
+import { progetti, categorie, iniziative, coloreCategoria } from "../../data/progetti";
+import { abs } from "../../lib/schema";
+
+const crumbs = [{ name: "Progetti", path: "/progetti/" }];
+const list = { "@type": "ItemList", name: "Progetti dello studio Matteo Casari Architetto", itemListElement: progetti.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: abs(`/progetti/${p.slug}/`), name: `${p.name} – ${p.city}` })) };
+const count = (c: string) => progetti.filter((p) => p.categoria === c).length;
+const foto = progetti.reduce((n, p) => n + p.gallery.length, 0);
+---
+
+<Base footerCta={false}
+  title="Progetti: restauri, opere pubbliche, eventi | Arch. Casari"
+  description="I progetti dello studio Matteo Casari di Mirandola: restauro del Cippo Tre Martiri, cimitero di San Possidonio, Villa Molza, villette in X-LAM, dehor, concorsi, piani di sicurezza per eventi e studi acustici."
+  image="progetti/rotonda-mirandola/render-01"
+  overlay
+  crumbs={crumbs}
+  pageType="CollectionPage"
+  schema={[list]}
+>
+  <PageHero image="progetti/rotonda-mirandola/render-01" eyebrow="Progetti" title="Vent’anni di lavoro *nella bassa modenese*" text={`${progetti.length} progetti e ${foto} immagini originali: restauri e opere pubbliche, architettura e urbanistica, studi, manifestazioni, acustica, cantieri e concorsi.`} crumbs={crumbs} />
+
+  <section class="container-site py-10 md:py-14">
+    <div class="filter-bar sticky top-[5.5rem] z-30 mb-8 overflow-x-auto rounded-2xl bg-white/95 py-3 backdrop-blur" role="toolbar" aria-label="Filtra per categoria">
+      <div class="flex gap-2 whitespace-nowrap lg:flex-wrap">
+        <button type="button" data-filter="" aria-pressed="true" class="filter-btn">Tutti <span>{progetti.length}</span></button>
+        {categorie.map((c) => <button type="button" data-filter={c} aria-pressed="false" class="filter-btn"><i class:list={["inline-block size-2 rounded-[1px]", coloreCategoria(c)]} aria-hidden="true"></i>{c} <span>{count(c)}</span></button>)}
+      </div>
+    </div>
+    <div id="griglia" class="grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+      {progetti.map((p) => <ProjectCard p={p} headingLevel="h2" />)}
+    </div>
+  </section>
+
+  <section class="bg-sand-light py-10 md:py-12" aria-labelledby="iniziative-title">
+    <div class="container-site">
+      <h2 id="iniziative-title" class="text-h2 reveal">Altre <em class="text-ink">iniziative</em></h2>
+      <div class="mt-6 grid gap-5 md:grid-cols-2">
+        {iniziative.map((x) => (
+          <article class="reveal rounded-2xl bg-white p-6 ring-1 ring-line md:p-7">
+            <p class="text-[0.7rem] font-bold uppercase tracking-[0.14em] text-ink">{x.place}{x.year && ` · ${x.year}`}</p>
+            <h3 class="mt-2 text-h3">{x.title}</h3>
+            <p class="mt-3 leading-relaxed text-ink/75">{x.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  @reference "../../styles/global.css";
+  /* barra filtri: resta dentro la cornice della sezione; su mobile scorre in orizzontale senza barra di scorrimento,
+     con una sfumatura a destra che indica che ci sono altre categorie */
+  .filter-bar { scrollbar-width: none; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+  .filter-bar::-webkit-scrollbar { display: none; }
+  @media (max-width: 1023px) {
+    .filter-bar { mask-image: linear-gradient(90deg, #000 85%, transparent); -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); }
+  }
+  .filter-btn { @apply rounded-full border border-line px-4 py-2 text-xs font-bold uppercase tracking-[0.1em] transition-colors; }
+  .filter-btn span { @apply ml-1 opacity-50; }
+  .filter-btn i { @apply mr-2; }
+  .filter-btn:hover { @apply border-ink; }
+  .filter-btn[aria-pressed="true"] { @apply border-ink bg-sun text-ink; }
+</style>
+
+<script>
+  const grid = document.getElementById("griglia")!;
+  const btns = document.querySelectorAll<HTMLButtonElement>("[data-filter]");
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const apply = (c: string) => {
+    btns.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.filter === c)));
+    grid.querySelectorAll<HTMLElement>("[data-cat]").forEach((el) => { el.hidden = !!c && el.dataset.cat !== c; if (!el.hidden) el.classList.add("is-in"); });
+    history.replaceState(null, "", c ? `#${encodeURIComponent(c)}` : location.pathname);
+  };
+  btns.forEach((b) => b.addEventListener("click", () => {
+    apply(b.dataset.filter!);
+    // su mobile la barra scorre in orizzontale: centra la categoria scelta (solo la barra, non la pagina)
+    const bar = b.closest<HTMLElement>(".filter-bar");
+    if (bar && bar.scrollWidth > bar.clientWidth) bar.scrollTo({ left: b.offsetLeft - (bar.clientWidth - b.offsetWidth) / 2, behavior: reduce ? "auto" : "smooth" });
+  }));
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h) apply(h);
+</script>

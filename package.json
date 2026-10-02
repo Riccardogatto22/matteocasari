@@ -1,0 +1,25 @@
+{
+  "name": "matteo-casari-architetto",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Matteo Casari Architetto: studio di architettura a Mirandola (MO). Sito statico Astro + Tailwind.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "media-map": "python3 scripts/media-map.py",
+    "fetch-media": "node scripts/fetch-media.mjs && node scripts/og-images.mjs",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.4",
+    "@tailwindcss/vite": "^4.3.3",
+    "astro": "^5.18.2",
+    "tailwindcss": "^4.3.3"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.0",
+    "typescript": "^5.9.3"
+  }
+}

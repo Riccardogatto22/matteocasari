@@ -1,0 +1,34 @@
+---
+// Immagine responsive con placeholder sfocato (LQIP) e colore dominante mentre carica.
+import { media } from "../lib/media";
+
+interface Props {
+  id: string;
+  alt?: string;
+  sizes?: string;
+  class?: string;
+  eager?: boolean;
+  position?: string;
+  [key: string]: unknown;
+}
+const { id, alt, sizes = "100vw", class: cls, eager = false, position, ...rest } = Astro.props;
+const m = media(id);
+const style = [`background-image:url(${m.lqip})`, `background-color:${m.color}`, "background-size:cover", position && `object-position:${position};background-position:${position}`]
+  .filter(Boolean)
+  .join(";");
+---
+
+<img
+  src={m.src}
+  srcset={m.srcset}
+  sizes={sizes}
+  width={m.w}
+  height={m.h}
+  alt={alt ?? m.alt}
+  loading={eager ? "eager" : "lazy"}
+  decoding={eager ? "sync" : "async"}
+  fetchpriority={eager ? "high" : undefined}
+  class={cls}
+  style={style}
+  {...rest}
+/>

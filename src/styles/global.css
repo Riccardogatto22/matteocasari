@@ -1,0 +1,281 @@
+@import "tailwindcss";
+
+/* Font originali del sito (Fjalla One per i titoli, Lato per il testo), self-hosted: nessuna chiamata a Google Fonts */
+@font-face {
+  font-family: "Fjalla One";
+  src: url("/fonts/fjalla-one-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/lato-latin-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/lato-latin-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/lato-latin-700.woff2") format("woff2");
+  font-weight: 600 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/lato-latin-900.woff2") format("woff2");
+  font-weight: 800 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Palette originale di matteocasariarchitetto.weebly.com:
+   nero dell'header, giallo #FFC800 della voce di menu attiva, rosso #8D2424 e verde #508D24 del titolo "MATTEO CASARI @RCHITETTO",
+   grigio #666 del testo. Il rosso sostituisce il giallo per i testi su fondo chiaro (contrasto AA).
+   Colori del logo (quadranti e angoli): rosso, giallo, verde e blu, usati come accenti di identità
+   (barra a quattro colori, marcatori, numerazioni, categorie). Le varianti "-light" servono su fondo nero. */
+@theme {
+  --font-sans: "Lato", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Fjalla One", "Arial Narrow", ui-sans-serif, sans-serif;
+
+  --color-ink: #0f0f0f;
+  --color-ink-2: #1b1b1b;
+  --color-ink-3: #2b2b2b;
+  --color-sun: #ffc800;
+  --color-sun-light: #ffd84d;
+  --color-brick: #8d2424;
+  --color-leaf: #508d24;
+  --color-sand: #f0efec;
+  --color-sand-light: #f7f7f5;
+  --color-stone: #666666;
+  --color-line: #e2e1dd;
+
+  --color-logo-red: #c21c41;
+  --color-logo-red-light: #ee5a77;
+  --color-logo-yellow: #d3d02f;
+  --color-logo-green: #458c40;
+  --color-logo-green-light: #85b952;
+  --color-logo-blue: #23529c;
+  --color-logo-blue-light: #6f9be0;
+
+  --ease-out-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+@utility text-display { font-size: clamp(2.5rem, 4.6vw + 1rem, 5.25rem); line-height: 1.04; letter-spacing: 0; }
+@utility text-h1 { font-size: clamp(2.125rem, 3vw + 1rem, 4rem); line-height: 1.08; letter-spacing: 0; }
+@utility text-h2 { font-size: clamp(1.7rem, 2vw + 1rem, 2.75rem); line-height: 1.12; letter-spacing: 0; }
+@utility text-h3 { font-size: clamp(1.25rem, 0.9vw + 0.85rem, 1.6rem); line-height: 1.22; }
+@utility text-lead { font-size: clamp(1.05rem, 0.4vw + 0.95rem, 1.25rem); line-height: 1.65; }
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+  h1, h2, h3, h4 {
+    @apply font-heading font-normal;
+    text-wrap: balance;
+  }
+  /* Fjalla One non ha il corsivo: l'enfasi nei titoli è solo di colore */
+  :is(h1, h2, h3, h4) em { font-style: normal; }
+  p { text-wrap: pretty; }
+  ::selection { background: var(--color-sun); color: var(--color-ink); }
+  :focus-visible { outline: 2px solid var(--color-ink); outline-offset: 3px; }
+  .on-dark :focus-visible { outline-color: var(--color-sun); }
+  img { max-width: 100%; height: auto; }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-[1392px] px-5 sm:px-8 lg:px-12;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.22em] text-ink;
+  }
+  /* marcatore a quattro quadranti, come il logo (giallo, verde / blu, rosso) */
+  .eyebrow::before {
+    content: "";
+    display: inline-block;
+    width: 0.85em;
+    height: 0.85em;
+    margin-right: 0.7em;
+    vertical-align: -0.08em;
+    border-radius: 1px;
+    background: conic-gradient(var(--color-logo-green) 0 25%, var(--color-logo-red) 0 50%, var(--color-logo-blue) 0 75%, var(--color-logo-yellow) 0);
+  }
+  /* barra a quattro colori, come gli angoli del logo */
+  .logo-bar {
+    background: linear-gradient(90deg, var(--color-logo-red) 0 25%, var(--color-logo-yellow) 0 50%, var(--color-logo-green) 0 75%, var(--color-logo-blue) 0);
+  }
+  .on-dark .eyebrow, .eyebrow-light { @apply text-white; }
+
+  .btn {
+    @apply rounded-full inline-flex items-center justify-center gap-2 px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.14em] transition-colors duration-200;
+  }
+  /* --ihb-fill: colore che riempie il pulsante al passaggio del mouse; --ihb-fg: colore del testo con la freccia */
+  /* gialli e neri mantengono il loro colore anche al passaggio del mouse (si muovono solo testo e freccia) */
+  .btn-primary { @apply bg-sun text-ink; --ihb-fill: var(--color-sun); --ihb-fg: var(--color-ink); }
+  .btn-brick { @apply bg-brick text-white; --ihb-fill: var(--color-ink); --ihb-fg: #fff; }
+  .btn-dark { @apply bg-ink text-white; --ihb-fill: var(--color-ink); --ihb-fg: #fff; }
+  .btn-outline { @apply border border-ink text-ink; --ihb-fill: var(--color-ink); --ihb-fg: #fff; }
+  .btn-outline-light { @apply border border-white/80 text-white; --ihb-fill: var(--color-sun); --ihb-fg: var(--color-ink); }
+  /* senza JS: semplice cambio di colore */
+  .btn-primary:not(.ihb):hover { @apply bg-sun-light; }
+  .btn-dark:not(.ihb):hover { @apply bg-ink-3; }
+  .btn-outline:not(.ihb):hover { @apply bg-ink text-white; }
+  .btn-outline-light:not(.ihb):hover { @apply bg-white text-ink; }
+
+  /* Interactive hover button (src/lib/buttons.ts): il testo scivola a destra e svanisce, da destra entra
+     lo stesso testo con la freccia, il colore si espande da sinistra fino a riempire il pulsante */
+  /* Bordi puliti durante l'animazione:
+     - il colore cresce con un clip-path circolare (niente width/height/scale animati, che sgranano il bordo arrotondato);
+     - il pulsante ha un proprio livello di composizione (will-change + mask) così il ritaglio arrotondato resta antialiasato;
+     - a fine animazione anche fondo e bordo del pulsante prendono il colore di riempimento, così sul bordo non resta l'alone del colore di partenza. */
+  .ihb {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    will-change: transform;
+    -webkit-mask-image: -webkit-radial-gradient(white, black);
+    transition: background-color 0.2s 0.15s, border-color 0.2s 0.15s, color 0.2s;
+  }
+  /* Entrata e uscita non si sovrappongono: chi esce sparisce in fretta, chi entra parte con un breve ritardo.
+     (A riposo valgono le transizioni dell'uscita dal mouse, in :hover quelle dell'entrata.) */
+  .ihb-label {
+    position: relative;
+    z-index: 1;
+    display: inline-block;
+    transition: transform 0.35s cubic-bezier(0.33, 1, 0.68, 1) 0.08s, opacity 0.25s ease-out 0.1s;
+  }
+  .ihb-hover {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    color: var(--ihb-fg);
+    opacity: 0;
+    transform: translateX(3rem);
+    transition: transform 0.3s cubic-bezier(0.33, 1, 0.68, 1), opacity 0.12s ease-in;
+  }
+  .ihb-hover svg { width: 1rem; height: 1rem; flex: none; }
+  .ihb-dot {
+    position: absolute;
+    inset: -1px;
+    z-index: 0;
+    border-radius: inherit;
+    background: var(--ihb-fill);
+    clip-path: circle(0 at 1.2rem 50%);
+    transition: clip-path 0.35s cubic-bezier(0.33, 1, 0.68, 1);
+  }
+  .ihb:is(:hover, :focus-visible) { background-color: var(--ihb-fill); border-color: var(--ihb-fill); }
+  .ihb:is(:hover, :focus-visible) .ihb-label { transform: translateX(3rem); opacity: 0; transition: transform 0.3s cubic-bezier(0.33, 1, 0.68, 1), opacity 0.12s ease-in; }
+  .ihb:is(:hover, :focus-visible) .ihb-hover { transform: translateX(-0.25rem); opacity: 1; transition: transform 0.35s cubic-bezier(0.33, 1, 0.68, 1) 0.08s, opacity 0.25s ease-out 0.1s; }
+  .ihb:is(:hover, :focus-visible) .ihb-dot { clip-path: circle(150% at 1.2rem 50%); }
+  .ihb:not(:hover):not(:focus-visible) { transition-delay: 0s; }
+  @media (prefers-reduced-motion: reduce) {
+    .ihb, .ihb-label, .ihb-hover, .ihb-dot { transition: none !important; }
+  }
+
+  /* Voci della navbar: lineetta gialla che entra da sinistra al passaggio del mouse ed esce verso destra;
+     sulla pagina attiva resta visibile */
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0.625rem;
+    right: 0.625rem;
+    bottom: 0.2rem;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--color-sun);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.45s var(--ease-out-soft);
+  }
+  .nav-link:hover::after, .nav-link:focus-visible::after, .group.open > .nav-link::after { transform: scaleX(1); transform-origin: left; }
+  .nav-link.is-active::after { transform: scaleX(1); transform-origin: left; }
+  @media (prefers-reduced-motion: reduce) { .nav-link::after { transition: none; } }
+
+  .link-arrow {
+    @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-ink transition-[gap] hover:gap-3;
+  }
+  .on-dark .link-arrow { @apply text-sun; }
+
+  /* Testo lungo (articoli, servizi) */
+  .prose-mc { @apply text-[1.0625rem] leading-[1.8] text-ink/85; }
+  .prose-mc > * + * { margin-top: 0.85em; }
+  .prose-mc h2 { @apply mt-10 font-heading text-h2 text-ink; }
+  .prose-mc h3 { @apply mt-8 font-heading text-h3 text-ink; }
+  .prose-mc h4 { @apply mt-6 font-sans text-sm font-semibold uppercase tracking-[0.12em] text-ink; }
+  .prose-mc strong { @apply font-semibold text-ink; }
+  .prose-mc a { @apply text-ink underline decoration-sun/60 underline-offset-4 hover:decoration-ink; }
+  .prose-mc ul { @apply space-y-2 pl-0; }
+  .prose-mc ul > li { @apply relative pl-6; }
+  .prose-mc ul > li::before { content: ""; @apply absolute left-0 top-[0.8em] h-px w-3 bg-ink; }
+  .prose-mc hr { @apply my-9 border-line; }
+  .prose-mc table { @apply w-full border-collapse text-sm; }
+  /* testo lungo su fondo nero (strisce scure delle pagine servizio) */
+  .prose-dark { @apply text-white/80; }
+  .prose-dark :is(h2, h3, h4, strong) { @apply text-white; }
+  .prose-dark a { @apply text-white decoration-sun hover:decoration-white; }
+  .prose-dark ul > li::before { @apply bg-sun; }
+  .prose-dark hr { @apply border-white/15; }
+  .prose-mc th, .prose-mc td { @apply border-b border-line px-3 py-2 text-left; }
+
+  /* Comparsa allo scroll (attiva solo con JS): blocchi che salgono, titoli parola per parola, immagini che si posano */
+  .js .reveal { opacity: 0; transform: translateY(36px); transition: opacity 1s var(--ease-out-soft), transform 1s var(--ease-out-soft); transition-delay: var(--d, 0ms); }
+  .js .reveal.is-in, .reveal-all .reveal { opacity: 1; transform: none; }
+  .js .reveal img { transform: scale(1.08); transition: transform 1.6s var(--ease-out-soft); transition-delay: var(--d, 0ms); }
+  .js .reveal.is-in img, .reveal-all .reveal img { transform: none; }
+  .js .reveal.is-in .zoom-img { transition-duration: 1.2s; }
+  .group:hover img.zoom-img, .js .group:hover img.zoom-img { transform: scale(1.04); }
+  .js .split .w { display: inline-block; opacity: 0; transform: translateY(0.45em); filter: blur(4px); transition: opacity 0.8s var(--ease-out-soft), transform 0.8s var(--ease-out-soft), filter 0.8s var(--ease-out-soft); transition-delay: calc(var(--d, 0ms) + var(--i) * 55ms); }
+  .js .split.is-in .w, .reveal-all .split .w { opacity: 1; transform: none; filter: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .js .reveal, .js .reveal img, .js .split .w { opacity: 1; transform: none; filter: none; transition: none; }
+  }
+
+  /* Cornice gialla per sezione: un unico riquadro ad angoli arrotondati attorno a titoletto, titolo, testo e contenuti
+     di ogni sezione, allineato al contenitore della pagina. Esclusi: hero (data-hero), sezioni annidate, pagine del blog. */
+  main[data-frames] section:not([data-hero]):not(section section) { position: relative; }
+  main[data-frames] section:not([data-hero]):not(section section)::before {
+    content: "";
+    position: absolute;
+    top: 0.75rem;
+    bottom: 0.75rem;
+    left: max(0.5rem, calc((100% - 1392px) / 2 + 0.5rem));
+    right: max(0.5rem, calc((100% - 1392px) / 2 + 0.5rem));
+    border: 1.5px solid var(--color-sun);
+    border-radius: 1.75rem;
+    pointer-events: none;
+  }
+
+  /* Immagini arrotondate: il contenitore ritaglia anche durante lo zoom (isolation per Safari) */
+  .img-r { @apply overflow-hidden rounded-2xl; isolation: isolate; }
+
+  /* Zoom lento sulle immagini delle card */
+  .zoom-img { @apply transition-transform duration-[1.2s] ease-[var(--ease-out-soft)]; }
+
+  /* Filigrana tipografica */
+  .watermark { @apply pointer-events-none absolute select-none text-white/[0.04]; }
+}

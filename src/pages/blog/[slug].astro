@@ -1,0 +1,74 @@
+---
+// Articoli del blog con gli URL originali (/blog/<slug>/)
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import Img from "../../components/Img.astro";
+import { abs, imageObject, PERSON } from "../../lib/schema";
+
+export async function getStaticPaths() {
+  const posts = await getCollection("blog");
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+const { post } = Astro.props;
+const d = post.data;
+const { Content } = await render(post);
+const path = Astro.url.pathname;
+const fmt = (x: Date) => x.toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" });
+const crumbs = [{ name: "Blog", path: "/blog/" }, { name: d.title.split(/[:–]/)[0].trim(), path }];
+const others = (await getCollection("blog")).filter((x) => x.id !== post.id).sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
+const article = {
+  "@type": "BlogPosting",
+  "@id": `${abs(path)}#articolo`,
+  headline: d.title,
+  description: d.description,
+  image: imageObject(d.cover),
+  datePublished: d.date.toISOString(),
+  dateModified: d.updated.toISOString(),
+  inLanguage: "it-IT",
+  articleSection: d.category,
+  author: { "@id": PERSON },
+  publisher: { "@id": abs("/#studio") },
+  mainEntityOfPage: { "@id": `${abs(path)}#webpage` },
+  isPartOf: { "@id": abs("/blog/#blog") },
+};
+---
+
+<Base footerCta={false} frames={false} title={[`${d.seoTitle ?? d.title} | Arch. Matteo Casari`, `${d.seoTitle ?? d.title} | Arch. Casari`].find((t) => t.length <= 65) ?? (d.seoTitle ?? d.title)} description={d.description} image={d.cover} crumbs={crumbs} ogType="article" published={d.date} modified={d.updated} schema={[article]}>
+  <article>
+    <header class="container-site pb-8 pt-10 md:pt-14">
+      <p class="eyebrow mb-4">{d.category}</p>
+      <h1 class="text-h1 max-w-4xl">{d.title}</h1>
+      <p class="mt-5 text-sm text-stone">
+        Di <a href="/chi-sono/" class="underline underline-offset-2 hover:text-stone">Arch. Matteo Casari</a> · <time datetime={d.date.toISOString()}>{fmt(d.date)}</time>
+      </p>
+    </header>
+    <div class="container-site grid gap-10 pb-12 md:pb-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,44rem)_minmax(0,1fr)]">
+      <figure class="lg:col-start-1 lg:row-start-1">
+        <button type="button" data-lightbox={d.cover} class="block w-full overflow-hidden rounded-2xl bg-sand ring-1 ring-line lg:sticky lg:top-28" aria-label="Ingrandisci l’immagine">
+          <Img id={d.cover} eager sizes="(min-width:1024px) 22vw, 100vw" class="w-full" />
+        </button>
+      </figure>
+      <div class="prose-mc lg:col-start-2 lg:row-start-1"><Content /></div>
+      <aside class="self-start lg:sticky lg:top-28 lg:col-start-3 lg:row-start-1">
+        <div class="border-l-4 border-sun pl-5">
+          <p class="eyebrow mb-2">Ti serve un architetto?</p>
+          <p class="text-sm leading-relaxed text-ink/70">Lo studio di Mirandola segue progetti, cantieri, acustica e pratiche in tutta la bassa modenese.</p>
+          <a href="/contatti/#richiesta" class="link-arrow mt-3">Contatta lo studio <span aria-hidden="true">→</span></a>
+        </div>
+      </aside>
+    </div>
+  </article>
+  <section class="bg-sand-light py-10 md:py-12">
+    <div class="container-site">
+      <p class="eyebrow mb-3">Continua a leggere</p>
+      <div class="mt-6 grid gap-6 md:grid-cols-3">
+        {others.map((x) => (
+          <a href={`/blog/${x.id}/`} class="group flex gap-4">
+            <div class="aspect-square w-24 shrink-0 overflow-hidden rounded-xl bg-sand"><Img id={x.data.cover} sizes="6rem" class="size-full object-cover object-top" /></div>
+            <h2 class="text-[1.15rem] leading-snug group-hover:text-stone">{x.data.title}</h2>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>

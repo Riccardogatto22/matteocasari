@@ -1,0 +1,39 @@
+// llms.txt: indice leggibile dai motori generativi (GEO). https://llmstxt.org
+import type { APIRoute } from "astro";
+import { getCollection } from "astro:content";
+import { site, qualifiche } from "../data/site";
+import { servizi } from "../data/servizi";
+import { progetti } from "../data/progetti";
+import { plain } from "../lib/md";
+
+export const GET: APIRoute = async () => {
+  const posts = (await getCollection("blog")).sort((a, b) => +b.data.date - +a.data.date);
+  const u = (p: string) => new URL(p, site.url).href;
+  const txt = `# ${site.name} – Studio di architettura a Mirandola (MO)
+
+> ${site.description}
+
+- Titolare: Arch. Matteo Casari, nato a Mirandola nel 1978, laurea in Architettura all'Università di Firenze (2004), studio aperto nel 2007, consigliere dell'Ordine degli Architetti della Provincia di Modena dal 2025
+- Qualifiche: ${qualifiche.join("; ")}
+- Indirizzo: ${site.address.street}, ${site.address.postalCode} ${site.address.city} (${site.address.province}), ${site.address.region}
+- Contatti: ${site.phone.label} · ${site.email}
+- Zona servita: ${site.areaServed.join(", ")}
+- P. IVA: ${site.piva}
+- Testo completo per LLM: ${u("/llms-full.txt")}
+
+## Servizi
+${servizi.map((s) => `- [${s.name}](${u(`/${s.slug}/`)}): ${s.short}`).join("\n")}
+- [Sistemi costruttivi: Light Steel Frame e Isotex](${u("/sistemi-costruttivi/")}): definizione, prestazioni, fasi di cantiere e confronto con muratura e cemento armato
+
+## Progetti
+${progetti.map((p) => `- [${p.name} – ${p.city} (${p.province})](${u(`/progetti/${p.slug}/`)}): ${p.categoria}, ${p.tipologia}${p.year !== "—" ? `, ${p.year}` : ""}. ${plain(p.intro)}`).join("\n")}
+
+## Studio
+- [Chi sono](${u("/chi-sono/")}): biografia, qualifiche, incarichi, FAQ
+- [Contatti e dove siamo](${u("/contatti/")})
+
+## Blog
+${posts.map((p) => `- [${p.data.title}](${u(`/blog/${p.id}/`)}): ${p.data.description}`).join("\n")}
+`;
+  return new Response(txt, { headers: { "Content-Type": "text/plain; charset=utf-8" } });
+};

@@ -1,0 +1,2574 @@
+[
+ {
+  "id": "brand/since-2005",
+  "file": "since-2005_orig.png",
+  "alt": "Matteo Casari Architetto, attivo dal 2005"
+ },
+ {
+  "id": "brand/bandiera",
+  "file": "bandiera-italiana-italia_orig.jpg",
+  "alt": "Bandiera italiana: studio di architettura italiano, a Mirandola (MO)"
+ },
+ {
+  "id": "home/architettura",
+  "file": "1520324753.jpeg",
+  "alt": "Architettura contemporanea con facciata curva in pannelli chiari contro il cielo, immagine di apertura dello studio",
+  "og": true
+ },
+ {
+  "id": "home/progetto-su-carta",
+  "file": "_1417356786_orig.png",
+  "alt": "Mano che indica una pianta architettonica con compasso e matita: lo studio al lavoro su un progetto",
+  "og": true
+ },
+ {
+  "id": "home/mappa-servizi",
+  "file": "immagine-2025-07-09-080900_orig.jpg",
+  "alt": "Mappa dei servizi dello studio: pratiche, progettazione, perizie, sicurezza, acustica, modellazione 3D e detrazioni fiscali"
+ },
+ {
+  "id": "home/processo",
+  "file": "immagine-2025-07-09-080025_orig.jpg",
+  "alt": "Processo di gestione del progetto in quattro fasi: studi preliminari, progettazione integrale, direzione dei lavori, completamento"
+ },
+ {
+  "id": "chi-sono/ritratto",
+  "file": "foto-matteo-casari-copia_orig.jpg",
+  "alt": "Ritratto dell'architetto Matteo Casari, Mirandola",
+  "og": true
+ },
+ {
+  "id": "chi-sono/ordine-architetti",
+  "file": "immagine-2025-04-19-101013_orig.jpg",
+  "alt": "Logo dell'Ordine degli Architetti PPC della Provincia di Modena, di cui Matteo Casari è consigliere"
+ },
+ {
+  "id": "chi-sono/ritratto-studio",
+  "file": "_2947458_orig.jpg",
+  "alt": "Matteo Casari, architetto, nei primi anni di attività dello studio"
+ },
+ {
+  "id": "chi-sono/tavola-1",
+  "file": "_3960291_orig.jpg",
+  "alt": "Tavola di sintesi dei concorsi di architettura dello studio Matteo Casari"
+ },
+ {
+  "id": "chi-sono/tavola-2",
+  "file": "_8436626_orig.jpg",
+  "alt": "Tavola di sintesi dei progetti di nuova costruzione dello studio"
+ },
+ {
+  "id": "chi-sono/tavola-3",
+  "file": "_2812333_orig.jpg",
+  "alt": "Tavola di sintesi dei restauri: Villa Molza e altri interventi su edifici storici"
+ },
+ {
+  "id": "chi-sono/tavola-4",
+  "file": "_9588346_orig.jpg",
+  "alt": "Tavola di sintesi dei piani urbanistici e delle lottizzazioni progettate"
+ },
+ {
+  "id": "progettazione/progetti-edili",
+  "file": "napkin-3_orig.jpg",
+  "alt": "Infografica dei progetti edili seguiti dallo studio: dalla costruzione di edifici alla progettazione d'interni"
+ },
+ {
+  "id": "progettazione/gru-cantiere",
+  "file": "5179845-0935-edili_orig.jpg",
+  "alt": "Gru e strutture in costruzione osservate da un tecnico con casco: progettazione e direzione lavori"
+ },
+ {
+  "id": "progettazione/cantiere-tramonto",
+  "file": "94_orig.jpg",
+  "alt": "Cantiere edile al tramonto con gru e struttura in costruzione",
+  "og": true
+ },
+ {
+  "id": "progettazione/tecnici-cantiere",
+  "file": "c9a33a5f743d21dd1c8ad64a11b7ea_orig.jpg",
+  "alt": "Tecnici con gilet e casco in cantiere durante un sopralluogo"
+ },
+ {
+  "id": "progettazione/sopralluogo",
+  "file": "img-concorso-buone-pratiche-cantieri-2019_orig.jpg",
+  "alt": "Direttore lavori e tecnici in cantiere indicano la struttura in costruzione"
+ },
+ {
+  "id": "progettazione/schizzo",
+  "file": "page-layouts-2808896_orig.jpeg",
+  "alt": "Architetto che disegna uno schizzo di progetto alla scrivania vicino alla finestra"
+ },
+ {
+  "id": "progettazione/collaudo",
+  "file": "unnamed_orig.jpg",
+  "alt": "Tavole di progetto arrotolate su un tavolo: documentazione per il collaudo"
+ },
+ {
+  "id": "interni/sala-da-pranzo",
+  "file": "page-layouts-4078890_orig.jpg",
+  "alt": "Architettura d'interni: zona pranzo con tavolo in legno, sedie di design e luce naturale",
+  "og": true
+ },
+ {
+  "id": "interni/living-1",
+  "file": "whatsapp-image-2026-05-05-at-17-42-00_orig.jpeg",
+  "alt": "Soggiorno mansardato con travi in legno a vista, divano chiaro e cucina aperta"
+ },
+ {
+  "id": "interni/living-2",
+  "file": "whatsapp-image-2026-05-05-at-17-42-03_orig.jpeg",
+  "alt": "Living luminoso sotto il tetto in legno con grandi vetrate, divano e zona pranzo"
+ },
+ {
+  "id": "rendering/evoluzione",
+  "file": "napkin-6_orig.jpg",
+  "alt": "Infografica sull'evoluzione dei servizi di rendering architettonico in sei punti",
+  "og": true
+ },
+ {
+  "id": "bonus/sismabonus",
+  "file": "immagine-2025-07-09-131224_orig.jpg",
+  "alt": "Detrazioni Sismabonus per tipologia di intervento: rinforzo strutturale e ristrutturazione di condominio e abitazione",
+  "og": true
+ },
+ {
+  "id": "bonus/tabella-detrazioni",
+  "file": "poster-manuale-condominio-page-0001_orig.jpg",
+  "alt": "Tabella ENEA delle detrazioni fiscali per i condomini: aliquote dal 36% al 90% per tipo di intervento"
+ },
+ {
+  "id": "bonus/rischio-sismico",
+  "file": "immagine-2025-07-09-130254_orig.jpg",
+  "alt": "Classificazione del rischio sismico delle costruzioni: dalla classe A+ alla classe G"
+ },
+ {
+  "id": "acustica/spettro-rumore",
+  "file": "napkin-7_orig.jpg",
+  "alt": "Spettro di valutazione del rumore: studio previsionale, impatto acustico, rischio rumore e vibrazioni",
+  "og": true
+ },
+ {
+  "id": "acustica/attestato",
+  "file": "_4932877_orig.jpg",
+  "alt": "Attestato della Provincia di Modena: riconoscimento di tecnico competente in acustica ambientale di Matteo Casari"
+ },
+ {
+  "id": "acustica/fonometro",
+  "file": "1-1_orig.jpg",
+  "alt": "Fonometro su treppiede a bordo piscina durante un collaudo acustico in opera"
+ },
+ {
+  "id": "acustica/isolamento",
+  "file": "991964_orig.jpg",
+  "alt": "Cuffie antirumore attorno a una casetta: isolamento acustico degli edifici"
+ },
+ {
+  "id": "energia/casi-ape",
+  "file": "napkin-9_orig.jpg",
+  "alt": "Casi di obbligo dell'Attestato di Prestazione Energetica (APE): vendita, affitto, nuove costruzioni, ristrutturazioni"
+ },
+ {
+  "id": "energia/ape-emilia-romagna",
+  "file": "5642321_orig.jpg",
+  "alt": "Esempio di attestato di certificazione energetica della Regione Emilia-Romagna con classe energetica F"
+ },
+ {
+  "id": "energia/classi",
+  "file": "9329147_orig.jpg",
+  "alt": "Frecce colorate delle classi energetiche degli edifici dalla A alla G",
+  "og": true
+ },
+ {
+  "id": "giardini/percorso",
+  "file": "28-giardini-incubo-blog02_orig.jpg",
+  "alt": "Giardino progettato con percorso curvo in legno, prato e aiuole in pietra",
+  "og": true
+ },
+ {
+  "id": "giardini/pensile",
+  "file": "giardino-pensile-10_orig.jpg",
+  "alt": "Giardino pensile con prato, alberi, piante e tavolo in legno visto dall'alto"
+ },
+ {
+  "id": "giardini/attestato",
+  "file": "attestato-e-pv15-casari-matteo-75344_orig.jpg",
+  "alt": "Attestato di frequenza di Matteo Casari al corso Progettazione di aree ed edifici verdi"
+ },
+ {
+  "id": "giardini/giardino-moderno",
+  "file": "f2991694-fd0a-42e5-8243-210e8dd472eb_orig.jpg",
+  "alt": "Giardino moderno con fioriere in cemento, ghiaia e pergola"
+ },
+ {
+  "id": "sicurezza/ruolo-studio",
+  "file": "napkin-10_orig.jpg",
+  "alt": "Infografica sulla sicurezza nei cantieri: piani di sicurezza, coordinamento, controlli periodici e documentazione",
+  "og": true
+ },
+ {
+  "id": "sicurezza/attestato",
+  "file": "_5829715_orig.jpg",
+  "alt": "Attestato di frequenza di Matteo Casari al corso di coordinatore per la sicurezza in fase di progettazione ed esecuzione"
+ },
+ {
+  "id": "sicurezza/casco",
+  "file": "1337138_orig.jpg",
+  "alt": "Casco giallo da cantiere, metro e tavole di progetto: sicurezza nei cantieri"
+ },
+ {
+  "id": "sicurezza/banner",
+  "file": "slide-sicurezza-cantieri_orig.jpeg",
+  "alt": "Casco da cantiere con cuffie e occhiali di protezione: coordinamento della sicurezza nei cantieri edili"
+ },
+ {
+  "id": "valutazioni/edifici",
+  "file": "3339509_orig.jpg",
+  "alt": "Edifici residenziali moderni illuminati al crepuscolo: stima del valore di mercato degli immobili",
+  "og": true
+ },
+ {
+  "id": "valutazioni/standard",
+  "file": "immagine-2025-07-09-122902_orig.jpg",
+  "alt": "Percorso verso valutazioni immobiliari standardizzate: standard internazionali, conformità ABI, certificazione ISO"
+ },
+ {
+  "id": "valutazioni/stima",
+  "file": "9911893_orig.jpg",
+  "alt": "Casa, calcolatrice e grafico in crescita: perizie e valutazioni immobiliari"
+ },
+ {
+  "id": "valutazioni/conformita",
+  "file": "immagine-2025-07-09-130453_orig.jpg",
+  "alt": "Infografica sulla conformità edilizia e urbanistica: responsabilità del venditore, dichiarazione del tecnico, obbligatorietà regionale"
+ },
+ {
+  "id": "eventi/piano-sicurezza",
+  "file": "napkin-12_orig.jpg",
+  "alt": "Piano di sicurezza per eventi pubblici: misure di prevenzione, valutazione dei rischi, organizzazione e procedure di emergenza",
+  "og": true
+ },
+ {
+  "id": "eventi/normative",
+  "file": "napkin-13_orig.jpg",
+  "alt": "Evoluzione delle normative sulla sicurezza degli eventi pubblici dal 2017 al 2022"
+ },
+ {
+  "id": "eventi/misure",
+  "file": "napkin-14_orig.jpg",
+  "alt": "Misure di sicurezza per eventi: sicurezza fisica, personale, segnaletica, comunicazione, gestione dell'affollamento, antincendio"
+ },
+ {
+  "id": "eventi/piazza-concerto",
+  "file": "occupazione-suolo-pubblico-per-l-organizzazione-di-eventi-e-manifestazioni-temporanee-imagefull_orig.png",
+  "alt": "Concerto serale in una piazza storica gremita di pubblico: manifestazione temporanea su suolo pubblico"
+ },
+ {
+  "id": "eventi/concerto-200",
+  "file": "da-usare-nel-sito-jpg_orig.jpg",
+  "alt": "Pubblico seduto sul prato davanti al palco illuminato: manifestazione di pubblico spettacolo fino a 200 persone"
+ },
+ {
+  "id": "sistemi/lsf-01",
+  "file": "immagine-2026-08-11-134156_orig.jpg",
+  "alt": "Struttura in Light Steel Frame: telaio in acciaio zincato di un edificio in costruzione",
+  "og": true
+ },
+ {
+  "id": "sistemi/lsf-02",
+  "file": "immagine-2026-08-11-125116_orig.jpg",
+  "alt": "Light Steel Frame, struttura in acciaio zincato a freddo per l'edilizia leggera"
+ },
+ {
+  "id": "sistemi/lsf-03",
+  "file": "immagine-2026-08-11-125337_orig.jpg",
+  "alt": "Cos'è il Light Steel Frame: definizione e dati tecnici del sistema"
+ },
+ {
+  "id": "sistemi/lsf-04",
+  "file": "immagine-2026-08-11-125453_orig.jpg",
+  "alt": "Stratigrafia della parete in Light Steel Frame"
+ },
+ {
+  "id": "sistemi/lsf-05",
+  "file": "immagine-2026-08-11-125654_orig.jpg",
+  "alt": "Perché scegliere l'LSF: velocità, leggerezza, precisione, sismica, efficienza, sostenibilità"
+ },
+ {
+  "id": "sistemi/lsf-06",
+  "file": "immagine-2026-08-11-125859_orig.jpg",
+  "alt": "Come si realizza un edificio in LSF: le cinque fasi di cantiere"
+ },
+ {
+  "id": "sistemi/lsf-07",
+  "file": "immagine-2026-08-11-130026_orig.jpg",
+  "alt": "LSF a confronto con la muratura tradizionale"
+ },
+ {
+  "id": "sistemi/lsf-08",
+  "file": "immagine-2026-08-11-130331_orig.jpg",
+  "alt": "Valuta l'LSF per il tuo prossimo progetto"
+ },
+ {
+  "id": "sistemi/isotex-01",
+  "file": "immagine-2026-08-11-135735_orig.jpg",
+  "alt": "Blocchi cassero Isotex in legno cemento posati in cantiere con armature",
+  "og": true
+ },
+ {
+  "id": "sistemi/isotex-02",
+  "file": "immagine-2026-08-11-131115_orig.jpg",
+  "alt": "Isotex, blocchi cassero in legno cemento per pareti portanti gettate in opera"
+ },
+ {
+  "id": "sistemi/isotex-03",
+  "file": "immagine-2026-08-11-131237_orig.jpg",
+  "alt": "Cos'è il sistema Isotex: definizione e dati tecnici"
+ },
+ {
+  "id": "sistemi/isotex-04",
+  "file": "immagine-2026-08-11-131346_orig.jpg",
+  "alt": "Come lavora il blocco cassero Isotex"
+ },
+ {
+  "id": "sistemi/isotex-05",
+  "file": "immagine-2026-08-11-131510_orig.jpg",
+  "alt": "Perché scegliere Isotex: sismica, fuoco, termica, acustica, cantiere, materiali"
+ },
+ {
+  "id": "sistemi/isotex-06",
+  "file": "immagine-2026-08-11-131642_orig.jpg",
+  "alt": "Come si realizza una parete Isotex: le cinque fasi"
+ },
+ {
+  "id": "sistemi/isotex-07",
+  "file": "immagine-2026-08-11-131745_orig.jpg",
+  "alt": "Isotex a confronto con il sistema a travi e pilastri"
+ },
+ {
+  "id": "sistemi/isotex-08",
+  "file": "immagine-2026-08-11-131907_orig.jpg",
+  "alt": "Valuta il sistema Isotex per il tuo progetto"
+ },
+ {
+  "id": "progetti/cippo-tre-martiri/prima-dopo",
+  "file": "immagine-2026-04-23-182120_orig.jpg",
+  "alt": "Cippo Tre Martiri a Cavezzo: confronto prima e dopo il restauro con la policromia in rosso RAL 3003 e 3000",
+  "og": true
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-01",
+  "file": "img-9049_orig.jpg",
+  "alt": "Cimitero di San Possidonio: nuova copertura in lamiera grecata coibentata e lucernari",
+  "og": true
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-02",
+  "file": "img-9050_orig.jpg",
+  "alt": "Cimitero di San Possidonio: nuova copertura in lamiera grecata coibentata e lucernari"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-03",
+  "file": "whatsapp-image-2025-08-28-at-10-24-37_orig.jpeg",
+  "alt": "Cimitero di San Possidonio: nuova copertura in lamiera grecata coibentata e lucernari"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-04",
+  "file": "whatsapp-image-2025-08-28-at-10-24-30-1_orig.jpeg",
+  "alt": "Cimitero di San Possidonio: nuova copertura in lamiera grecata coibentata e lucernari"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-05",
+  "file": "whatsapp-image-2025-08-28-at-10-24-30_orig.jpeg",
+  "alt": "Cimitero di San Possidonio: nuova copertura in lamiera grecata coibentata e lucernari"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-06",
+  "file": "whatsapp-image-2025-08-28-at-10-24-31-1_orig.jpeg",
+  "alt": "Cimitero di San Possidonio: nuova copertura in lamiera grecata coibentata e lucernari"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-07",
+  "file": "whatsapp-image-2025-08-28-at-10-24-31-2_orig.jpeg",
+  "alt": "Cimitero di San Possidonio: nuova copertura in lamiera grecata coibentata e lucernari"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-08",
+  "file": "whatsapp-image-2025-08-28-at-10-24-31_orig.jpeg",
+  "alt": "Cimitero di San Possidonio: nuova copertura in lamiera grecata coibentata e lucernari"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-09",
+  "file": "whatsapp-image-2025-08-28-at-10-24-32_orig.jpeg",
+  "alt": "Cimitero di San Possidonio: nuova copertura in lamiera grecata coibentata e lucernari"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-10",
+  "file": "whatsapp-image-2025-08-28-at-10-24-34-1_orig.jpeg",
+  "alt": "Cimitero di San Possidonio: nuova copertura in lamiera grecata coibentata e lucernari"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-11",
+  "file": "whatsapp-image-2025-08-28-at-10-24-34_orig.jpeg",
+  "alt": "Cimitero di San Possidonio: nuova copertura in lamiera grecata coibentata e lucernari"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-12",
+  "file": "whatsapp-image-2025-08-28-at-10-24-35-1_orig.jpeg",
+  "alt": "Cimitero di San Possidonio: nuova copertura in lamiera grecata coibentata e lucernari"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-13",
+  "file": "whatsapp-image-2025-08-28-at-10-24-35_orig.jpeg",
+  "alt": "Cimitero di San Possidonio: nuova copertura in lamiera grecata coibentata e lucernari"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-14",
+  "file": "whatsapp-image-2025-08-28-at-10-24-36-1_orig.jpeg",
+  "alt": "Cimitero di San Possidonio: nuova copertura in lamiera grecata coibentata e lucernari"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-15",
+  "file": "whatsapp-image-2025-08-28-at-10-24-36-2_orig.jpeg",
+  "alt": "Cimitero di San Possidonio: nuova copertura in lamiera grecata coibentata e lucernari"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-16",
+  "file": "whatsapp-image-2025-08-28-at-10-24-36_orig.jpeg",
+  "alt": "Cimitero di San Possidonio: nuova copertura in lamiera grecata coibentata e lucernari"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-17",
+  "file": "img-8680_orig.jpg",
+  "alt": "Cimitero di San Possidonio: nuovi cinerari in muratura durante i lavori"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-18",
+  "file": "img-8593_orig.jpg",
+  "alt": "Cimitero di San Possidonio: nuovi cinerari in muratura durante i lavori"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-19",
+  "file": "img-8594_orig.jpg",
+  "alt": "Cimitero di San Possidonio: nuovi cinerari in muratura durante i lavori"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-20",
+  "file": "img-8595_orig.jpg",
+  "alt": "Cimitero di San Possidonio: nuovi cinerari in muratura durante i lavori"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-21",
+  "file": "img-8596_orig.jpg",
+  "alt": "Cimitero di San Possidonio: nuovi cinerari in muratura durante i lavori"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-22",
+  "file": "img-8677_orig.jpg",
+  "alt": "Cimitero di San Possidonio: nuovi cinerari in muratura durante i lavori"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-23",
+  "file": "img-8678_orig.jpg",
+  "alt": "Cimitero di San Possidonio: nuovi cinerari in muratura durante i lavori"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-24",
+  "file": "img-8935_orig.jpg",
+  "alt": "Cimitero di San Possidonio: nuovi cinerari in muratura durante i lavori"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-25",
+  "file": "img-8931_orig.jpg",
+  "alt": "Cimitero di San Possidonio: nuovi cinerari in muratura durante i lavori"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-26",
+  "file": "img-8932_orig.jpg",
+  "alt": "Cimitero di San Possidonio: nuovi cinerari in muratura durante i lavori"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-27",
+  "file": "img-8979_orig.jpg",
+  "alt": "Cimitero di San Possidonio: nuovi cinerari in muratura durante i lavori"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-28",
+  "file": "img-8981_orig.jpg",
+  "alt": "Cimitero di San Possidonio: nuovi cinerari in muratura durante i lavori"
+ },
+ {
+  "id": "progetti/cimitero-san-possidonio/foto-29",
+  "file": "img-8978_orig.jpg",
+  "alt": "Cimitero di San Possidonio: nuovi cinerari in muratura durante i lavori"
+ },
+ {
+  "id": "progetti/rotonda-mirandola/render-01",
+  "file": "whatsapp-image-2025-04-18-at-18-42-22_orig.jpeg",
+  "alt": "Studio per una rotonda a Mirandola: render della sistemazione a verde con scritta MIRANDOLA – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/rotonda-mirandola/render-02",
+  "file": "whatsapp-image-2025-04-18-at-18-40-50_orig.jpeg",
+  "alt": "Studio per una rotonda a Mirandola: render della sistemazione a verde con scritta MIRANDOLA – foto 2"
+ },
+ {
+  "id": "progetti/rotonda-mirandola/render-03",
+  "file": "whatsapp-image-2025-04-18-at-18-41-13_orig.jpeg",
+  "alt": "Studio per una rotonda a Mirandola: render della sistemazione a verde con scritta MIRANDOLA – foto 3"
+ },
+ {
+  "id": "progetti/rotonda-mirandola/render-04",
+  "file": "whatsapp-image-2025-04-18-at-18-41-36_orig.jpeg",
+  "alt": "Studio per una rotonda a Mirandola: render della sistemazione a verde con scritta MIRANDOLA – foto 4"
+ },
+ {
+  "id": "progetti/rotonda-mirandola/render-05",
+  "file": "whatsapp-image-2025-04-18-at-18-41-47_orig.jpeg",
+  "alt": "Studio per una rotonda a Mirandola: render della sistemazione a verde con scritta MIRANDOLA – foto 5"
+ },
+ {
+  "id": "progetti/rotonda-mirandola/render-06",
+  "file": "whatsapp-image-2025-04-18-at-18-42-10_orig.jpeg",
+  "alt": "Studio per una rotonda a Mirandola: render della sistemazione a verde con scritta MIRANDOLA – foto 6"
+ },
+ {
+  "id": "progetti/rotonda-mirandola/render-07",
+  "file": "chatgpt-image-24-apr-2025-19-05-32_orig.png",
+  "alt": "Studio per una rotonda a Mirandola: render della sistemazione a verde con scritta MIRANDOLA – foto 7"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-01",
+  "file": "chatgpt-image-10-apr-2025-18-45-54_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-02",
+  "file": "chatgpt-image-10-apr-2025-18-55-48_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 2"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-03",
+  "file": "piscina-e-villa-mediterranea-al-sole_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 3"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-04",
+  "file": "casa-suburbana-con-vialetto-acciottolato_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 4"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-05",
+  "file": "chatgpt-image-11-apr-2025-12-54-08_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 5"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-06",
+  "file": "chatgpt-image-11-apr-2025-12-59-51_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 6"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-07",
+  "file": "chatgpt-image-13-apr-2025-11-32-37_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 7"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-08",
+  "file": "chatgpt-image-10-apr-2025-19-06-14_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 8"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-09",
+  "file": "chatgpt-image-11-apr-2025-18-56-51_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 9"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-10",
+  "file": "chatgpt-image-14-apr-2025-19-14-53_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 10"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-11",
+  "file": "chatgpt-image-10-apr-2025-19-00-28_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 11"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-12",
+  "file": "chatgpt-image-11-apr-2025-19-08-03_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 12"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-13",
+  "file": "chatgpt-image-11-apr-2025-18-50-37_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 13"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-14",
+  "file": "chatgpt-image-29-apr-2025-19-24-50_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 14"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-15",
+  "file": "chatgpt-image-11-apr-2025-19-13-44_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 15"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-16",
+  "file": "casa-moderna-con-piscina-e-famiglia_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 16"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-17",
+  "file": "chatgpt-image-11-apr-2025-19-02-13_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 17"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-18",
+  "file": "chatgpt-image-25-apr-2025-18-32-55_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 18"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-19",
+  "file": "casa-moderna-con-giardino-e-riflessi_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 19"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-20",
+  "file": "chatgpt-image-11-apr-2025-12-46-12_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 20"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-21",
+  "file": "casa-in-mattoni-con-giardino-autunnale_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 21"
+ },
+ {
+  "id": "progetti/villette-bassa-modenese/render-22",
+  "file": "chatgpt-image-29-apr-2025-19-30-02_orig.png",
+  "alt": "Studio di villetta unifamiliare nella bassa modenese, render di progetto – foto 22"
+ },
+ {
+  "id": "progetti/impatto-acustico-calderara/rilievo",
+  "file": "immagine-2025-08-02-165918_orig.jpg",
+  "alt": "Fonometro su treppiede durante la rilevazione dell'impatto acustico degli aeromobili a Calderara di Reno",
+  "og": true
+ },
+ {
+  "id": "progetti/uffici-medolla/render-01",
+  "file": "immagine-2025-04-25-145224_orig.jpg",
+  "alt": "Studio per uffici a Medolla (MO): render dell'edificio vetrato in contesto invernale – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/uffici-medolla/render-02",
+  "file": "immagine-2025-04-25-145743_orig.jpg",
+  "alt": "Studio per uffici a Medolla (MO): render dell'edificio vetrato in contesto invernale – foto 2"
+ },
+ {
+  "id": "progetti/uffici-medolla/render-03",
+  "file": "immagine-2025-04-25-145414_orig.jpg",
+  "alt": "Studio per uffici a Medolla (MO): render dell'edificio vetrato in contesto invernale – foto 3"
+ },
+ {
+  "id": "progetti/hotel-non-vedenti/render-01",
+  "file": "chatgpt-image-12-apr-2025-09-58-29_orig.png",
+  "alt": "Studio per un hotel per non vedenti a San Felice sul Panaro: render del progetto – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/hotel-non-vedenti/render-02",
+  "file": "chatgpt-image-12-apr-2025-10-11-53_orig.png",
+  "alt": "Studio per un hotel per non vedenti a San Felice sul Panaro: render del progetto – foto 2"
+ },
+ {
+  "id": "progetti/hotel-non-vedenti/render-03",
+  "file": "chatgpt-image-13-apr-2025-10-50-35_orig.png",
+  "alt": "Studio per un hotel per non vedenti a San Felice sul Panaro: render del progetto – foto 3"
+ },
+ {
+  "id": "progetti/hotel-non-vedenti/render-04",
+  "file": "chatgpt-image-13-apr-2025-11-07-52_orig.png",
+  "alt": "Studio per un hotel per non vedenti a San Felice sul Panaro: render del progetto – foto 4"
+ },
+ {
+  "id": "progetti/hotel-non-vedenti/render-05",
+  "file": "chatgpt-image-13-apr-2025-11-12-01_orig.png",
+  "alt": "Studio per un hotel per non vedenti a San Felice sul Panaro: render del progetto – foto 5"
+ },
+ {
+  "id": "progetti/hotel-non-vedenti/render-06",
+  "file": "chatgpt-image-17-apr-2025-00-04-28_orig.png",
+  "alt": "Studio per un hotel per non vedenti a San Felice sul Panaro: render del progetto – foto 6"
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-01",
+  "file": "whatsapp-image-2025-04-25-at-13-54-03-1_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-02",
+  "file": "whatsapp-image-2025-04-25-at-13-54-03_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 2"
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-03",
+  "file": "whatsapp-image-2025-04-25-at-13-54-02_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 3"
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-04",
+  "file": "whatsapp-image-2025-04-25-at-13-54-04-3_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 4"
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-05",
+  "file": "whatsapp-image-2025-04-25-at-13-54-04-1_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 5"
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-06",
+  "file": "whatsapp-image-2025-04-25-at-13-54-04_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 6"
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-07",
+  "file": "whatsapp-image-2025-04-25-at-13-54-03-9_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 7"
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-08",
+  "file": "whatsapp-image-2025-04-25-at-13-54-03-8_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 8"
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-09",
+  "file": "whatsapp-image-2025-04-25-at-13-54-03-7_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 9"
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-10",
+  "file": "whatsapp-image-2025-04-25-at-13-54-03-6_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 10"
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-11",
+  "file": "whatsapp-image-2025-04-25-at-13-54-03-4_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 11"
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-12",
+  "file": "whatsapp-image-2025-04-25-at-13-54-03-3_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 12"
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-13",
+  "file": "whatsapp-image-2025-04-25-at-13-54-03-2_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 13"
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-14",
+  "file": "whatsapp-image-2025-04-25-at-13-54-02-1_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 14"
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-15",
+  "file": "whatsapp-image-2025-04-25-at-13-54-02-2_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 15"
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-16",
+  "file": "whatsapp-image-2025-04-25-at-13-54-02-3_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 16"
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-17",
+  "file": "whatsapp-image-2025-04-25-at-13-54-02-4_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 17"
+ },
+ {
+  "id": "progetti/dehor-kakao/esistente-18",
+  "file": "whatsapp-image-2025-04-25-at-13-54-02-5_orig.jpeg",
+  "alt": "Chiosco Kakao a San Felice sul Panaro: lo stato del locale e del giardino prima del nuovo dehor – foto 18"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-01",
+  "file": "whatsapp-image-2025-04-17-at-13-30-42_orig.jpeg",
+  "alt": "Vista dall'alto della Rocca Estense e dell'area del chiosco Kakao",
+  "og": true
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-02",
+  "file": "whatsapp-image-2025-04-17-at-13-30-33_orig.jpeg",
+  "alt": "Il lotto del chiosco Kakao accanto alla Rocca Estense di San Felice sul Panaro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-03",
+  "file": "whatsapp-image-2025-04-17-at-13-31-20_orig.jpeg",
+  "alt": "Render degli interni del nuovo dehor in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-04",
+  "file": "immagine-2025-04-17-133302_orig.jpg",
+  "alt": "Tavola di progetto del dehor: piante, prospetti e viste"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-05",
+  "file": "elaborati-grafici-variante-in-c-o_orig.jpg",
+  "alt": "Elaborati grafici della variante in corso d'opera del dehor"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-06",
+  "file": "img-1572_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-07",
+  "file": "img-1575_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-08",
+  "file": "img-1783_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-09",
+  "file": "img-2586_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-10",
+  "file": "img-2587_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-11",
+  "file": "img-2590_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-12",
+  "file": "img-2593_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-13",
+  "file": "img-2852_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-14",
+  "file": "img-3327_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-15",
+  "file": "img-3333_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-16",
+  "file": "img-3334_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-17",
+  "file": "img-3809_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-18",
+  "file": "img-3812_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-19",
+  "file": "img-3813_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-20",
+  "file": "img-3817_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-21",
+  "file": "img-3818_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-22",
+  "file": "img-4355_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-23",
+  "file": "img-4351_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-24",
+  "file": "img-4363_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-25",
+  "file": "img-4374_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-26",
+  "file": "img-4353_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-27",
+  "file": "img-4372_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/dehor-kakao/cantiere-28",
+  "file": "img-4373_orig.jpg",
+  "alt": "Dehor del chiosco Kakao: fasi di cantiere, dalla fondazione alla struttura in acciaio e vetro"
+ },
+ {
+  "id": "progetti/notti-saponate/foto-01",
+  "file": "img-8692_orig.jpg",
+  "alt": "Notti Saponate Revival in piazza Marconi a Mirandola: allestimento dell'area dell'evento – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/notti-saponate/foto-02",
+  "file": "img-8693_orig.jpg",
+  "alt": "Notti Saponate Revival in piazza Marconi a Mirandola: allestimento dell'area dell'evento – foto 2"
+ },
+ {
+  "id": "progetti/notti-saponate/foto-03",
+  "file": "img-8694_orig.jpg",
+  "alt": "Notti Saponate Revival in piazza Marconi a Mirandola: allestimento dell'area dell'evento – foto 3"
+ },
+ {
+  "id": "progetti/notti-saponate/foto-04",
+  "file": "img-8695_orig.jpg",
+  "alt": "Notti Saponate Revival in piazza Marconi a Mirandola: allestimento dell'area dell'evento – foto 4"
+ },
+ {
+  "id": "progetti/notti-saponate/foto-05",
+  "file": "img-8696_orig.jpg",
+  "alt": "Notti Saponate Revival in piazza Marconi a Mirandola: allestimento dell'area dell'evento – foto 5"
+ },
+ {
+  "id": "progetti/notti-saponate/foto-06",
+  "file": "img-8697_orig.jpg",
+  "alt": "Notti Saponate Revival in piazza Marconi a Mirandola: allestimento dell'area dell'evento – foto 6"
+ },
+ {
+  "id": "progetti/notti-saponate/foto-07",
+  "file": "img-8698_orig.jpg",
+  "alt": "Notti Saponate Revival in piazza Marconi a Mirandola: allestimento dell'area dell'evento – foto 7"
+ },
+ {
+  "id": "progetti/muro-via-smerieri/render-01",
+  "file": "vista-3d-10-giallino_orig.jpg",
+  "alt": "Muro di cinta in via Smerieri a Mirandola: render del ripristino – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/muro-via-smerieri/render-02",
+  "file": "vista-3d-10-grigino_orig.jpg",
+  "alt": "Muro di cinta in via Smerieri a Mirandola: render del ripristino – foto 2"
+ },
+ {
+  "id": "progetti/muro-via-smerieri/render-03",
+  "file": "vista-3d-11-giallino_orig.jpg",
+  "alt": "Muro di cinta in via Smerieri a Mirandola: render del ripristino – foto 3"
+ },
+ {
+  "id": "progetti/muro-via-smerieri/render-04",
+  "file": "vista-3d-11-grigino_orig.jpg",
+  "alt": "Muro di cinta in via Smerieri a Mirandola: render del ripristino – foto 4"
+ },
+ {
+  "id": "progetti/muro-via-smerieri/render-05",
+  "file": "vista-3d-12-giallino_orig.jpg",
+  "alt": "Muro di cinta in via Smerieri a Mirandola: render del ripristino – foto 5"
+ },
+ {
+  "id": "progetti/muro-via-smerieri/render-06",
+  "file": "vista-3d-12-grigino_orig.jpg",
+  "alt": "Muro di cinta in via Smerieri a Mirandola: render del ripristino – foto 6"
+ },
+ {
+  "id": "progetti/villetta-classe-a-medolla/render-01",
+  "file": "chatgpt-image-29-apr-2025-13-11-47_orig.png",
+  "alt": "Villetta singola in classe energetica A a Medolla: render con piscina – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/villetta-classe-a-medolla/render-02",
+  "file": "chatgpt-image-29-apr-2025-13-11-41_orig.png",
+  "alt": "Villetta singola in classe energetica A a Medolla: render con piscina – foto 2"
+ },
+ {
+  "id": "progetti/villetta-classe-a-medolla/render-03",
+  "file": "chatgpt-image-29-apr-2025-13-11-30_orig.png",
+  "alt": "Villetta singola in classe energetica A a Medolla: render con piscina – foto 3"
+ },
+ {
+  "id": "progetti/obiettivo-zero/foto-01",
+  "file": "img-7840_orig.jpg",
+  "alt": "Obiettivo Zero 2025 a Mirandola: mezzi di soccorso e forze dell'ordine in piazza durante la manifestazione – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/obiettivo-zero/foto-02",
+  "file": "img-7841_orig.jpg",
+  "alt": "Obiettivo Zero 2025 a Mirandola: mezzi di soccorso e forze dell'ordine in piazza durante la manifestazione – foto 2"
+ },
+ {
+  "id": "progetti/obiettivo-zero/foto-03",
+  "file": "img-7842_orig.jpg",
+  "alt": "Obiettivo Zero 2025 a Mirandola: mezzi di soccorso e forze dell'ordine in piazza durante la manifestazione – foto 3"
+ },
+ {
+  "id": "progetti/obiettivo-zero/foto-04",
+  "file": "img-7843_orig.jpg",
+  "alt": "Obiettivo Zero 2025 a Mirandola: mezzi di soccorso e forze dell'ordine in piazza durante la manifestazione – foto 4"
+ },
+ {
+  "id": "progetti/obiettivo-zero/foto-05",
+  "file": "img-7844_orig.jpg",
+  "alt": "Obiettivo Zero 2025 a Mirandola: mezzi di soccorso e forze dell'ordine in piazza durante la manifestazione – foto 5"
+ },
+ {
+  "id": "progetti/obiettivo-zero/foto-06",
+  "file": "img-7845_orig.jpg",
+  "alt": "Obiettivo Zero 2025 a Mirandola: mezzi di soccorso e forze dell'ordine in piazza durante la manifestazione – foto 6"
+ },
+ {
+  "id": "progetti/obiettivo-zero/foto-07",
+  "file": "img-7846_orig.jpg",
+  "alt": "Obiettivo Zero 2025 a Mirandola: mezzi di soccorso e forze dell'ordine in piazza durante la manifestazione – foto 7"
+ },
+ {
+  "id": "progetti/obiettivo-zero/foto-08",
+  "file": "img-7847_orig.jpg",
+  "alt": "Obiettivo Zero 2025 a Mirandola: mezzi di soccorso e forze dell'ordine in piazza durante la manifestazione – foto 8"
+ },
+ {
+  "id": "progetti/obiettivo-zero/foto-09",
+  "file": "img-7848_orig.jpg",
+  "alt": "Obiettivo Zero 2025 a Mirandola: mezzi di soccorso e forze dell'ordine in piazza durante la manifestazione – foto 9"
+ },
+ {
+  "id": "progetti/feste-mirandola-2018/foto-01",
+  "file": "37776219-10217618570355296-1113390934852108288-n_orig.jpg",
+  "alt": "Feste estive a Mirandola 2018: Festa del Cactus, Pastasciutta Antifascista e Cividale al Pettine – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/feste-mirandola-2018/foto-02",
+  "file": "37823724-2180304448665013-3681563726097416192-n_orig.jpg",
+  "alt": "Feste estive a Mirandola 2018: Festa del Cactus, Pastasciutta Antifascista e Cividale al Pettine – foto 2"
+ },
+ {
+  "id": "progetti/feste-mirandola-2018/foto-03",
+  "file": "37861359-2180305765331548-7902149399780786176-n_orig.jpg",
+  "alt": "Feste estive a Mirandola 2018: Festa del Cactus, Pastasciutta Antifascista e Cividale al Pettine – foto 3"
+ },
+ {
+  "id": "progetti/feste-mirandola-2018/foto-04",
+  "file": "37872598-1869280389799929-7383455188809416704-n_orig.jpg",
+  "alt": "Feste estive a Mirandola 2018: Festa del Cactus, Pastasciutta Antifascista e Cividale al Pettine – foto 4"
+ },
+ {
+  "id": "progetti/feste-mirandola-2018/foto-05",
+  "file": "37793933-2265897790102163-1063889083123630080-n_1_orig.jpg",
+  "alt": "Feste estive a Mirandola 2018: Festa del Cactus, Pastasciutta Antifascista e Cividale al Pettine – foto 5"
+ },
+ {
+  "id": "progetti/feste-mirandola-2018/foto-06",
+  "file": "foto-07-07-18-11-05-27_orig.jpg",
+  "alt": "Feste estive a Mirandola 2018: Festa del Cactus, Pastasciutta Antifascista e Cividale al Pettine – foto 6"
+ },
+ {
+  "id": "progetti/fluo-moon-run/foto-01",
+  "file": "18835742-221708128343280-8570224944603799579-n_orig.jpg",
+  "alt": "Fluo Moon Run a San Felice sul Panaro, 21 luglio 2018 – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/fluo-moon-run/foto-02",
+  "file": "37599775-435680550279369-3607361753672843264-o_orig.jpg",
+  "alt": "Fluo Moon Run a San Felice sul Panaro, 21 luglio 2018 – foto 2"
+ },
+ {
+  "id": "progetti/fluo-moon-run/foto-03",
+  "file": "37687290-435681580279266-1715673541640192000-o_orig.jpg",
+  "alt": "Fluo Moon Run a San Felice sul Panaro, 21 luglio 2018 – foto 3"
+ },
+ {
+  "id": "progetti/fluo-moon-run/foto-04",
+  "file": "37692593-435677720279652-5743841278848663552-o_orig.jpg",
+  "alt": "Fluo Moon Run a San Felice sul Panaro, 21 luglio 2018 – foto 4"
+ },
+ {
+  "id": "progetti/fluo-moon-run/foto-05",
+  "file": "37705090-435680826946008-8933576368461971456-o_orig.jpg",
+  "alt": "Fluo Moon Run a San Felice sul Panaro, 21 luglio 2018 – foto 5"
+ },
+ {
+  "id": "progetti/fluo-moon-run/foto-06",
+  "file": "37715290-435680213612736-7200741125349441536-o_orig.jpg",
+  "alt": "Fluo Moon Run a San Felice sul Panaro, 21 luglio 2018 – foto 6"
+ },
+ {
+  "id": "progetti/fluo-moon-run/foto-07",
+  "file": "37730698-435676556946435-7396922501147656192-o_orig.jpg",
+  "alt": "Fluo Moon Run a San Felice sul Panaro, 21 luglio 2018 – foto 7"
+ },
+ {
+  "id": "progetti/fluo-moon-run/foto-08",
+  "file": "37731248-435676923613065-7201497430435561472-o_orig.jpg",
+  "alt": "Fluo Moon Run a San Felice sul Panaro, 21 luglio 2018 – foto 8"
+ },
+ {
+  "id": "progetti/fluo-moon-run/foto-09",
+  "file": "37735020-435679323612825-3369858583419158528-o_orig.jpg",
+  "alt": "Fluo Moon Run a San Felice sul Panaro, 21 luglio 2018 – foto 9"
+ },
+ {
+  "id": "progetti/fluo-moon-run/foto-10",
+  "file": "37742684-435681976945893-2929634528752304128-o_orig.jpg",
+  "alt": "Fluo Moon Run a San Felice sul Panaro, 21 luglio 2018 – foto 10"
+ },
+ {
+  "id": "progetti/fluo-moon-run/foto-11",
+  "file": "37756419-435679473612810-1919378480370286592-o_orig.jpg",
+  "alt": "Fluo Moon Run a San Felice sul Panaro, 21 luglio 2018 – foto 11"
+ },
+ {
+  "id": "progetti/fluo-moon-run/foto-12",
+  "file": "37757624-435677413613016-3614260123985248256-o_orig.jpg",
+  "alt": "Fluo Moon Run a San Felice sul Panaro, 21 luglio 2018 – foto 12"
+ },
+ {
+  "id": "progetti/fluo-moon-run/foto-13",
+  "file": "37787430-435676886946402-8807086712556617728-o_orig.jpg",
+  "alt": "Fluo Moon Run a San Felice sul Panaro, 21 luglio 2018 – foto 13"
+ },
+ {
+  "id": "progetti/fiera-di-medolla/foto-01",
+  "file": "36246656-1821483217943071-3024667844181753856-n_orig.jpg",
+  "alt": "Fiera di Medolla 2018: area spettacoli e ristoro in piazza – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/fiera-di-medolla/foto-02",
+  "file": "36327641-1821483117943081-7979275897041584128-n_orig.jpg",
+  "alt": "Fiera di Medolla 2018: area spettacoli e ristoro in piazza – foto 2"
+ },
+ {
+  "id": "progetti/fiera-di-medolla/foto-03",
+  "file": "36343428-1821483354609724-6791867415660593152-n_orig.jpg",
+  "alt": "Fiera di Medolla 2018: area spettacoli e ristoro in piazza – foto 3"
+ },
+ {
+  "id": "progetti/fiera-di-medolla/foto-04",
+  "file": "36362938-1821483197943073-2087568033882046464-n_orig.jpg",
+  "alt": "Fiera di Medolla 2018: area spettacoli e ristoro in piazza – foto 4"
+ },
+ {
+  "id": "progetti/fiera-di-medolla/foto-05",
+  "file": "36363153-1821483221276404-608849083502690304-n_orig.jpg",
+  "alt": "Fiera di Medolla 2018: area spettacoli e ristoro in piazza – foto 5"
+ },
+ {
+  "id": "progetti/fiera-di-medolla/foto-06",
+  "file": "36364511-1821483137943079-2391104002734424064-n_orig.jpg",
+  "alt": "Fiera di Medolla 2018: area spettacoli e ristoro in piazza – foto 6"
+ },
+ {
+  "id": "progetti/fiera-di-medolla/foto-07",
+  "file": "36379791-1821483184609741-4737294274029158400-n_orig.jpg",
+  "alt": "Fiera di Medolla 2018: area spettacoli e ristoro in piazza – foto 7"
+ },
+ {
+  "id": "progetti/fiera-di-medolla/foto-08",
+  "file": "36408597-1821483314609728-8650746351044263936-n_orig.jpg",
+  "alt": "Fiera di Medolla 2018: area spettacoli e ristoro in piazza – foto 8"
+ },
+ {
+  "id": "progetti/fiera-di-medolla/foto-09",
+  "file": "36410186-1821483134609746-221403060142866432-n_orig.jpg",
+  "alt": "Fiera di Medolla 2018: area spettacoli e ristoro in piazza – foto 9"
+ },
+ {
+  "id": "progetti/fiera-di-medolla/foto-10",
+  "file": "36427024-1821483287943064-6801721088544866304-n_orig.jpg",
+  "alt": "Fiera di Medolla 2018: area spettacoli e ristoro in piazza – foto 10"
+ },
+ {
+  "id": "progetti/fiera-di-medolla/foto-11",
+  "file": "36448182-1821483131276413-1545788837551144960-n_orig.jpg",
+  "alt": "Fiera di Medolla 2018: area spettacoli e ristoro in piazza – foto 11"
+ },
+ {
+  "id": "progetti/pattaya-camposanto/foto-01",
+  "file": "1_1_orig.jpg",
+  "alt": "Misurazioni fonometriche al Pattaya ristorante piscina di Camposanto (MO) – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/pattaya-camposanto/foto-02",
+  "file": "2_orig.jpg",
+  "alt": "Misurazioni fonometriche al Pattaya ristorante piscina di Camposanto (MO) – foto 2"
+ },
+ {
+  "id": "progetti/pattaya-camposanto/foto-03",
+  "file": "3_1_orig.jpg",
+  "alt": "Misurazioni fonometriche al Pattaya ristorante piscina di Camposanto (MO) – foto 3"
+ },
+ {
+  "id": "progetti/pattaya-camposanto/foto-04",
+  "file": "4_1_orig.jpg",
+  "alt": "Misurazioni fonometriche al Pattaya ristorante piscina di Camposanto (MO) – foto 4"
+ },
+ {
+  "id": "progetti/zelig-palasport/fonometro",
+  "file": "29572271-1681496675269509-7957226437717244427-n_orig.jpeg",
+  "alt": "Fonometro nel Palasport di Mirandola per lo studio acustico degli spettacoli Zelig vs Colorado",
+  "og": true
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-01",
+  "file": "28161473-1591939264215378-7201125734413022134-o_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-02",
+  "file": "28235191-1591939250882046-1693408937815729441-o_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 2"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-03",
+  "file": "28161468-1591939187548719-2340259710884942185-o_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 3"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-04",
+  "file": "28164517-1591939170882054-761917034718085456-o_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 4"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-05",
+  "file": "28234782-1591939144215390-1252569199822718720-o_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 5"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-06",
+  "file": "28070671-1591939070882064-3840148790184975487-o_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 6"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-07",
+  "file": "28164432-1591939057548732-4107013809956411942-o_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 7"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-08",
+  "file": "2016-11-09-photo-00000013_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 8"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-09",
+  "file": "foto-23-06-17-17-17-16_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 9"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-10",
+  "file": "img-0315_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 10"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-11",
+  "file": "img-0321_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 11"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-12",
+  "file": "img-0324_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 12"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-13",
+  "file": "img-0774_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 13"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-14",
+  "file": "img-0777_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 14"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-15",
+  "file": "img-0784_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 15"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-16",
+  "file": "img-2006_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 16"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-17",
+  "file": "img-2746_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 17"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-18",
+  "file": "img-2942_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 18"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-19",
+  "file": "img-2946_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 19"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-20",
+  "file": "img-2948_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 20"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-21",
+  "file": "img-3158_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 21"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-22",
+  "file": "img-3162_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 22"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-23",
+  "file": "img-3172_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 23"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-24",
+  "file": "img-3183_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 24"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-25",
+  "file": "img-3437_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 25"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-26",
+  "file": "img-3456_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 26"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-27",
+  "file": "img-3459_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 27"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-28",
+  "file": "img-3655_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 28"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-29",
+  "file": "img-3669_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 29"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-30",
+  "file": "img-3670_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 30"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-31",
+  "file": "img-3672_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 31"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-32",
+  "file": "img-3911_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 32"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-33",
+  "file": "img-4264_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 33"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-34",
+  "file": "img-4801_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 34"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-35",
+  "file": "img-4833_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 35"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-36",
+  "file": "img-4838_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 36"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-37",
+  "file": "img-5860_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 37"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-38",
+  "file": "img-5880_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 38"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-39",
+  "file": "img-5891_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 39"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-40",
+  "file": "img-6030_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 40"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-41",
+  "file": "img-6034_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 41"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-42",
+  "file": "img-8172_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 42"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-43",
+  "file": "img-8573_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 43"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-44",
+  "file": "img-8759_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 44"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-45",
+  "file": "img-8849_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 45"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-46",
+  "file": "img-8903_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 46"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-47",
+  "file": "img-9649_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 47"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-48",
+  "file": "sam-4880_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 48"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-49",
+  "file": "sam-4881_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 49"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-50",
+  "file": "sam-4882_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 50"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-51",
+  "file": "sam-4883_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 51"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-52",
+  "file": "sam-4885_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 52"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-53",
+  "file": "img-0854_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 53"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-54",
+  "file": "img-0862_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 54"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-55",
+  "file": "img-0863_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 55"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-56",
+  "file": "img-0864_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 56"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-57",
+  "file": "img-2305_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 57"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-58",
+  "file": "img-2201_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 58"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-59",
+  "file": "img-2204_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 59"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-60",
+  "file": "img-2255_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 60"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-61",
+  "file": "img-2257_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 61"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-62",
+  "file": "img-2260_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 62"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-63",
+  "file": "img-5522_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 63"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-64",
+  "file": "img-5524_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 64"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-65",
+  "file": "img-5525_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 65"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-66",
+  "file": "img-5530_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 66"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-67",
+  "file": "foto-15-09-17-16-21-17_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 67"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-68",
+  "file": "foto-15-09-17-16-32-37_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 68"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-69",
+  "file": "foto-15-09-17-16-58-52_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 69"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-70",
+  "file": "img-5652_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 70"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-71",
+  "file": "img-5663_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 71"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-72",
+  "file": "img-5918_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 72"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-73",
+  "file": "img-5922_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 73"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-74",
+  "file": "img-6143_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 74"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-75",
+  "file": "2017-12-13-18-29-43_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 75"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-76",
+  "file": "foto-13-12-17-18-29-43-1_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 76"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-77",
+  "file": "img-6976_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 77"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-78",
+  "file": "2018-01-06-11-01-48_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 78"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-79",
+  "file": "img-7011_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 79"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-80",
+  "file": "img-7012_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 80"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-81",
+  "file": "img-7013_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 81"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-82",
+  "file": "img-7031_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 82"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-83",
+  "file": "img-7064_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 83"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-84",
+  "file": "img-7069_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 84"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-85",
+  "file": "img-7190_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 85"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-86",
+  "file": "img-7192_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 86"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-87",
+  "file": "img-7195_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 87"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-88",
+  "file": "img-7201_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 88"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-89",
+  "file": "img-7390_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 89"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-90",
+  "file": "img-7391_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 90"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-91",
+  "file": "img-7392_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 91"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-92",
+  "file": "img-7395_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 92"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-93",
+  "file": "img-7396_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 93"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-94",
+  "file": "img-1235_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 94"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-95",
+  "file": "img-1243_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 95"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-96",
+  "file": "img-1264_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 96"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-97",
+  "file": "img-2351_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 97"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-98",
+  "file": "img-2361_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 98"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-99",
+  "file": "img-2315_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 99"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-100",
+  "file": "img-2319_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 100"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-101",
+  "file": "img-2054_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 101"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-102",
+  "file": "img-2055_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 102"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-103",
+  "file": "img-2063_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 103"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-104",
+  "file": "img-2068_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 104"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-105",
+  "file": "img-1672_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 105"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-106",
+  "file": "img-1673_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 106"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-107",
+  "file": "img-1678_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 107"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-108",
+  "file": "img-1700_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 108"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-109",
+  "file": "img-1704_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 109"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-110",
+  "file": "img-2774_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 110"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-111",
+  "file": "img-3422_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 111"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-112",
+  "file": "img-3431_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 112"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-113",
+  "file": "img-3433_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 113"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-114",
+  "file": "img-1640_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 114"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-115",
+  "file": "img-1642_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 115"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-116",
+  "file": "img-1018_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 116"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-117",
+  "file": "img-1019_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 117"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-118",
+  "file": "img-1020_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 118"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-119",
+  "file": "img-1024_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 119"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-120",
+  "file": "img-9545_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 120"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-121",
+  "file": "img-9546_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 121"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-122",
+  "file": "img-9552_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 122"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-123",
+  "file": "img-9553_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 123"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-124",
+  "file": "img-9554_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 124"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-125",
+  "file": "img-9558_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 125"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-126",
+  "file": "img-9559_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 126"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-127",
+  "file": "img-9562_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 127"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-128",
+  "file": "img-9564_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 128"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-129",
+  "file": "img-8517_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 129"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-130",
+  "file": "img-8519_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 130"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-131",
+  "file": "img-8520_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 131"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-132",
+  "file": "img-8530_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 132"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-133",
+  "file": "img-8536_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 133"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-134",
+  "file": "img-8078_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 134"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-135",
+  "file": "img-8081_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 135"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-136",
+  "file": "img-8082_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 136"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-137",
+  "file": "img-7791_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 137"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-138",
+  "file": "img-7792_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 138"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-139",
+  "file": "img-7794_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 139"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-140",
+  "file": "img-7796_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 140"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-141",
+  "file": "img-7798_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 141"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-142",
+  "file": "img-7807_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 142"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-143",
+  "file": "img-8126_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 143"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-144",
+  "file": "img-8127_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 144"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-145",
+  "file": "img-8145_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 145"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-146",
+  "file": "img-8147_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 146"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-147",
+  "file": "img-8148_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 147"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-148",
+  "file": "img-8149_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 148"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-149",
+  "file": "img-8151_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 149"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-150",
+  "file": "img-8152_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 150"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-151",
+  "file": "img-8153_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 151"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-152",
+  "file": "img-8156_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 152"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-153",
+  "file": "img-7808_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 153"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-154",
+  "file": "img-7819_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 154"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-155",
+  "file": "img-7820_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 155"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-156",
+  "file": "img-7824_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 156"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-157",
+  "file": "img-7825_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 157"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-158",
+  "file": "img-7826_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 158"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-159",
+  "file": "img-7827_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 159"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-160",
+  "file": "img-0447_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 160"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-161",
+  "file": "img-0452_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 161"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-162",
+  "file": "img-0453_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 162"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-163",
+  "file": "img-9745_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 163"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-164",
+  "file": "img-9748_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 164"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-165",
+  "file": "img-0033_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 165"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-166",
+  "file": "img-0044_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 166"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-167",
+  "file": "img-2092_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 167"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-168",
+  "file": "img-2093_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 168"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-169",
+  "file": "img-2095_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 169"
+ },
+ {
+  "id": "progetti/direzione-cantiere/foto-170",
+  "file": "img-2100_orig.jpg",
+  "alt": "Direzione di cantiere per un'impresa edile della bassa modenese, ricostruzione post-sisma Emilia 2012 – foto 170"
+ },
+ {
+  "id": "progetti/tim-academy-bologna/render-01",
+  "file": "3_orig.jpg",
+  "alt": "TIM Academy Bologna: render degli spazi formativi – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/tim-academy-bologna/render-02",
+  "file": "4_orig.jpg",
+  "alt": "TIM Academy Bologna: render degli spazi formativi – foto 2"
+ },
+ {
+  "id": "progetti/tim-academy-bologna/render-03",
+  "file": "5_orig.jpg",
+  "alt": "TIM Academy Bologna: render degli spazi formativi – foto 3"
+ },
+ {
+  "id": "progetti/tim-academy-bologna/render-04",
+  "file": "1_orig.jpg",
+  "alt": "TIM Academy Bologna: render degli spazi formativi – foto 4"
+ },
+ {
+  "id": "progetti/tim-academy-ancona/render-01",
+  "file": "ancona1-copia_orig.jpg",
+  "alt": "TIM Academy Ancona: render degli spazi formativi – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/tim-academy-ancona/render-02",
+  "file": "ancona2_orig.jpg",
+  "alt": "TIM Academy Ancona: render degli spazi formativi – foto 2"
+ },
+ {
+  "id": "progetti/tim-academy-ancona/render-03",
+  "file": "ancona3-copia_1_orig.jpg",
+  "alt": "TIM Academy Ancona: render degli spazi formativi – foto 3"
+ },
+ {
+  "id": "progetti/tim-academy-ancona/render-04",
+  "file": "ancona4-copia_orig.jpg",
+  "alt": "TIM Academy Ancona: render degli spazi formativi – foto 4"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-01",
+  "file": "_1929418_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-02",
+  "file": "_6760751_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 2"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-03",
+  "file": "_9022259_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 3"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-04",
+  "file": "_4852555_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 4"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-05",
+  "file": "_6925827_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 5"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-06",
+  "file": "_7240468_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 6"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-07",
+  "file": "_6637331_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 7"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-08",
+  "file": "_4818121_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 8"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-09",
+  "file": "_3270334_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 9"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-10",
+  "file": "_8871505_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 10"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-11",
+  "file": "_1954002_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 11"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-12",
+  "file": "_3757670_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 12"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-13",
+  "file": "_3706795_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 13"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-14",
+  "file": "_2937951_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 14"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-15",
+  "file": "_5778154_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 15"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-16",
+  "file": "_3047441_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 16"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-17",
+  "file": "_5522640_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 17"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-18",
+  "file": "_5566658_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 18"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-19",
+  "file": "_9269524_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 19"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-20",
+  "file": "_1465957_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 20"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-21",
+  "file": "_9192170_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 21"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-22",
+  "file": "_6685735_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 22"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-23",
+  "file": "_2118437_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 23"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-24",
+  "file": "_1690124_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 24"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-25",
+  "file": "_3120638_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 25"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-26",
+  "file": "_2737314_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 26"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-27",
+  "file": "_9081029_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 27"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-28",
+  "file": "_7202459_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 28"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-29",
+  "file": "_2966881_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 29"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-30",
+  "file": "_3729991_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 30"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-31",
+  "file": "_6529740_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 31"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-32",
+  "file": "_8131182_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 32"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-33",
+  "file": "_1475122_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 33"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-34",
+  "file": "_6169089_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 34"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-35",
+  "file": "_6106658_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 35"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-36",
+  "file": "_7025854_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 36"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-37",
+  "file": "_3357370_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 37"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-38",
+  "file": "_8783030_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 38"
+ },
+ {
+  "id": "progetti/villetta-x-lam-mirandola/foto-39",
+  "file": "_1945505_orig.jpg",
+  "alt": "Villetta unifamiliare in X-LAM: fasi di cantiere, dalla platea al riscaldamento a pavimento – foto 39"
+ },
+ {
+  "id": "progetti/centro-servizi-san-felice/render",
+  "file": "chatgpt-image-29-apr-2025-13-19-15_orig.png",
+  "alt": "Piano particolareggiato per un centro servizi a San Felice sul Panaro: vista a volo d'uccello",
+  "og": true
+ },
+ {
+  "id": "progetti/piano-canaletto/render",
+  "file": "chatgpt-image-29-apr-2025-12-28-00_orig.png",
+  "alt": "Piano particolareggiato Canaletto a Finale Emilia: vista a volo d'uccello degli edifici",
+  "og": true
+ },
+ {
+  "id": "progetti/villa-molza/foto-01",
+  "file": "_1975363_orig.jpg",
+  "alt": "Facciata cinquecentesca di Villa Molza a Gorghetto di Bomporto",
+  "og": true
+ },
+ {
+  "id": "progetti/villa-molza/foto-02",
+  "file": "chatgpt-image-13-apr-2025-11-26-32_orig.png",
+  "alt": "Villa Molza: render del progetto di restauro"
+ },
+ {
+  "id": "progetti/villa-molza/foto-03",
+  "file": "chatgpt-image-19-apr-2025-10-49-11_orig.png",
+  "alt": "Villa Molza: render dell'edificio restaurato"
+ },
+ {
+  "id": "progetti/palazzina-via-tassi/render-01",
+  "file": "_3596364_orig.jpg",
+  "alt": "Palazzina di 11 alloggi in via Tassi a San Felice sul Panaro: render – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/palazzina-via-tassi/render-02",
+  "file": "_7509817_orig.jpg",
+  "alt": "Palazzina di 11 alloggi in via Tassi a San Felice sul Panaro: render – foto 2"
+ },
+ {
+  "id": "progetti/palazzina-via-tassi/render-03",
+  "file": "_7869649_orig.jpg",
+  "alt": "Palazzina di 11 alloggi in via Tassi a San Felice sul Panaro: render – foto 3"
+ },
+ {
+  "id": "progetti/palazzina-via-tassi/render-04",
+  "file": "_7027149_orig.jpg",
+  "alt": "Palazzina di 11 alloggi in via Tassi a San Felice sul Panaro: render – foto 4"
+ },
+ {
+  "id": "progetti/palazzina-via-tassi/render-05",
+  "file": "_8575161_orig.jpg",
+  "alt": "Palazzina di 11 alloggi in via Tassi a San Felice sul Panaro: render – foto 5"
+ },
+ {
+  "id": "progetti/palazzina-via-tassi/render-06",
+  "file": "_9021757_orig.jpg",
+  "alt": "Palazzina di 11 alloggi in via Tassi a San Felice sul Panaro: render – foto 6"
+ },
+ {
+  "id": "progetti/palazzina-concordia/render",
+  "file": "_8183937_orig.jpg",
+  "alt": "Palazzina di 14 alloggi in stile tradizionale a Concordia sulla Secchia",
+  "og": true
+ },
+ {
+  "id": "progetti/concorso-piazza-brunelleschi/tavola-01",
+  "file": "_3568510_orig.jpg",
+  "alt": "Concorso d'idee per piazza Brunelleschi a Firenze: tavole e viste di progetto – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/concorso-piazza-brunelleschi/tavola-02",
+  "file": "_850968_orig.jpg",
+  "alt": "Concorso d'idee per piazza Brunelleschi a Firenze: tavole e viste di progetto – foto 2"
+ },
+ {
+  "id": "progetti/concorso-piazza-brunelleschi/tavola-03",
+  "file": "_6983323_orig.jpg",
+  "alt": "Concorso d'idee per piazza Brunelleschi a Firenze: tavole e viste di progetto – foto 3"
+ },
+ {
+  "id": "progetti/concorso-piazza-brunelleschi/tavola-04",
+  "file": "_3334449_orig.jpg",
+  "alt": "Concorso d'idee per piazza Brunelleschi a Firenze: tavole e viste di progetto – foto 4"
+ },
+ {
+  "id": "progetti/concorso-piazza-brunelleschi/tavola-05",
+  "file": "_360091_orig.jpg",
+  "alt": "Concorso d'idee per piazza Brunelleschi a Firenze: tavole e viste di progetto – foto 5"
+ },
+ {
+  "id": "progetti/concorso-piazza-brunelleschi/tavola-06",
+  "file": "_1549869_orig.jpg",
+  "alt": "Concorso d'idee per piazza Brunelleschi a Firenze: tavole e viste di progetto – foto 6"
+ },
+ {
+  "id": "progetti/concorso-calderara/render-01",
+  "file": "chatgpt-image-17-apr-2025-00-19-33_orig.png",
+  "alt": "Concorso d'idee per l'ampliamento del municipio di Calderara di Reno: render – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/concorso-calderara/render-02",
+  "file": "chatgpt-image-18-apr-2025-18-39-20_orig.png",
+  "alt": "Concorso d'idee per l'ampliamento del municipio di Calderara di Reno: render – foto 2"
+ },
+ {
+  "id": "progetti/concorso-calderara/render-03",
+  "file": "immagine-2025-04-19-093008_orig.jpg",
+  "alt": "Concorso d'idee per l'ampliamento del municipio di Calderara di Reno: render – foto 3"
+ },
+ {
+  "id": "progetti/concorso-calderara/render-04",
+  "file": "chatgpt-image-19-apr-2025-09-41-28_orig.png",
+  "alt": "Concorso d'idee per l'ampliamento del municipio di Calderara di Reno: render – foto 4"
+ },
+ {
+  "id": "progetti/concorso-calderara/render-05",
+  "file": "_7025118_orig.jpg",
+  "alt": "Concorso d'idee per l'ampliamento del municipio di Calderara di Reno: render – foto 5"
+ },
+ {
+  "id": "progetti/concorso-calderara/render-06",
+  "file": "_329439_orig.jpg",
+  "alt": "Concorso d'idee per l'ampliamento del municipio di Calderara di Reno: render – foto 6"
+ },
+ {
+  "id": "progetti/concorso-calderara/render-07",
+  "file": "_5986391_orig.jpg",
+  "alt": "Concorso d'idee per l'ampliamento del municipio di Calderara di Reno: render – foto 7"
+ },
+ {
+  "id": "progetti/concorso-calderara/render-08",
+  "file": "_7222990_orig.jpg",
+  "alt": "Concorso d'idee per l'ampliamento del municipio di Calderara di Reno: render – foto 8"
+ },
+ {
+  "id": "progetti/concorso-villa-della-regina/render-01",
+  "file": "_9366645_orig.jpg",
+  "alt": "Concorso per la nuova manica accoglienza di Villa della Regina a Torino: render – foto 1",
+  "og": true
+ },
+ {
+  "id": "progetti/concorso-villa-della-regina/render-02",
+  "file": "_1441540_orig.jpg",
+  "alt": "Concorso per la nuova manica accoglienza di Villa della Regina a Torino: render – foto 2"
+ },
+ {
+  "id": "progetti/concorso-villa-della-regina/render-03",
+  "file": "_7410636_orig.jpg",
+  "alt": "Concorso per la nuova manica accoglienza di Villa della Regina a Torino: render – foto 3"
+ },
+ {
+  "id": "progetti/concorso-villa-della-regina/render-04",
+  "file": "_345467_orig.jpg",
+  "alt": "Concorso per la nuova manica accoglienza di Villa della Regina a Torino: render – foto 4"
+ },
+ {
+  "id": "progetti/concorso-villa-della-regina/render-05",
+  "file": "_4255771_orig.jpg",
+  "alt": "Concorso per la nuova manica accoglienza di Villa della Regina a Torino: render – foto 5"
+ },
+ {
+  "id": "progetti/concorso-villa-della-regina/render-06",
+  "file": "_6011832_orig.jpg",
+  "alt": "Concorso per la nuova manica accoglienza di Villa della Regina a Torino: render – foto 6"
+ },
+ {
+  "id": "progetti/chiosco-dolce-vita/render",
+  "file": "_9658253_orig.jpg",
+  "alt": "Chiosco Dolce Vita in piazza del Mercato a San Felice sul Panaro: render della veranda",
+  "og": true
+ },
+ {
+  "id": "video/cinevalley",
+  "file": "yt-GKccRABQXpY.jpg",
+  "alt": "CineValley – Il Villaggio del Cinema a San Felice sul Panaro, ottobre 2024",
+  "og": true
+ },
+ {
+  "id": "video/villaggio-fantozzi",
+  "file": "yt-Q-Qa_T2o4cM.jpg",
+  "alt": "Villaggio Fantozzi a San Felice sul Panaro, 1 ottobre 2023",
+  "og": true
+ },
+ {
+  "id": "video/supercar-napoli",
+  "file": "yt-x0VnuzdunCw.jpg",
+  "alt": "I° Supercar Napoli 2024 in piazza del Plebiscito",
+  "og": true
+ },
+ {
+  "id": "video/muro-via-smerieri",
+  "file": "yt-ki5fMh2q0UI.jpg",
+  "alt": "Video del progetto del muro di cinta in via Smerieri a Mirandola",
+  "og": true
+ },
+ {
+  "id": "video/rendering-1",
+  "file": "yt-zO_IKqQs_7E.jpg",
+  "alt": "Video rendering architettonico dei collaboratori dello studio",
+  "og": true
+ },
+ {
+  "id": "video/rendering-2",
+  "file": "yt-JMqm1wwRbgs.jpg",
+  "alt": "Video rendering architettonico di interni",
+  "og": true
+ },
+ {
+  "id": "video/rendering-3",
+  "file": "yt-IOzSuFwu6U8.jpg",
+  "alt": "Video rendering architettonico di un progetto residenziale",
+  "og": true
+ },
+ {
+  "id": "blog/premio-calvino",
+  "file": "immagine-2026-08-03-155744_orig.jpg",
+  "alt": "Skypass di Matteo Casari al Premio Italo Calvino, XXXIX edizione",
+  "og": true
+ },
+ {
+  "id": "blog/appunti-sanfeliciani",
+  "file": "pagine-da-gennaio-26-1_orig.jpg",
+  "alt": "Intervista a Matteo Casari su Skypass pubblicata su Appunti Sanfeliciani",
+  "og": true
+ },
+ {
+  "id": "blog/sulpanaro",
+  "file": "whatsapp-image-2025-11-28-at-12-09-58_orig.jpeg",
+  "alt": "Intervista a Matteo Casari su Skypass pubblicata da SulPanaro.com",
+  "og": true
+ },
+ {
+  "id": "blog/skypass",
+  "file": "immagine-2025-11-08-113511_orig.jpg",
+  "alt": "Copertina di Skypass, il primo romanzo di Matteo Casari",
+  "og": true
+ }
+]

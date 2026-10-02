@@ -1,0 +1,98 @@
+---
+import Base from "../layouts/Base.astro";
+import PageHero from "../components/PageHero.astro";
+import Img from "../components/Img.astro";
+import Faq from "../components/Faq.astro";
+import { bio, qualifiche, incarichi, site } from "../data/site";
+import { faqGenerali } from "../data/faq";
+import { faqPage, PERSON, abs } from "../lib/schema";
+import { md } from "../lib/md";
+
+const crumbs = [{ name: "Chi sono", path: "/chi-sono/" }];
+const tappe = [
+  ["1978", "Nasce a Mirandola (MO)"],
+  ["2004", "Laurea in Architettura all’Università di Firenze, esame di stato e iscrizione all’Ordine di Modena"],
+  ["2005–2011", "Concorsi di architettura a Firenze, Calderara di Reno e Torino"],
+  ["2007", "Apre lo studio a San Felice sul Panaro"],
+  ["2008", "Attestato di coordinatore della sicurezza nei cantieri"],
+  ["2012", "Il sisma dell’Emilia: inizia il lavoro sulla ricostruzione"],
+  ["2016", "Direttore di cantiere per un’impresa edile della bassa modenese"],
+  ["2025", "Consigliere dell’Ordine degli Architetti di Modena e componente CQAP a San Prospero"],
+];
+const about = { "@type": "ProfilePage", "@id": abs("/chi-sono/#profilo"), mainEntity: { "@id": PERSON } };
+---
+
+<Base
+  title="Chi sono: Arch. Matteo Casari, architetto a Mirandola"
+  description="Matteo Casari, architetto nato a Mirandola nel 1978: laurea a Firenze, studio dal 2007, tecnico competente in acustica, coordinatore della sicurezza, garden designer, CTU e consigliere dell'Ordine degli Architetti di Modena."
+  image="chi-sono/ritratto"
+  overlay
+  crumbs={crumbs}
+  pageType="AboutPage"
+  schema={[about, faqPage("/chi-sono/", faqGenerali)]}
+>
+  <PageHero image="chi-sono/ritratto" split contain={false} position="50% 6%" eyebrow="Chi sono" title="Matteo Casari, *architetto*" text="Studio di architettura in Mirandola: una storia professionale che affonda le radici nel cuore della bassa modenese." crumbs={crumbs}>
+    <div class="mt-7 flex flex-wrap gap-3">
+      <a href={site.cv} rel="noopener" target="_blank" class="btn btn-primary">Scarica il curriculum (PDF)</a>
+    </div>
+  </PageHero>
+
+  <section class="container-site py-10 md:py-14" aria-labelledby="percorso-title">
+    <div class="grid gap-8 lg:grid-cols-[1.4fr_1fr] lg:gap-14">
+      <div class="prose-mc reveal">{bio.map((p) => <p set:html={md(p)} />)}</div>
+      <div class="reveal overflow-hidden rounded-2xl bg-sand">
+        <Img id="chi-sono/ritratto-studio" sizes="(min-width:1024px) 30vw, 100vw" class="aspect-square w-full object-cover lg:aspect-auto lg:h-full" />
+      </div>
+    </div>
+
+    <!-- Percorso: linea del tempo orizzontale (verticale su smartphone) -->
+    <h2 id="percorso-title" class="sr-only">Il percorso professionale</h2>
+    <ol class="timeline mt-10 grid gap-x-5 gap-y-6 sm:grid-cols-4 lg:grid-cols-8">
+      {tappe.map(([y, t], i) => (
+        <li class="reveal relative border-l-2 border-line pl-5 sm:border-l-0 sm:border-t-2 sm:pl-0 sm:pt-5">
+          <span class:list={["absolute -left-[7px] top-1 size-3 rounded-full sm:-top-[7px] sm:left-0", ["bg-logo-red", "bg-logo-yellow", "bg-logo-green", "bg-logo-blue"][i % 4]]} aria-hidden="true"></span>
+          <span class="font-heading text-lg text-ink">{y}</span>
+          <p class="mt-0.5 text-[0.9rem] leading-snug text-ink/75">{t}</p>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section id="qualifiche" class="on-dark scroll-mt-24 bg-ink py-12 text-white md:py-16">
+    <div class="container-site grid gap-10 lg:grid-cols-2 lg:gap-16">
+      <div class="reveal">
+        <p class="eyebrow mb-3">Qualifiche</p>
+        <h2 class="text-h2">Architetto e <em class="text-sun">tecnico abilitato</em></h2>
+        <ul class="mt-6 divide-y divide-white/10 border-y border-white/10">
+          {qualifiche.map((q) => <li class="flex gap-4 py-3"><span class="text-sun" aria-hidden="true">●</span>{q}</li>)}
+        </ul>
+        <p class="mt-5 text-sm leading-relaxed text-white/65">Attività di CTU o CTP per cause civili (ex art. 844) o penali (ex art. 659) di immissione di rumore o per la valutazione dei requisiti acustici passivi degli edifici.</p>
+      </div>
+      <div class="reveal">
+        <p class="eyebrow mb-3">Incarichi</p>
+        <h2 class="text-h2">Al servizio della <em class="text-sun">professione</em></h2>
+        <ul class="mt-6 divide-y divide-white/10 border-y border-white/10">
+          {incarichi.map((q) => <li class="flex gap-4 py-3"><span class="text-sun" aria-hidden="true">●</span>{q}</li>)}
+        </ul>
+        <div class="mt-6 inline-block rounded-lg bg-white p-3"><Img id="chi-sono/ordine-architetti" sizes="15rem" class="h-16 w-auto" /></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container-site py-10 md:py-14" aria-labelledby="tavole-title">
+    <div class="reveal max-w-3xl">
+      <p class="eyebrow mb-3">Il lavoro in sintesi</p>
+      <h2 id="tavole-title" class="text-h2">Concorsi, progetti, restauri e <em class="text-ink">urbanistica</em></h2>
+      <p class="mt-4 leading-relaxed text-ink/75">Le tavole di sintesi dello studio: clicca per ingrandirle.</p>
+    </div>
+    <div class="mt-8 grid grid-cols-2 gap-3 md:gap-4 lg:grid-cols-4" data-lightbox-group>
+      {[1, 2, 3, 4].map((n) => (
+        <button type="button" data-lightbox={`chi-sono/tavola-${n}`} class="reveal group block img-r bg-white ring-1 ring-line" aria-label="Ingrandisci la tavola">
+          <Img id={`chi-sono/tavola-${n}`} sizes="(min-width:1024px) 23vw, 50vw" class="zoom-img w-full" />
+        </button>
+      ))}
+    </div>
+  </section>
+
+  <Faq items={faqGenerali} title="Domande frequenti sullo studio" />
+</Base>

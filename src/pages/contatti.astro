@@ -1,0 +1,62 @@
+---
+import Base from "../layouts/Base.astro";
+import ContactForm from "../components/ContactForm.astro";
+import Img from "../components/Img.astro";
+import { site, mapsUrl } from "../data/site";
+
+const crumbs = [{ name: "Contatti", path: "/contatti/" }];
+const osm = `https://www.openstreetmap.org/?mlat=${site.geo.lat}&mlon=${site.geo.lng}#map=17/${site.geo.lat}/${site.geo.lng}`;
+---
+
+<Base
+  title="Contatti e dove siamo: studio a Mirandola | Arch. Matteo Casari"
+  description="Studio di architettura Matteo Casari, Via La Marchesa 25, 41037 Mirandola (MO). Tel. +39 328 022 5705, matteocasariarchitetto@gmail.com. Lun–ven 9–18, sabato 9–12."
+  image="home/progetto-su-carta"
+  crumbs={crumbs}
+  pageType="ContactPage"
+  footerCta={false}
+>
+  <section data-hero class="on-dark relative overflow-hidden bg-ink text-white">
+    <Img id="home/progetto-su-carta" eager sizes="100vw" class="absolute inset-0 size-full object-cover opacity-30" />
+    <div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/85 to-ink/40" aria-hidden="true"></div>
+    <div class="container-site relative py-10 md:py-14">
+      <p class="eyebrow mb-4">Contatti</p>
+      <h1 class="text-h1 max-w-3xl">Parliamo del tuo <em class="text-sun">progetto</em></h1>
+      <p class="text-lead mt-5 max-w-2xl text-white/80">Per informazioni di carattere tecnico e commerciale contattami ai recapiti qui sotto oppure compila il modulo: sarai ricontattato al più presto.</p>
+    </div>
+  </section>
+
+  <section class="container-site py-10 md:py-14">
+    <div class="grid gap-12 lg:grid-cols-[1fr_1.4fr] lg:gap-20">
+      <aside class="space-y-8">
+        <div>
+          <p class="eyebrow mb-2">Telefono</p>
+          <a href={`tel:${site.phone.tel}`} class="font-heading text-3xl hover:text-stone">{site.phone.label}</a>
+        </div>
+        <div>
+          <p class="eyebrow mb-2">Email</p>
+          <a href={`mailto:${site.email}`} class="break-all font-heading text-2xl hover:text-stone">{site.email}</a>
+        </div>
+        <div id="dove-siamo" class="scroll-mt-24">
+          <p class="eyebrow mb-2">Dove siamo</p>
+          <address class="not-italic leading-relaxed">
+            <strong>Studio di Architettura Matteo Casari</strong><br />{site.address.street}<br />{site.address.postalCode} {site.address.city} ({site.address.province})
+          </address>
+          <div class="mt-3 flex flex-wrap gap-x-5 gap-y-2">
+            <a href={mapsUrl} rel="noopener" target="_blank" class="link-arrow">Google Maps ↗</a>
+            <a href={osm} rel="noopener" target="_blank" class="link-arrow">OpenStreetMap ↗</a>
+          </div>
+        </div>
+        <div class="text-sm leading-relaxed text-ink/70">
+          <p>P. IVA {site.piva}</p>
+          <p><a href={site.facebook} rel="noopener" target="_blank" class="hover:text-stone">Facebook ↗</a></p>
+        </div>
+      </aside>
+      <div id="richiesta" class="scroll-mt-24">
+        <h2 class="text-h2">Scrivi allo studio</h2>
+        <p class="mb-8 mt-2 text-ink/65">Compila il modulo e invia la tua richiesta: sarai ricontattato al più presto.</p>
+        <ContactForm />
+      </div>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,58 @@
+---
+import Base from "../layouts/Base.astro";
+import Blocks from "../components/Blocks.astro";
+import Img from "../components/Img.astro";
+import { lsf, isotex } from "../data/sistemi";
+
+const crumbs = [{ name: "Sistemi costruttivi", path: "/sistemi-costruttivi/" }];
+const howTo = (name: string, b: (typeof lsf)[number]) => b.type === "phases" ? { "@type": "HowTo", name, step: b.items.map((it, i) => ({ "@type": "HowToStep", position: i + 1, name: it.title, text: it.text })) } : null;
+const schema = [howTo("Come si realizza un edificio in Light Steel Frame", lsf[2]), howTo("Come si realizza una parete in blocchi cassero Isotex", isotex[2])].filter(Boolean) as Record<string, unknown>[];
+const sistemi = [
+  { id: "lsf", name: "Light Steel Frame", claim: "Meno peso, più precisione: la struttura che sostituisce muratura e cemento armato.", img: "sistemi/lsf-01", pdf: "https://matteocasariarchitetto.weebly.com/uploads/1/0/1/5/10152267/brochure_light_steel_frame_anonima.pdf", blocks: lsf },
+  { id: "isotex", name: "Isotex", claim: "Dalla posa a secco al getto armato: una parete monolitica in un solo sistema.", img: "sistemi/isotex-01", pdf: "", blocks: isotex },
+];
+---
+
+<Base footerCta={false}
+  title="Light Steel Frame e Isotex a Mirandola | Arch. Matteo Casari"
+  description="Progettare in Light Steel Frame (LSF) e con i blocchi cassero Isotex in legno cemento: definizione, prestazioni, fasi di cantiere e confronto con muratura e cemento armato. Studio Arch. Matteo Casari, Mirandola."
+  image="sistemi/lsf-01"
+  overlay
+  crumbs={crumbs}
+  schema={schema}
+>
+  <section data-hero class="on-dark relative overflow-hidden bg-ink text-white">
+    <div class="container-site pb-10 pt-32 md:pb-12 md:pt-36">
+      <p class="eyebrow mb-4">Sistemi costruttivi</p>
+      <h1 class="text-h1 max-w-4xl">Progettare in <em class="text-sun">Light Steel Frame</em> e <em class="text-sun">Isotex</em></h1>
+      <div class="mt-8 grid gap-4 md:grid-cols-2">
+        {sistemi.map((s) => (
+          <a href={`#${s.id}`} class="group relative isolate flex min-h-[16rem] items-end overflow-hidden rounded-2xl p-6">
+            <Img id={s.img} eager sizes="(min-width:768px) 46vw, 100vw" class="zoom-img absolute inset-0 -z-20 size-full object-cover" />
+            <span class="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/50 to-transparent" aria-hidden="true"></span>
+            <span><span class="block font-heading text-3xl uppercase">{s.name}</span><span class="mt-1 block max-w-md text-white/80">{s.claim}</span></span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {sistemi.map((s, i) => (
+    <div id={s.id} class="scroll-mt-20">
+      <div class:list={["border-b border-line py-8", i === 1 && "border-t"]}>
+        <div class="container-site flex flex-wrap items-center justify-between gap-4">
+          <h2 class="font-heading text-[clamp(2rem,3vw+1rem,3.5rem)] uppercase leading-none">{s.name}</h2>
+          {s.pdf && <a href={s.pdf} rel="noopener" target="_blank" class="btn btn-primary">Scarica la brochure (PDF)</a>}
+        </div>
+      </div>
+      <Blocks blocks={s.blocks} />
+    </div>
+  ))}
+
+  <section class="container-site py-10 md:py-14">
+    <div class="reveal flex flex-col items-start justify-between gap-6 rounded-2xl bg-sun p-8 md:flex-row md:items-center md:p-10">
+      <h2 class="text-h2 max-w-2xl text-ink">Valuta l’LSF o Isotex per il tuo prossimo progetto</h2>
+      <a href="/contatti/#richiesta" class="btn btn-dark shrink-0">Richiedi una consulenza</a>
+    </div>
+  </section>
+</Base>

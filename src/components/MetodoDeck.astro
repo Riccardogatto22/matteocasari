@@ -1,0 +1,202 @@
+---
+// "Il metodo" in home: mazzo a ventaglio di carte verticali, la fase attiva è dritta in primo piano.
+// Avanti/indietro (pulsanti, frecce, swipe, clic sulla carta laterale). La distanza dalla carta attiva
+// è calcolata "ad anello", quindi il mazzo gira all'infinito.
+// Senza JS o con prefers-reduced-motion il mazzo diventa una semplice lista di carte affiancate (cambia il layout, non solo i tempi).
+// Foto e testi: le quattro fasi della home originale (src/data/site.ts -> metodo).
+import Img from "./Img.astro";
+import { metodo } from "../data/site";
+
+const tone = ["logo-red", "logo-yellow", "logo-green", "logo-blue"];
+---
+
+<div class="metodo-deck grid items-center gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-14" data-deck data-no-reveal>
+  <div>
+    <p class="eyebrow mb-3">Il metodo</p>
+    <h2 id="metodo-title" class="text-h2">Quattro fasi per gestire <em class="text-ink">ogni progetto</em></h2>
+    <p class="mt-4 max-w-xl leading-relaxed text-ink/70">Dallo studio di fattibilità alla consegna delle chiavi: un solo referente segue il progetto in ogni passaggio.</p>
+
+    <!-- indice delle fasi (solo in modalità mazzo, da tablet in su) -->
+    <ol class="deck-side deck-list mt-7 divide-y divide-line border-y border-line" aria-label="Fasi del metodo">
+      {metodo.map((m, i) => (
+        <li>
+          <button type="button" data-go={i} class="deck-tab group flex w-full items-center gap-4 py-3 text-left" aria-controls={`fase-${m.n}`}>
+            <span class:list={["grid size-8 shrink-0 place-items-center rounded-full font-heading text-sm", `bg-${tone[i]}`, i === 1 ? "text-ink" : "text-white"]}>{m.n}</span>
+            <span class="font-heading text-[1.15rem] text-ink/45 transition-colors group-hover:text-ink">{m.title}</span>
+          </button>
+        </li>
+      ))}
+    </ol>
+
+    <div class="deck-side deck-row mt-6 items-center gap-3" data-controls>
+      <button type="button" data-prev class="deck-btn" aria-label="Fase precedente">
+        <svg viewBox="0 0 24 24" class="size-4" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+      </button>
+      <button type="button" data-next class="deck-btn" aria-label="Fase successiva">
+        <svg viewBox="0 0 24 24" class="size-4" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+      </button>
+      <span class="ml-2 font-heading text-lg tabular-nums text-ink"><span data-count>01</span><span class="text-ink/35"> / 0{metodo.length}</span></span>
+    </div>
+  </div>
+
+  <div>
+    <ol class="deck-stage" aria-roledescription="carosello" aria-label="Le quattro fasi del metodo">
+      {metodo.map((m, i) => (
+        <li id={`fase-${m.n}`} class="deck-card" data-card={i} aria-roledescription="fase" aria-label={`Fase ${i + 1} di ${metodo.length}: ${m.title}`}>
+          <div class="relative aspect-[16/10] overflow-hidden bg-ink">
+            <Img id={m.img} sizes="(min-width:1024px) 22rem, (min-width:640px) 45vw, 90vw" class="size-full object-cover" />
+            <span class:list={["absolute inset-x-0 top-0 h-1", `bg-${tone[i]}`]} aria-hidden="true"></span>
+          </div>
+          <div class="flex flex-1 flex-col p-5 md:p-6">
+            <div class="flex items-center gap-3">
+              <span class:list={["grid size-10 shrink-0 place-items-center rounded-full font-heading text-base", `bg-${tone[i]}`, i === 1 ? "text-ink" : "text-white"]} aria-hidden="true">{m.n}</span>
+              <div>
+                <p class="text-[0.68rem] font-bold uppercase tracking-[0.16em] text-ink/50">Fase {i + 1} di {metodo.length}</p>
+                <h3 class="text-[1.3rem] leading-tight">{m.title}</h3>
+              </div>
+            </div>
+            <p class="mt-3 text-[0.93rem] leading-relaxed text-ink/70">{m.text}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+
+    <!-- controlli sotto il mazzo su smartphone -->
+    <div class="deck-bottom deck-row mt-5 items-center justify-center gap-3" data-controls>
+      <button type="button" data-prev class="deck-btn" aria-label="Fase precedente">
+        <svg viewBox="0 0 24 24" class="size-4" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+      </button>
+      <span class="flex gap-1.5" aria-hidden="true">
+        {metodo.map((_, i) => <span class:list={["deck-dot h-1.5 w-4 rounded-full", `bg-${tone[i]}`]} data-dot={i}></span>)}
+      </span>
+      <button type="button" data-next class="deck-btn" aria-label="Fase successiva">
+        <svg viewBox="0 0 24 24" class="size-4" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+      </button>
+    </div>
+    <p class="sr-only" aria-live="polite" data-live></p>
+  </div>
+</div>
+
+<style>
+  @reference "../styles/global.css";
+
+  /* ── Lista (senza JS o con movimento ridotto): carte affiancate, tutte leggibili ── */
+  .deck-stage { @apply grid gap-4 sm:grid-cols-2; }
+  .deck-card {
+    @apply flex flex-col overflow-hidden rounded-2xl border border-line bg-white;
+    box-shadow: 0 1px 2px rgb(9 9 11 / 0.04);
+  }
+  .deck-btn {
+    @apply grid size-11 place-items-center rounded-full border border-line bg-white text-ink transition-colors hover:border-ink hover:bg-ink hover:text-white;
+  }
+  .deck-tab[aria-current="true"] span:last-child { @apply text-ink; }
+  .deck-dot { opacity: 0.3; transition: opacity 0.4s, width 0.4s; }
+  .deck-dot.is-on { opacity: 1; width: 1.75rem; }
+
+  /* controlli: visibili solo in modalità mazzo; a lato da tablet in su, sotto il mazzo su smartphone */
+  .deck-side, .deck-bottom { display: none; }
+
+  /* ── Mazzo a ventaglio (attivato dallo script) ── */
+  @media (prefers-reduced-motion: no-preference) {
+    .is-deck .deck-bottom { display: flex; }
+    @media (min-width: 768px) {
+      .is-deck .deck-bottom { display: none; }
+      .is-deck .deck-list { display: block; }
+      .is-deck .deck-row.deck-side { display: flex; }
+    }
+    .is-deck .deck-stage {
+      display: grid;
+      grid-template-areas: "stack";
+      justify-items: center;
+      isolation: isolate;
+      padding: 1.25rem 0 1.5rem;
+      touch-action: pan-y;
+    }
+    .is-deck .deck-card {
+      grid-area: stack;
+      width: min(100%, 22rem);
+      cursor: pointer;
+      transform-origin: 50% 100%;
+      transition: transform 0.75s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+      transform: translateX(calc(var(--d) * var(--dx))) translateY(calc(var(--ad) * 0.6rem)) rotate(calc(var(--d) * var(--rot))) scale(calc(1 - var(--ad) * 0.05));
+      z-index: calc(10 - var(--ad));
+      --dx: 2.25rem;
+      --rot: 5deg;
+    }
+    @media (min-width: 640px) {
+      .is-deck .deck-card { --dx: 3.75rem; --rot: 6deg; }
+    }
+    .is-deck .deck-card[data-active] { cursor: default; }
+    .is-deck .deck-card:not([data-active]) > * { opacity: 0.55; transition: opacity 0.75s; }
+    .is-deck .deck-card[data-far] { opacity: 0; }
+  }
+</style>
+
+<script>
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+  document.querySelectorAll<HTMLElement>("[data-deck]").forEach((root) => {
+    const cards = [...root.querySelectorAll<HTMLElement>("[data-card]")];
+    const tabs = [...root.querySelectorAll<HTMLElement>("[data-go]")];
+    const dots = [...root.querySelectorAll<HTMLElement>("[data-dot]")];
+    const count = root.querySelector<HTMLElement>("[data-count]");
+    const live = root.querySelector<HTMLElement>("[data-live]");
+    const n = cards.length;
+    let active = 0;
+
+    // distanza "ad anello" dalla carta attiva: con 4 carte vale -1, 0, 1 o 2
+    const dist = (i: number) => {
+      let d = (((i - active) % n) + n) % n;
+      if (d > n / 2) d -= n;
+      return d;
+    };
+
+    const render = (announce = false) => {
+      const deck = !reduce.matches;
+      root.classList.toggle("is-deck", deck);
+      cards.forEach((c, i) => {
+        const d = dist(i);
+        c.style.setProperty("--d", String(d));
+        c.style.setProperty("--ad", String(Math.abs(d)));
+        c.toggleAttribute("data-active", d === 0);
+        c.toggleAttribute("data-far", Math.abs(d) >= 2);
+        // nel mazzo solo la carta attiva è leggibile dagli screen reader; nella lista tutte
+        if (deck && d !== 0) c.setAttribute("aria-hidden", "true");
+        else c.removeAttribute("aria-hidden");
+      });
+      tabs.forEach((t, i) => t.setAttribute("aria-current", String(i === active)));
+      dots.forEach((d, i) => d.classList.toggle("is-on", i === active));
+      if (count) count.textContent = String(active + 1).padStart(2, "0");
+      if (announce && live) live.textContent = cards[active].getAttribute("aria-label") ?? "";
+    };
+
+    const go = (i: number) => {
+      active = ((i % n) + n) % n;
+      render(true);
+    };
+
+    root.querySelectorAll("[data-prev]").forEach((b) => b.addEventListener("click", () => go(active - 1)));
+    root.querySelectorAll("[data-next]").forEach((b) => b.addEventListener("click", () => go(active + 1)));
+    tabs.forEach((t, i) => t.addEventListener("click", () => go(i)));
+    cards.forEach((c, i) => c.addEventListener("click", () => { if (i !== active && root.classList.contains("is-deck")) go(i); }));
+
+    root.addEventListener("keydown", (e) => {
+      if (!root.classList.contains("is-deck")) return;
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(active - 1); }
+      if (e.key === "ArrowRight") { e.preventDefault(); go(active + 1); }
+    });
+
+    // swipe orizzontale sul mazzo
+    const stage = root.querySelector<HTMLElement>(".deck-stage")!;
+    let x0: number | null = null;
+    stage.addEventListener("pointerdown", (e) => { x0 = e.clientX; });
+    stage.addEventListener("pointerup", (e) => {
+      if (x0 === null || !root.classList.contains("is-deck")) return;
+      const dx = e.clientX - x0;
+      x0 = null;
+      if (Math.abs(dx) > 40) go(active + (dx < 0 ? 1 : -1));
+    });
+
+    reduce.addEventListener("change", () => render());
+    render();
+  });
+</script>

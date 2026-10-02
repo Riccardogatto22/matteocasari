@@ -1,0 +1,19 @@
+---
+// Card di una fase del metodo con foto originale coerente (src/data/site.ts -> metodo[].img)
+import Img from "./Img.astro";
+interface Props { m: { n: string; title: string; text: string; img: string }; as?: "h2" | "h3" }
+const { m, as: H = "h3" } = Astro.props;
+// le quattro fasi riprendono i quattro colori del logo
+const i = (parseInt(m.n, 10) - 1) % 4;
+const num = ["text-logo-red-light", "text-logo-yellow", "text-logo-green-light", "text-logo-blue-light"][i];
+const bar = ["bg-logo-red", "bg-logo-yellow", "bg-logo-green", "bg-logo-blue"][i];
+---
+
+<div class="group relative isolate flex h-full min-h-[24rem] flex-col justify-end overflow-hidden rounded-2xl bg-ink p-6 text-white md:p-7">
+  <Img id={m.img} sizes="(min-width:1024px) 24vw, (min-width:640px) 48vw, 100vw" class="zoom-img absolute inset-0 -z-20 size-full object-cover" />
+  <div class="absolute inset-0 -z-10 bg-gradient-to-t from-ink from-40% via-ink/75 via-65% to-ink/10" aria-hidden="true"></div>
+  <span class:list={["absolute inset-x-0 top-0 h-1.5", bar]} aria-hidden="true"></span>
+  <span class:list={["font-heading text-[2.75rem] leading-none", num]}>{m.n}</span>
+  <H class="mt-3 text-h3">{m.title}</H>
+  <p class="mt-2.5 text-[0.95rem] leading-relaxed text-white/80">{m.text}</p>
+</div>
