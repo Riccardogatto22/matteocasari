@@ -1,63 +1,46 @@
 @import "tailwindcss";
 
-/* Font originali del sito (Fjalla One per i titoli, Lato per il testo), self-hosted: nessuna chiamata a Google Fonts */
-@font-face {
-  font-family: "Fjalla One";
-  src: url("/fonts/fjalla-one-latin.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Lato";
-  src: url("/fonts/lato-latin-400.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Lato";
-  src: url("/fonts/lato-latin-400-italic.woff2") format("woff2");
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Lato";
-  src: url("/fonts/lato-latin-700.woff2") format("woff2");
-  font-weight: 600 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Lato";
-  src: url("/fonts/lato-latin-900.woff2") format("woff2");
-  font-weight: 800 900;
-  font-style: normal;
-  font-display: swap;
-}
+/* ───────────────────────────────────────────────────────────────────────────
+   Matteo Casari Architetto — studio di architettura a Mirandola (MO).
+   Sito nuovo (BD Media) con i contenuti e l'identità del cliente
+   (matteocasariarchitetto.weebly.com / .netlify.app).
+   Stile: bianco/nero editoriale e sobrio (il colore arriva dalle fotografie dei
+   progetti). I colori del marchio restano SOLO nel logo (il toro a quadranti) e
+   in pochi numeri: l'accento è il rosso del logo #c21c41, usato con parsimonia
+   (numeri delle sezioni, pallino della hero, focus). Font: Montserrat in tutto
+   il sito (self-hosted via @fontsource). Importato in src/layouts/Base.astro.
+   ─────────────────────────────────────────────────────────────────────────── */
 
-/* Palette originale di matteocasariarchitetto.weebly.com:
-   nero dell'header, giallo #FFC800 della voce di menu attiva, rosso #8D2424 e verde #508D24 del titolo "MATTEO CASARI @RCHITETTO",
-   grigio #666 del testo. Il rosso sostituisce il giallo per i testi su fondo chiaro (contrasto AA).
-   Colori del logo (quadranti e angoli): rosso, giallo, verde e blu, usati come accenti di identità
-   (barra a quattro colori, marcatori, numerazioni, categorie). Le varianti "-light" servono su fondo nero. */
 @theme {
-  --font-sans: "Lato", ui-sans-serif, system-ui, sans-serif;
-  --font-heading: "Fjalla One", "Arial Narrow", ui-sans-serif, sans-serif;
+  --font-sans: "Montserrat Variable", ui-sans-serif, system-ui, "Helvetica Neue", Arial, sans-serif;
+  --font-heading: "Montserrat Variable", ui-sans-serif, system-ui, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Montserrat Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Montserrat Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-logo: "Montserrat Variable", ui-sans-serif, system-ui, sans-serif;
 
-  --color-ink: #0f0f0f;
-  --color-ink-2: #1b1b1b;
-  --color-ink-3: #2b2b2b;
-  --color-sun: #ffc800;
-  --color-sun-light: #ffd84d;
-  --color-brick: #8d2424;
-  --color-leaf: #508d24;
-  --color-sand: #f0efec;
-  --color-sand-light: #f7f7f5;
-  --color-stone: #666666;
-  --color-line: #e2e1dd;
+  /* Nero/bianco e grigi neutri */
+  --color-ink: #0a0a0a;          /* testo e fondi scuri (≈ #000, più morbido) */
+  --color-ink-2: #141414;
+  --color-ink-3: #1c1c1c;
+  --color-night: #0a0a0a;        /* fondo footer */
+  --color-stone: #4b4b4b;        /* testo secondario */
+  --color-mute: #767676;         /* metadati */
+  --color-sand: #f2f1ee;         /* pannello grigio chiarissimo */
+  --color-sand-light: #f8f7f5;
+  --color-line: #e6e4e0;         /* divisori (nero ~10%) */
+  --color-cornice: #e6e4e0;
+  --color-border: #e6e4e0;
 
+  /* Accento = rosso del logo di Matteo Casari. accento = rosso pieno (numeri, pallino,
+     focus, piccoli dettagli); accento-deep = rosso scuro per i rari link/strong su fondo
+     chiaro (contrasto AA); accent-bright = rosso chiaro per fondo scuro. */
+  --color-accento: #c21c41;
+  --color-accento-deep: #9e1735;
+  --color-accento-light: #f6d7de;
+  --color-accent-bright: #ee5a77;
+
+  /* Colori del marchio (il toro a quadranti): presenti SOLO nel logo. Tenuti come
+     token perché il logo e qualche dettaglio di servizio li richiamano. */
   --color-logo-red: #c21c41;
   --color-logo-red-light: #ee5a77;
   --color-logo-yellow: #d3d02f;
@@ -66,14 +49,24 @@
   --color-logo-blue: #23529c;
   --color-logo-blue-light: #6f9be0;
 
-  --ease-out-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --breakpoint-wide: 85rem;
 }
 
-@utility text-display { font-size: clamp(2.5rem, 4.6vw + 1rem, 5.25rem); line-height: 1.04; letter-spacing: 0; }
-@utility text-h1 { font-size: clamp(2.125rem, 3vw + 1rem, 4rem); line-height: 1.08; letter-spacing: 0; }
-@utility text-h2 { font-size: clamp(1.7rem, 2vw + 1rem, 2.75rem); line-height: 1.12; letter-spacing: 0; }
-@utility text-h3 { font-size: clamp(1.25rem, 0.9vw + 0.85rem, 1.6rem); line-height: 1.22; }
-@utility text-lead { font-size: clamp(1.05rem, 0.4vw + 0.95rem, 1.25rem); line-height: 1.65; }
+/* Parole giganti della capsula nella hero */
+@utility text-mega { font-size: clamp(3rem, 7.4vw, 8.5rem); line-height: 0.98; letter-spacing: -0.045em; font-weight: 700; }
+
+/* Wordmark dello studio (Montserrat bold, tracking stretto) */
+@utility font-wordmark { font-family: var(--font-logo); font-weight: 700; letter-spacing: -0.03em; }
+@utility text-wordmark-hero { font-family: var(--font-logo); font-weight: 700; line-height: 0.86; letter-spacing: -0.035em; }
+
+/* Scala tipografica editoriale: grandi contrasti di peso e dimensione */
+@utility text-hero { font-size: clamp(3rem, 11.5vw, 12rem); line-height: 0.88; letter-spacing: -0.05em; font-weight: 700; }
+@utility text-display { font-size: clamp(2.5rem, 6vw + 1rem, 6.5rem); line-height: 0.92; letter-spacing: -0.045em; font-weight: 700; }
+@utility text-h1 { font-size: clamp(2.125rem, 3.4vw + 1rem, 4.5rem); line-height: 0.98; letter-spacing: -0.04em; font-weight: 700; }
+@utility text-h2 { font-size: clamp(1.75rem, 2.4vw + 1rem, 3.25rem); line-height: 1.02; letter-spacing: -0.035em; font-weight: 700; }
+@utility text-h3 { font-size: clamp(1.3rem, 1.1vw + 0.8rem, 1.85rem); line-height: 1.1; letter-spacing: -0.02em; font-weight: 600; }
+@utility text-lead { font-size: clamp(1.05rem, 0.5vw + 0.95rem, 1.3rem); line-height: 1.55; letter-spacing: -0.01em; }
 
 @layer base {
   html {
@@ -84,198 +77,158 @@
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
   }
+  input, textarea, select, button, optgroup { font-family: inherit; }
   body {
     @apply bg-white font-sans text-ink antialiased;
     font-size: 1rem;
-    line-height: 1.7;
+    line-height: 1.55;
+    letter-spacing: -0.011em;
+    /* mai scroll orizzontale su mobile: "clip" non crea un contenitore di scroll, quindi gli sticky restano validi */
+    overflow-x: clip;
   }
   h1, h2, h3, h4 {
-    @apply font-heading font-normal;
+    @apply font-heading font-bold;
+    letter-spacing: -0.035em;
     text-wrap: balance;
   }
-  /* Fjalla One non ha il corsivo: l'enfasi nei titoli è solo di colore */
-  :is(h1, h2, h3, h4) em { font-style: normal; }
+  /* Enfasi nei titoli (dal markdown *...*): niente colore, solo uno stacco tonale editoriale */
+  :is(h1, h2, h3, h4) em { font-style: normal; color: var(--color-stone); }
+  .on-dark :is(h1, h2, h3, h4) em { color: rgb(255 255 255 / 0.5); }
   p { text-wrap: pretty; }
-  ::selection { background: var(--color-sun); color: var(--color-ink); }
-  :focus-visible { outline: 2px solid var(--color-ink); outline-offset: 3px; }
-  .on-dark :focus-visible { outline-color: var(--color-sun); }
+  ::selection { background: var(--color-ink); color: #fff; }
+  :focus-visible { outline: 2px solid var(--color-accento); outline-offset: 3px; }
+  .on-dark :focus-visible { outline-color: var(--color-accent-bright); }
   img { max-width: 100%; height: auto; }
 }
 
 @layer components {
   .container-site {
-    @apply mx-auto w-full max-w-[1392px] px-5 sm:px-8 lg:px-12;
+    @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12;
   }
 
-  .eyebrow {
-    @apply text-xs font-semibold uppercase tracking-[0.22em] text-ink;
+  /* Su fondo scuro l'accento si schiarisce per leggibilità. */
+  .on-dark {
+    --color-accento: #ee5a77;
+    --color-accento-deep: #ee5a77;
+    --color-accent-bright: #ee5a77;
+    --color-accento-light: rgb(238 90 119 / 0.22);
   }
-  /* marcatore a quattro quadranti, come il logo (giallo, verde / blu, rosso) */
-  .eyebrow::before {
-    content: "";
-    display: inline-block;
-    width: 0.85em;
-    height: 0.85em;
-    margin-right: 0.7em;
-    vertical-align: -0.08em;
-    border-radius: 1px;
-    background: conic-gradient(var(--color-logo-green) 0 25%, var(--color-logo-red) 0 50%, var(--color-logo-blue) 0 75%, var(--color-logo-yellow) 0);
-  }
-  /* barra a quattro colori, come gli angoli del logo */
-  .logo-bar {
-    background: linear-gradient(90deg, var(--color-logo-red) 0 25%, var(--color-logo-yellow) 0 50%, var(--color-logo-green) 0 75%, var(--color-logo-blue) 0);
-  }
-  .on-dark .eyebrow, .eyebrow-light { @apply text-white; }
 
+  /* ── Metadati / eyebrow in monospace maiuscolo ── */
+  .eyebrow, .mono {
+    @apply font-mono text-xs uppercase tracking-[0.18em] text-mute;
+  }
+  .eyebrow { @apply font-semibold text-ink; }
+  .on-dark .eyebrow { @apply text-white/80; }
+  .on-dark .mono { @apply text-white/50; }
+
+  /* ── Pulsanti: pieni, a pillola, con freccia che scorre ── */
   .btn {
-    @apply rounded-full inline-flex items-center justify-center gap-2 px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.14em] transition-colors duration-200;
+    @apply relative isolate inline-flex items-center justify-center gap-2 overflow-hidden rounded-full px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.1em];
+    transition: color 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+    -webkit-font-smoothing: antialiased;
   }
-  /* --ihb-fill: colore che riempie il pulsante al passaggio del mouse; --ihb-fg: colore del testo con la freccia */
-  /* gialli e neri mantengono il loro colore anche al passaggio del mouse (si muovono solo testo e freccia) */
-  .btn-primary { @apply bg-sun text-ink; --ihb-fill: var(--color-sun); --ihb-fg: var(--color-ink); }
-  .btn-brick { @apply bg-brick text-white; --ihb-fill: var(--color-ink); --ihb-fg: #fff; }
-  .btn-dark { @apply bg-ink text-white; --ihb-fill: var(--color-ink); --ihb-fg: #fff; }
-  .btn-outline { @apply border border-ink text-ink; --ihb-fill: var(--color-ink); --ihb-fg: #fff; }
-  .btn-outline-light { @apply border border-white/80 text-white; --ihb-fill: var(--color-sun); --ihb-fg: var(--color-ink); }
-  /* senza JS: semplice cambio di colore */
-  .btn-primary:not(.ihb):hover { @apply bg-sun-light; }
-  .btn-dark:not(.ihb):hover { @apply bg-ink-3; }
-  .btn-outline:not(.ihb):hover { @apply bg-ink text-white; }
-  .btn-outline-light:not(.ihb):hover { @apply bg-white text-ink; }
+  .btn-primary { @apply bg-ink text-white; --btn-fill: var(--color-ink); --btn-on: #fff; }
+  .btn-dark { @apply bg-ink text-white; --btn-fill: #fff; --btn-on: var(--color-ink); }
+  .btn-outline { @apply border border-ink text-ink; --btn-fill: var(--color-ink); --btn-on: #fff; }
+  .btn-outline-light { @apply border border-white/70 text-white; --btn-fill: #fff; --btn-on: var(--color-ink); }
+  .on-dark .btn-primary, .btn-primary.on-dark-fill { @apply bg-white text-ink; --btn-fill: var(--color-ink); --btn-on: #fff; }
 
-  /* Interactive hover button (src/lib/buttons.ts): il testo scivola a destra e svanisce, da destra entra
-     lo stesso testo con la freccia, il colore si espande da sinistra fino a riempire il pulsante */
-  /* Bordi puliti durante l'animazione:
-     - il colore cresce con un clip-path circolare (niente width/height/scale animati, che sgranano il bordo arrotondato);
-     - il pulsante ha un proprio livello di composizione (will-change + mask) così il ritaglio arrotondato resta antialiasato;
-     - a fine animazione anche fondo e bordo del pulsante prendono il colore di riempimento, così sul bordo non resta l'alone del colore di partenza. */
-  .ihb {
-    position: relative;
-    overflow: hidden;
-    isolation: isolate;
-    will-change: transform;
-    -webkit-mask-image: -webkit-radial-gradient(white, black);
-    transition: background-color 0.2s 0.15s, border-color 0.2s 0.15s, color 0.2s;
+  .btn-label, .btn-hover { transition: transform 0.4s var(--ease-out-soft), opacity 0.4s ease; }
+  .btn-label { display: inline-block; }
+  .btn-hover {
+    position: absolute; inset: 0; z-index: 2; display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+    color: var(--btn-on); opacity: 0; transform: translate3d(0, 110%, 0); pointer-events: none;
   }
-  /* Entrata e uscita non si sovrappongono: chi esce sparisce in fretta, chi entra parte con un breve ritardo.
-     (A riposo valgono le transizioni dell'uscita dal mouse, in :hover quelle dell'entrata.) */
-  .ihb-label {
-    position: relative;
-    z-index: 1;
-    display: inline-block;
-    transition: transform 0.35s cubic-bezier(0.33, 1, 0.68, 1) 0.08s, opacity 0.25s ease-out 0.1s;
+  .btn-hover svg { width: 1.05em; height: 1.05em; flex-shrink: 0; }
+  .btn-fill {
+    position: absolute; inset: 0; z-index: 1; background: var(--btn-fill);
+    transform: translate3d(0, 100%, 0); transition: transform 0.45s var(--ease-out-soft); pointer-events: none;
   }
-  .ihb-hover {
-    position: absolute;
-    inset: 0;
-    z-index: 2;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    color: var(--ihb-fg);
-    opacity: 0;
-    transform: translateX(3rem);
-    transition: transform 0.3s cubic-bezier(0.33, 1, 0.68, 1), opacity 0.12s ease-in;
-  }
-  .ihb-hover svg { width: 1rem; height: 1rem; flex: none; }
-  .ihb-dot {
-    position: absolute;
-    inset: -1px;
-    z-index: 0;
-    border-radius: inherit;
-    background: var(--ihb-fill);
-    clip-path: circle(0 at 1.2rem 50%);
-    transition: clip-path 0.35s cubic-bezier(0.33, 1, 0.68, 1);
-  }
-  .ihb:is(:hover, :focus-visible) { background-color: var(--ihb-fill); border-color: var(--ihb-fill); }
-  .ihb:is(:hover, :focus-visible) .ihb-label { transform: translateX(3rem); opacity: 0; transition: transform 0.3s cubic-bezier(0.33, 1, 0.68, 1), opacity 0.12s ease-in; }
-  .ihb:is(:hover, :focus-visible) .ihb-hover { transform: translateX(-0.25rem); opacity: 1; transition: transform 0.35s cubic-bezier(0.33, 1, 0.68, 1) 0.08s, opacity 0.25s ease-out 0.1s; }
-  .ihb:is(:hover, :focus-visible) .ihb-dot { clip-path: circle(150% at 1.2rem 50%); }
-  .ihb:not(:hover):not(:focus-visible) { transition-delay: 0s; }
+  .btn:is(:hover, :focus-visible) .btn-label { transform: translate3d(0, -110%, 0); opacity: 0; }
+  .btn:is(:hover, :focus-visible) .btn-hover { transform: none; opacity: 1; }
+  .btn:is(:hover, :focus-visible) .btn-fill { transform: none; }
   @media (prefers-reduced-motion: reduce) {
-    .ihb, .ihb-label, .ihb-hover, .ihb-dot { transition: none !important; }
+    .btn-label, .btn-hover, .btn-fill { transition-duration: 0.01ms; }
   }
 
-  /* Voci della navbar: lineetta gialla che entra da sinistra al passaggio del mouse ed esce verso destra;
-     sulla pagina attiva resta visibile */
-  .nav-link::after {
-    content: "";
-    position: absolute;
-    left: 0.625rem;
-    right: 0.625rem;
-    bottom: 0.2rem;
-    height: 2px;
-    border-radius: 2px;
-    background: var(--color-sun);
-    transform: scaleX(0);
-    transform-origin: right;
-    transition: transform 0.45s var(--ease-out-soft);
-  }
-  .nav-link:hover::after, .nav-link:focus-visible::after, .group.open > .nav-link::after { transform: scaleX(1); transform-origin: left; }
-  .nav-link.is-active::after { transform: scaleX(1); transform-origin: left; }
-  @media (prefers-reduced-motion: reduce) { .nav-link::after { transition: none; } }
-
+  /* ── Link con freccia ── */
   .link-arrow {
-    @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-ink transition-[gap] hover:gap-3;
+    @apply inline-flex items-center gap-2 font-mono text-xs font-medium uppercase tracking-[0.14em] text-ink transition-[gap] hover:gap-3;
   }
-  .on-dark .link-arrow { @apply text-sun; }
+  .link-arrow > span, .link-arrow :where(span) { transition: transform 0.3s var(--ease-out-soft); }
+  .link-arrow:hover > span { transform: translateX(3px); }
+  .on-dark .link-arrow { @apply text-white; }
 
-  /* Testo lungo (articoli, servizi) */
-  .prose-mc { @apply text-[1.0625rem] leading-[1.8] text-ink/85; }
-  .prose-mc > * + * { margin-top: 0.85em; }
-  .prose-mc h2 { @apply mt-10 font-heading text-h2 text-ink; }
-  .prose-mc h3 { @apply mt-8 font-heading text-h3 text-ink; }
-  .prose-mc h4 { @apply mt-6 font-sans text-sm font-semibold uppercase tracking-[0.12em] text-ink; }
+  /* ── Testo lungo (articoli, servizi, blog) ── */
+  .prose-mc { @apply text-[1.0625rem] leading-[1.72] text-ink/80; letter-spacing: -0.006em; }
+  .prose-mc > * + * { margin-top: 0.9em; }
+  .prose-mc h2 { @apply mt-12 text-h2 text-ink; }
+  .prose-mc h3 { @apply mt-9 text-h3 text-ink; }
+  .prose-mc h4 { @apply mt-7 font-mono text-xs font-semibold uppercase tracking-[0.14em] text-ink; }
   .prose-mc strong { @apply font-semibold text-ink; }
-  .prose-mc a { @apply text-ink underline decoration-sun/60 underline-offset-4 hover:decoration-ink; }
+  .prose-mc a { @apply font-medium text-accento-deep underline decoration-accento/40 underline-offset-4 hover:decoration-accento; }
   .prose-mc ul { @apply space-y-2 pl-0; }
   .prose-mc ul > li { @apply relative pl-6; }
-  .prose-mc ul > li::before { content: ""; @apply absolute left-0 top-[0.8em] h-px w-3 bg-ink; }
-  .prose-mc hr { @apply my-9 border-line; }
+  .prose-mc ul > li::before { content: ""; @apply absolute left-0 top-[0.72em] h-px w-3.5 bg-ink; }
+  .prose-mc hr { @apply my-10 border-line; }
   .prose-mc table { @apply w-full border-collapse text-sm; }
-  /* testo lungo su fondo nero (strisce scure delle pagine servizio) */
-  .prose-dark { @apply text-white/80; }
-  .prose-dark :is(h2, h3, h4, strong) { @apply text-white; }
-  .prose-dark a { @apply text-white decoration-sun hover:decoration-white; }
-  .prose-dark ul > li::before { @apply bg-sun; }
-  .prose-dark hr { @apply border-white/15; }
   .prose-mc th, .prose-mc td { @apply border-b border-line px-3 py-2 text-left; }
+  .prose-dark { @apply text-white/75; }
+  .prose-dark :is(h2, h3, h4, strong) { @apply text-white; }
+  .prose-dark a { @apply text-accent-bright decoration-accent-bright/40 hover:decoration-accent-bright; }
+  .prose-dark ul > li::before { @apply bg-white; }
 
-  /* Comparsa allo scroll (attiva solo con JS): blocchi che salgono, titoli parola per parola, immagini che si posano */
-  .js .reveal { opacity: 0; transform: translateY(36px); transition: opacity 1s var(--ease-out-soft), transform 1s var(--ease-out-soft); transition-delay: var(--d, 0ms); }
+  /* ── Reveal allo scroll (solo con JS) ── */
+  .js .reveal { opacity: 0; transform: translateY(42px); transition: opacity 1s var(--ease-out-soft), transform 1s var(--ease-out-soft); transition-delay: var(--d, 0ms); }
   .js .reveal.is-in, .reveal-all .reveal { opacity: 1; transform: none; }
-  .js .reveal img { transform: scale(1.08); transition: transform 1.6s var(--ease-out-soft); transition-delay: var(--d, 0ms); }
+  .js .reveal img { transform: scale(1.06); transition: transform 1.6s var(--ease-out-soft); transition-delay: var(--d, 0ms); }
   .js .reveal.is-in img, .reveal-all .reveal img { transform: none; }
-  .js .reveal.is-in .zoom-img { transition-duration: 1.2s; }
-  .group:hover img.zoom-img, .js .group:hover img.zoom-img { transform: scale(1.04); }
-  .js .split .w { display: inline-block; opacity: 0; transform: translateY(0.45em); filter: blur(4px); transition: opacity 0.8s var(--ease-out-soft), transform 0.8s var(--ease-out-soft), filter 0.8s var(--ease-out-soft); transition-delay: calc(var(--d, 0ms) + var(--i) * 55ms); }
-  .js .split.is-in .w, .reveal-all .split .w { opacity: 1; transform: none; filter: none; }
+  /* titoli parola per parola: salgono da sotto con un filo di blur */
+  .js .split .w { display: inline-block; opacity: 0; transform: translateY(1.05em); transition: opacity 0.9s var(--ease-out-soft), transform 0.9s var(--ease-out-soft); transition-delay: calc(var(--d, 0ms) + var(--i) * 48ms); }
+  .js .split.is-in .w, .reveal-all .split .w { opacity: 1; transform: none; }
   @media (prefers-reduced-motion: reduce) {
-    .js .reveal, .js .reveal img, .js .split .w { opacity: 1; transform: none; filter: none; transition: none; }
+    .js .reveal, .js .reveal img, .js .split .w { opacity: 1; transform: none; transition: none; }
   }
 
-  /* Cornice gialla per sezione: un unico riquadro ad angoli arrotondati attorno a titoletto, titolo, testo e contenuti
-     di ogni sezione, allineato al contenitore della pagina. Esclusi: hero (data-hero), sezioni annidate, pagine del blog. */
-  main[data-frames] section:not([data-hero]):not(section section) { position: relative; }
-  main[data-frames] section:not([data-hero]):not(section section)::before {
-    content: "";
-    position: absolute;
-    top: 0.75rem;
-    bottom: 0.75rem;
-    left: max(0.5rem, calc((100% - 1392px) / 2 + 0.5rem));
-    right: max(0.5rem, calc((100% - 1392px) / 2 + 0.5rem));
-    border: 1.5px solid var(--color-sun);
-    border-radius: 1.75rem;
-    pointer-events: none;
-  }
-
-  /* Immagini arrotondate: il contenitore ritaglia anche durante lo zoom (isolation per Safari) */
-  .img-r { @apply overflow-hidden rounded-2xl; isolation: isolate; }
-
-  /* Zoom lento sulle immagini delle card */
+  /* ── Immagini: grigio di serie, colore all'hover (disciplina editoriale) ── */
+  .img-r { @apply overflow-hidden rounded-xl; isolation: isolate; }
   .zoom-img { @apply transition-transform duration-[1.2s] ease-[var(--ease-out-soft)]; }
+  .gray-img { filter: grayscale(1); transition: filter 0.7s var(--ease-out-soft), transform 0.7s var(--ease-out-soft); }
+  .group:hover .gray-img, .gray-hover:hover .gray-img, .group:focus-within .gray-img { filter: grayscale(0); transform: scale(1.05); }
+  .group:hover img.zoom-img { transform: scale(1.04); }
 
-  /* Filigrana tipografica */
-  .watermark { @apply pointer-events-none absolute select-none text-white/[0.04]; }
+  /* ── Cornice / pannelli ── */
+  .cornice { border: 1px solid var(--color-line); border-radius: 1rem; padding: 1.5rem; }
+  @media (min-width: 768px) { .cornice { padding: 2.5rem; } }
+  .on-dark .cornice { border-color: rgb(255 255 255 / 0.12); }
+
+  /* ── Marquee orizzontale infinito (pausa su hover) ── */
+  .marquee { display: flex; width: 100%; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+  .marquee__track { display: flex; flex-shrink: 0; gap: 1.5rem; padding-right: 1.5rem; min-width: max-content; animation: marquee var(--marquee-dur, 42s) linear infinite; will-change: transform; }
+  .marquee:hover .marquee__track { animation-play-state: paused; }
+  @keyframes marquee { to { transform: translateX(-50%); } }
+  @media (prefers-reduced-motion: reduce) { .marquee__track { animation: none; } .marquee { mask-image: none; -webkit-mask-image: none; overflow-x: auto; } }
+
+  /* Raggi asimmetrici per le card del marquee (rompe la monotonia della griglia) */
+  .card-a { border-radius: 0; border-top-left-radius: 5rem; }
+  .card-b { border-radius: 2.25rem; border-top-right-radius: 5rem; }
+  .card-c { border-radius: 2.25rem; }
+  .card-d { border-radius: 0; border-bottom-right-radius: 5rem; border-top-left-radius: 2.25rem; }
+
+  /* ── Riga di metadati con filetto superiore (griglia progetti/servizi) ── */
+  .meta-row { @apply flex items-baseline justify-between gap-4 border-t pt-4; border-color: color-mix(in srgb, var(--color-ink) 12%, transparent); }
+  .on-dark .meta-row { border-color: rgb(255 255 255 / 0.18); }
+
+  .watermark { @apply pointer-events-none absolute select-none; }
+
+  /* Foto in bianco e nero (immagine "d'archivio" della hero) */
+  .bw { filter: grayscale(1) contrast(1.05); }
+
+  /* Pulsante rotondo con freccia (accanto alla CTA della hero) */
+  .btn-arrow {
+    @apply grid size-12 shrink-0 place-items-center rounded-full border border-white/35 text-white transition-colors duration-300 hover:border-white hover:bg-white hover:text-ink;
+  }
+  .btn-arrow svg { @apply size-5 transition-transform duration-300; }
+  .btn-arrow:hover svg { transform: translate(2px, -2px); }
 }

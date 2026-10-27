@@ -56,7 +56,8 @@ export function organization() {
       name: "Servizi dello studio di architettura Matteo Casari",
       itemListElement: servizi.map((s) => ({ "@type": "Offer", itemOffered: { "@id": abs(`/${s.slug}/#servizio`) } })),
     },
-    sameAs: [site.facebook, "https://matteocasariarchitetto.weebly.com/"],
+    disambiguatingDescription: "Studio di architettura dell'Arch. Matteo Casari con sede a Mirandola (MO), nella bassa modenese. Non è lo studio \"Matteo Casari Architetti\" di Verdellino (BG).",
+    sameAs: [site.facebook, "https://matteocasariarchitetto.weebly.com/", "https://www.paginegialle.it/arch-matteo-casari-mirandola"],
   };
 }
 
@@ -78,12 +79,36 @@ export function person() {
       { "@type": "CollegeOrUniversity", name: "Università degli Studi di Firenze" },
       { "@type": "HighSchool", name: "I.T.G. G. Guarini di Modena" },
     ],
-    memberOf: [{ "@type": "Organization", name: "Ordine degli Architetti, Pianificatori, Paesaggisti e Conservatori della Provincia di Modena" }],
+    disambiguatingDescription: "Architetto nato a Mirandola nel 1978, con studio a Mirandola (MO); consigliere dell'Ordine degli Architetti di Modena dal 2025. Non va confuso con lo studio \"Matteo Casari Architetti\" di Verdellino (BG).",
+    memberOf: [{ "@type": "Organization", name: "Ordine degli Architetti, Pianificatori, Paesaggisti e Conservatori della Provincia di Modena", url: "https://www.ordinearchitetti.mo.it/" }],
     hasCredential: qualifiche.map((q) => ({ "@type": "EducationalOccupationalCredential", name: q })),
     hasOccupation: { "@type": "Occupation", name: "Architetto", occupationLocation: { "@type": "City", name: "Mirandola" } },
     award: incarichi,
     knowsAbout: ["Architettura", "Acustica ambientale", "Sicurezza nei cantieri", "Garden design", "Certificazione energetica", "Ricostruzione post-sisma"],
-    sameAs: [site.facebookPersonal],
+    sameAs: [site.facebookPersonal, "https://www.linkedin.com/in/matteo-casari-2b206746/"],
+    // fonte terza autorevole che lo nomina come consigliere (pagina del Consiglio dell'Ordine)
+    subjectOf: { "@type": "WebPage", name: "Consiglio dell'Ordine degli Architetti PPC della Provincia di Modena", url: "https://www.ordinearchitetti.mo.it/ordine/consiglio/" },
+  };
+}
+
+// Guide (pagine domanda → risposta): Article con autore, date e fonti citate
+export function articleSchema(o: { path: string; headline: string; description: string; image: string; published: string; modified: string; about?: string[]; citations?: string[] }) {
+  const url = abs(o.path);
+  return {
+    "@type": "Article",
+    "@id": `${url}#articolo`,
+    headline: o.headline,
+    description: o.description,
+    image: imageObject(o.image),
+    datePublished: o.published,
+    dateModified: o.modified,
+    inLanguage: "it-IT",
+    author: { "@id": PERSON },
+    publisher: { "@id": ORG },
+    mainEntityOfPage: { "@id": `${url}#webpage` },
+    isPartOf: { "@id": abs("/guide/#raccolta") },
+    ...(o.about?.length ? { about: o.about.map((name) => ({ "@type": "Thing", name })) } : {}),
+    ...(o.citations?.length ? { citation: o.citations } : {}),
   };
 }
 

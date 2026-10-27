@@ -4,8 +4,8 @@ import mediaManifest from "./media.json";
 
 export type Categoria = "Restauro e opere pubbliche" | "Architettura e urbanistica" | "Studi e render" | "Concorsi" | "Pubblico spettacolo" | "Acustica" | "Cantieri";
 export const categorie: Categoria[] = ["Restauro e opere pubbliche", "Architettura e urbanistica", "Studi e render", "Pubblico spettacolo", "Acustica", "Cantieri", "Concorsi"];
-// colore del logo associato a ogni categoria (pallino nelle etichette e nei filtri)
-export const coloreCategoria = (c: Categoria) => ["bg-logo-red", "bg-logo-blue", "bg-logo-green", "bg-logo-yellow"][categorie.indexOf(c) % 4];
+// pallino neutro delle etichette/filtri (stile editoriale sobrio): un unico accento rosso del marchio
+export const coloreCategoria = (_c: Categoria) => "bg-accento";
 
 export type Progetto = {
   slug: string;

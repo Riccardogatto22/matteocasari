@@ -1,0 +1,32 @@
+---
+// Marquee orizzontale infinito (scorrimento lineare, in pausa all'hover del contenitore).
+// Card verticali 5/7 con raggi asimmetrici alternati, immagini in grigio che diventano a colori all'hover.
+import Img from "./Img.astro";
+
+export interface MarqueeItem { img: string; title: string; category: string; href: string; contain?: boolean }
+interface Props { items: MarqueeItem[]; dur?: number; name?: string }
+const { items, dur = 46, name = "Servizi dello studio" } = Astro.props;
+const radii = ["card-a", "card-b", "card-c", "card-d"];
+const loop = [...items, ...items];
+---
+
+<section class="py-6 md:py-10" aria-label={name}>
+  <div class="marquee" style={`--marquee-dur:${dur}s`}>
+    <ul class="marquee__track" role="list">
+      {loop.map((it, i) => (
+        <li class="w-[15rem] flex-none sm:w-[17rem]" aria-hidden={i >= items.length ? "true" : undefined}>
+          <a href={it.href} class="group block" tabindex={i >= items.length ? -1 : undefined}>
+            <div class:list={["img-r relative aspect-[5/7] overflow-hidden bg-sand", radii[i % radii.length]]}>
+              <Img id={it.img} sizes="17rem" class:list={["gray-img size-full", it.contain ? "bg-white object-contain p-4" : "object-cover"]} />
+              <span class="pointer-events-none absolute inset-0 bg-ink/0 transition-colors duration-500 group-hover:bg-ink/10"></span>
+            </div>
+            <div class="meta-row mt-4">
+              <span class="text-base font-semibold tracking-[-0.02em] text-ink">{it.title}</span>
+              <span class="mono shrink-0 text-accento-deep">{it.category}</span>
+            </div>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

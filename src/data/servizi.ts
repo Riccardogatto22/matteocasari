@@ -236,7 +236,7 @@ export const servizi: Servizio[] = [
     cardContain: true,
     short: "Fattibilità, progetto degli interventi antisismici, asseverazioni e gestione burocratica per accedere al Sisma Bonus e alle detrazioni edilizie.",
     lead:
-      "Il **Sisma Bonus** è un’agevolazione fiscale introdotta per incentivare la **messa in sicurezza degli edifici contro il rischio sismico**: consente di detrarre dalle imposte una parte delle spese per interventi che migliorano la resistenza sismica di un edificio esistente. La detrazione varia in base alla zona sismica e al “salto” di classe di rischio ottenuto con i lavori.",
+      "Il **Sisma Bonus** è un’agevolazione fiscale introdotta per incentivare la **messa in sicurezza degli edifici contro il rischio sismico**: consente di detrarre dalle imposte una parte delle spese per interventi che migliorano la resistenza sismica di un edificio esistente. Per le spese pagate nel **2026** la detrazione è del **50%** sull’abitazione principale e del **36%** sugli altri immobili, in 10 rate annuali.",
     tags: ["Sisma Bonus", "Classe di rischio sismico", "Asseverazioni", "Detrazioni fiscali"],
     blocks: [
       {
@@ -286,21 +286,20 @@ export const servizi: Servizio[] = [
         cols: 3,
         items: [
           { title: "Messa in sicurezza statica", text: "Interventi sulle parti strutturali: consolidamento delle fondazioni, rafforzamento di murature e solai, catene e tiranti, miglioramento dei collegamenti tra gli elementi." },
-          { title: "Demolizione e ricostruzione", text: "Ammessa se dalla ricostruzione deriva una riduzione del rischio sismico con il passaggio a una o due classi inferiori." },
-          { title: "Sisma Bonus Acquisti", text: "Per chi acquista da imprese un immobile nuovo o ristrutturato antisismicamente in zona 1, 2 o 3, con passaggio di classe di rischio certificato." },
+          { title: "Demolizione e ricostruzione", text: "Può rientrare tra gli interventi agevolabili quando migliora la sicurezza sismica dell’edificio: lo studio verifica caso per caso i requisiti e i titoli edilizi necessari." },
+          { title: "Valutazione della classe di rischio", text: "La classificazione da A+ a G resta lo strumento tecnico per misurare il rischio e il miglioramento ottenuto, anche se dal 2025 non cambia più la percentuale di detrazione." },
         ],
       },
       {
         type: "table",
-        eyebrow: "Aliquote",
+        eyebrow: "Aliquote aggiornate al 27 ottobre 2026",
         title: "Percentuali di detrazione e massimali",
-        intro: "Valori indicati sul sito per le spese 2024 (in genere, con variazioni, fino al 2025). Il beneficio si ripartisce in 5 quote annuali; massimale di 96.000 euro per unità immobiliare.",
-        head: ["Risultato dell’intervento", "Singola unità", "Condominio"],
+        intro: "Dal 2025 il Sisma Bonus segue le stesse aliquote del bonus ristrutturazioni (legge 207/2024 e legge di bilancio 2026): limite di 96.000 euro per unità immobiliare, 48.000 dal 2028, detrazione in 10 rate annuali. Le maggiorazioni del 70-85% legate al salto di classe di rischio non valgono più per le spese successive al 2024. Fonte: Agenzia delle Entrate, guida febbraio 2026.",
+        head: ["Anno di spesa", "Abitazione principale", "Altri immobili"],
         rows: [
-          ["Misure antisismiche senza riduzione di classe", "50%", "50%"],
-          ["Passaggio a una classe di rischio inferiore", "70%", "75%"],
-          ["Passaggio a due classi di rischio inferiori", "80%", "85%"],
-          ["Sisma Bonus Acquisti (una / due classi)", "75% / 85%", "—"],
+          ["2025 e 2026", "50%", "36%"],
+          ["2027 (legge in vigore oggi)", "36%", "30%"],
+          ["Dal 2028 al 2033", "30%", "30%"],
         ],
       },
       {
@@ -308,7 +307,7 @@ export const servizi: Servizio[] = [
         eyebrow: "Attenzione",
         title: "Le regole cambiano: serve un tecnico aggiornato",
         paras: [
-          "Aliquote e modalità di fruizione possono cambiare di anno in anno, come è successo con il **Super Sisma Bonus al 110%**, di durata limitata e con condizioni più stringenti. Per le spese sostenute dal 2025 è prevista ad esempio una riduzione al **36%** per gli interventi senza salto di classe.",
+          "Aliquote e modalità cambiano con ogni legge di bilancio: il **Super Sisma Bonus al 110%** e le aliquote legate alle classi di rischio non esistono più, e **sconto in fattura e cessione del credito** sono vietati salvo poche eccezioni, che non riguardano i comuni del sisma Emilia 2012. La Legge di Bilancio 2027 è in preparazione: questa pagina è aggiornata al 27 ottobre 2026. Approfondisci nella [guida ai bonus edilizi 2026](/guide/bonus-edilizi-2026/).",
         ],
       },
       {
@@ -322,19 +321,11 @@ export const servizi: Servizio[] = [
           { title: "Gestione burocratica", text: "Ti assistiamo nell’intero iter: permessi, comunicazioni agli enti e documentazione per la detrazione fiscale." },
         ],
       },
-      {
-        type: "gallery",
-        title: "Le detrazioni per i condomini",
-        caption: "Tabella riepilogativa delle detrazioni per interventi condominiali pubblicata sul sito dello studio.",
-        images: ["bonus/tabella-detrazioni"],
-        layout: "pair",
-        contain: true,
-      },
     ],
     cta: "Vuoi sapere se il tuo immobile può accedere al Sisma Bonus?",
     faq: [
-      { q: "Il mio immobile può accedere al Sisma Bonus?", a: "Deve trovarsi nelle zone sismiche 1, 2 o 3 e l’intervento deve riguardare misure antisismiche sulle parti strutturali. Lo studio ne verifica la fattibilità e stima il miglioramento di classe ottenibile." },
-      { q: "Quanto si può detrarre?", a: "Secondo i valori indicati per il 2024: 50% senza salto di classe, 70–75% con una classe in meno, 80–85% con due classi in meno, su un massimale di 96.000 euro per unità e in 5 quote annuali. Le aliquote cambiano nel tempo: dal 2025 è prevista ad esempio una riduzione al 36% per gli interventi senza salto di classe." },
+      { q: "Il mio immobile può accedere al Sisma Bonus?", a: "Deve trovarsi nelle zone sismiche 1, 2 o 3 e l’intervento deve riguardare misure antisismiche sulle parti strutturali. Lo studio ne verifica la fattibilità, progetta gli interventi e valuta il miglioramento ottenibile." },
+      { q: "Quanto si può detrarre nel 2026?", a: "Per le spese pagate nel 2026 il 50% sull’abitazione principale (proprietario o titolare di un diritto reale all’inizio dei lavori) e il 36% sugli altri immobili, su un limite di 96.000 euro per unità e in 10 rate annuali. Con la legge in vigore oggi, nel 2027 le aliquote scenderebbero al 36% e al 30%." },
       { q: "Cosa fa lo studio nella pratica?", a: "Analisi di fattibilità, progetto degli interventi, asseverazioni tecniche e gestione di tutto l’iter burocratico fino alla documentazione per la detrazione." },
     ],
   },

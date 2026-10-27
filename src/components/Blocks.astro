@@ -18,7 +18,7 @@ const tone = (d: boolean) => ({
   muted: d ? "text-white/75" : "text-ink/75",
   soft: d ? "text-white/55" : "text-stone",
   strong: d ? "[&_strong]:text-white" : "[&_strong]:text-ink",
-  num: d ? "text-sun" : "text-ink",
+  num: d ? "text-accent-bright" : "text-accento-deep",
   lines: d ? "divide-white/15 border-white/15" : "divide-line border-line",
   grid: d ? "bg-white/15 ring-white/15" : "bg-line ring-line",
   card: d ? "bg-ink-2" : "bg-white",
@@ -43,7 +43,6 @@ const tone = (d: boolean) => ({
                 <Img id={b.img} sizes="(min-width:1024px) 45vw, 100vw" class:list={["size-full", b.contain ? "max-h-[32rem] object-contain" : "object-cover"]} />
               </button>
             </div>
-            <span class:list={["absolute -bottom-3 hidden h-20 w-20 border-sun lg:block", b.reverse ? "-right-3 border-b-4 border-r-4" : "-left-3 border-b-4 border-l-4"]} aria-hidden="true"></span>
           </figure>
           <div class="reveal">
             {b.eyebrow && <p class="eyebrow mb-3">{b.eyebrow}</p>}
@@ -115,7 +114,7 @@ const tone = (d: boolean) => ({
         </div>
         <ol class:list={["mt-10 grid gap-8", b.items.length === 4 ? "sm:grid-cols-2 lg:grid-cols-4" : "md:grid-cols-3"]}>
           {b.items.map((it, k) => (
-            <li class="reveal border-t-2 border-sun pt-5">
+            <li class="reveal border-t-2 border-ink pt-5 [.on-dark_&]:border-white/30">
               {it.img && (
                 <button type="button" data-lightbox={it.img} class:list={["mb-5 block aspect-[4/3] w-full overflow-hidden rounded-xl bg-white", !d && "ring-1 ring-line"]} aria-label="Ingrandisci l’immagine">
                   <Img id={it.img} sizes="(min-width:768px) 30vw, 100vw" class="size-full object-contain p-2" />
@@ -139,7 +138,7 @@ const tone = (d: boolean) => ({
           {b.images.map((id) => (
             <button type="button" class:list={["reveal group relative block img-r", b.contain ? t.frame : t.media]} data-lightbox={id} aria-label="Ingrandisci l’immagine">
               <Img id={id} sizes={b.layout === "pair" ? "(min-width:768px) 47vw, 100vw" : "(min-width:768px) 31vw, 50vw"} class:list={["zoom-img w-full", b.contain ? "object-contain" : "aspect-[4/3] object-cover"]} />
-              <span class="absolute bottom-3 right-3 grid size-9 place-items-center rounded-full bg-ink/75 text-sun opacity-0 transition-opacity group-hover:opacity-100" aria-hidden="true">+</span>
+              <span class="absolute bottom-3 right-3 grid size-9 place-items-center rounded-full bg-white/90 text-ink opacity-0 transition-opacity group-hover:opacity-100" aria-hidden="true">+</span>
             </button>
           ))}
         </div>
@@ -181,7 +180,7 @@ const tone = (d: boolean) => ({
         </div>
         <div class:list={["reveal mt-8 overflow-x-auto rounded-xl ring-1", d ? "ring-white/15" : "ring-line"]}>
           <table class="w-full min-w-[34rem] border-collapse text-left text-[0.95rem]">
-            <thead class:list={[d ? "bg-sun text-ink" : "bg-ink text-white"]}><tr>{b.head.map((h) => <th scope="col" class="px-5 py-3.5 font-heading text-sm font-normal uppercase tracking-[0.1em]">{h}</th>)}</tr></thead>
+            <thead class:list={[d ? "bg-white text-ink" : "bg-ink text-white"]}><tr>{b.head.map((h) => <th scope="col" class="px-5 py-3.5 font-mono text-xs font-semibold uppercase tracking-[0.12em]">{h}</th>)}</tr></thead>
             <tbody>
               {b.rows.map((r) => (
                 <tr class:list={["border-t", d ? "border-white/10 odd:bg-ink-2 even:bg-ink-3" : "border-line odd:bg-white even:bg-sand-light"]}>

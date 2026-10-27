@@ -1,19 +1,21 @@
 ---
-// Logo originale (toro rosso, "m" e quadranti colorati) + dicitura con i colori del titolo del sito originale
+// Logo originale di Matteo Casari (il toro rosso con la "m" e i quadranti colorati): è l'unico punto
+// in cui vivono i colori del marchio. Accanto, il wordmark in Montserrat che eredita il colore
+// dell'header (nero sulle sezioni chiare, bianco su quelle scure).
 import { getImage } from "astro:assets";
 import logo from "../assets/brand/logo@2x.webp";
 interface Props { class?: string; compact?: boolean }
 const { class: cls, compact = false } = Astro.props;
-const img = await getImage({ src: logo, width: 112, format: "webp" });
-const img2 = await getImage({ src: logo, width: 224, format: "webp" });
+const img = await getImage({ src: logo, width: 120, format: "webp" });
+const img2 = await getImage({ src: logo, width: 240, format: "webp" });
 ---
 
-<span class:list={["inline-flex items-center gap-3", cls]}>
-  <img src={img.src} srcset={`${img.src} 1x, ${img2.src} 2x`} width="56" height="56" alt="" class="size-[2.9em] shrink-0 rounded-[3px] bg-white" />
+<span class:list={["logo-mark inline-flex items-center gap-2.5", cls]}>
+  <img src={img.src} srcset={`${img.src} 1x, ${img2.src} 2x`} width="56" height="56" alt="" class="size-[2.6em] shrink-0 rounded-[4px] bg-white" />
   {!compact && (
-    <span class="flex flex-col font-heading uppercase leading-[1.05]">
-      <span class="text-[1.12em] tracking-[0.04em] text-white">Matteo Casari</span>
-      <span class="text-[0.72em] tracking-[0.18em] text-white">Architetto · Mirandola</span>
+    <span class="flex flex-col leading-[1.02]" aria-hidden="true">
+      <span class="font-wordmark text-[1.08em] tracking-[-0.02em]">Matteo Casari</span>
+      <span class="font-mono text-[0.58em] font-medium uppercase tracking-[0.2em] opacity-60">Architetto · Mirandola</span>
     </span>
   )}
   <span class="sr-only">Matteo Casari Architetto, Mirandola</span>

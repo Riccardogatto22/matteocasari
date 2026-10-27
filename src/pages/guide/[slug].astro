@@ -1,0 +1,163 @@
+---
+// Guida "domanda → risposta" (GEO): risposta diretta in alto, punti chiave, sezioni, FAQ, fonti, autore e data.
+import Base from "../../layouts/Base.astro";
+import PageHero from "../../components/PageHero.astro";
+import Img from "../../components/Img.astro";
+import Faq from "../../components/Faq.astro";
+import ServiceCard from "../../components/ServiceCard.astro";
+import { guide, type Guida } from "../../data/guide";
+import { servizi, servizio } from "../../data/servizi";
+import { progetto } from "../../data/progetti";
+import { qualifiche, site } from "../../data/site";
+import { md } from "../../lib/md";
+import { articleSchema, faqPage } from "../../lib/schema";
+
+export function getStaticPaths() {
+  return guide.map((g) => ({ params: { slug: g.slug }, props: { g } }));
+}
+const { g } = Astro.props as { g: Guida };
+const path = Astro.url.pathname;
+const crumbs = [{ name: "Guide", path: "/guide/" }, { name: g.breve, path }];
+const fmt = (d: string) => new Date(d).toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" });
+const relServizi = g.servizi.map(servizio);
+const relProgetti = (g.progetti ?? []).map(progetto).filter((p) => p !== undefined);
+const altre = guide.filter((x) => x.slug !== g.slug && (x.categoria === g.categoria || x.servizi.some((s) => g.servizi.includes(s)))).concat(guide.filter((x) => x.slug !== g.slug)).filter((x, i, a) => a.indexOf(x) === i).slice(0, 3);
+const id = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const schema = [
+  articleSchema({ path, headline: g.domanda, description: g.description, image: g.img, published: g.pubblicata, modified: g.aggiornata, about: [g.categoria, ...relServizi.map((s) => s.name)], citations: g.fonti.map((f) => f.url) }),
+  faqPage(path, g.faq),
+];
+---
+
+<Base footerCta={false} title={g.seoTitle} description={g.description} image={g.img} overlay crumbs={crumbs} pageType="WebPage" ogType="article" published={new Date(g.pubblicata)} modified={new Date(g.aggiornata)} schema={schema}>
+  <PageHero image={g.img} eyebrow={`Guida: ${g.categoria.toLowerCase()}`} title={g.domanda} text={g.description} crumbs={crumbs}>
+    <p class="mt-6 font-mono text-xs uppercase tracking-[0.14em] text-white/60">Aggiornata il <time datetime={g.aggiornata}>{fmt(g.aggiornata)}</time> dall’Arch. Matteo Casari</p>
+  </PageHero>
+
+  <section class="container-site py-10 md:py-14">
+    <div class="grid gap-10 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-16">
+      <article class="min-w-0">
+        <!-- Risposta diretta: è il passaggio che motori di ricerca e assistenti AI riprendono -->
+        <div class="reveal rounded-2xl border border-line bg-sand-light p-6 md:p-8" id="in-breve">
+          <p class="eyebrow mb-3">In breve</p>
+          <p class="text-[1.15rem] leading-[1.6] text-ink md:text-[1.25rem]" set:html={md(g.inBreve)} />
+        </div>
+
+        <div class="reveal mt-8">
+          <h2 class="text-h3">Punti chiave</h2>
+          <div class="prose-mc mt-4"><ul>{g.punti.map((p) => <li set:html={md(p)} />)}</ul></div>
+        </div>
+
+        {g.volatile && (
+          <p class="reveal mt-8 rounded-xl border border-accento/30 bg-accento-light/40 p-4 text-[0.95rem] leading-relaxed text-ink" set:html={md(g.volatile)} />
+        )}
+
+        <div class="prose-mc mt-4">
+          {g.sezioni.map((s) => (
+            <>
+              <h2 id={id(s.h2)} class="scroll-mt-28">{s.h2}</h2>
+              {s.paras?.map((p) => <p set:html={md(p)} />)}
+              {s.list && <ul>{s.list.map((x) => <li set:html={md(x)} />)}</ul>}
+              {s.steps && (
+                <ol class="not-prose mt-5 space-y-4">
+                  {s.steps.map((st, k) => (
+                    <li class="flex gap-4">
+                      <span class="grid size-8 shrink-0 place-items-center rounded-full bg-ink font-mono text-sm font-semibold text-white">{k + 1}</span>
+                      <span><strong class="block text-ink">{st.t}</strong><span class="text-ink/75" set:html={md(st.d)} /></span>
+                    </li>
+                  ))}
+                </ol>
+              )}
+              {s.table && (
+                <div class="not-prose my-6 overflow-x-auto rounded-xl ring-1 ring-line">
+                  <table class="w-full min-w-[32rem] border-collapse text-left text-[0.95rem]">
+                    <thead class="bg-ink text-white"><tr>{s.table.head.map((h) => <th scope="col" class="px-4 py-3 font-mono text-xs font-semibold uppercase tracking-[0.1em]">{h}</th>)}</tr></thead>
+                    <tbody>{s.table.rows.map((r) => <tr class="border-t border-line odd:bg-white even:bg-sand-light">{r.map((c, k) => k === 0 ? <th scope="row" class="px-4 py-3 align-top font-semibold" set:html={md(c)} /> : <td class="px-4 py-3 align-top text-ink/80" set:html={md(c)} />)}</tr>)}</tbody>
+                  </table>
+                </div>
+              )}
+            </>
+          ))}
+        </div>
+
+        <div class="reveal mt-12 border-t border-line pt-8">
+          <h2 class="text-h3">Fonti</h2>
+          <ol class="mt-4 space-y-2 text-[0.95rem] text-ink/75">
+            {g.fonti.map((f, k) => <li class="flex gap-3"><span class="font-mono text-xs text-accento-deep">{String(k + 1).padStart(2, "0")}</span><a href={f.url} rel="noopener" target="_blank" class="underline decoration-line underline-offset-4 hover:decoration-ink">{f.t}</a></li>)}
+          </ol>
+          <p class="mt-4 text-sm text-stone">Le informazioni sono di carattere generale e aggiornate alla data indicata: ogni intervento va verificato sul caso concreto e con il Comune competente.</p>
+        </div>
+      </article>
+
+      <aside class="space-y-6 lg:sticky lg:top-28 lg:self-start">
+        <!-- Chi risponde: credenziali dell'autore (E-E-A-T) -->
+        <div class="reveal rounded-2xl border border-line p-6">
+          <p class="eyebrow mb-4">Chi risponde</p>
+          <div class="flex items-center gap-4">
+            <div class="img-r size-16 shrink-0 rounded-full bg-sand"><Img id="chi-sono/ritratto" sizes="4rem" position="50% 8%" class="size-full object-cover" /></div>
+            <div>
+              <a href="/chi-sono/" class="font-semibold hover:text-stone">Arch. Matteo Casari</a>
+              <p class="text-sm text-stone">Architetto a {site.address.city} ({site.address.province})</p>
+            </div>
+          </div>
+          <ul class="mt-4 space-y-1.5 text-sm text-ink/75">
+            {qualifiche.slice(0, 4).map((q) => <li class="flex gap-2"><span class="text-accento-deep" aria-hidden="true">+</span>{q}</li>)}
+            <li class="flex gap-2"><span class="text-accento-deep" aria-hidden="true">+</span>Consigliere dell’Ordine degli Architetti di Modena dal 2025</li>
+          </ul>
+        </div>
+        <div class="reveal on-dark rounded-2xl bg-ink p-6 text-white">
+          <p class="eyebrow mb-3">Serve un parere sul tuo caso?</p>
+          <p class="text-sm leading-relaxed text-white/75">Lo studio segue pratiche, progetti e consulenze a Mirandola e nella bassa modenese.</p>
+          <a href="/contatti/#richiesta" class="btn btn-primary mt-5 w-full">Scrivi allo studio</a>
+          <p class="mt-3 text-center text-sm text-white/70">oppure <a href={`tel:${site.phone.tel}`} class="underline underline-offset-4">{site.phone.label}</a></p>
+        </div>
+        <nav class="reveal rounded-2xl border border-line p-6" aria-label="In questa guida">
+          <p class="eyebrow mb-3">In questa guida</p>
+          <ol class="space-y-2 text-sm">
+            <li><a href="#in-breve" class="hover:text-stone">In breve</a></li>
+            {g.sezioni.map((s) => <li><a href={`#${id(s.h2)}`} class="hover:text-stone">{s.h2}</a></li>)}
+            <li><a href="#faq" class="hover:text-stone">Domande frequenti</a></li>
+          </ol>
+        </nav>
+      </aside>
+    </div>
+  </section>
+
+  {relProgetti.length > 0 && (
+    <section class="bg-sand-light py-10 md:py-14" aria-labelledby="casi-title">
+      <div class="container-site">
+        <p class="eyebrow mb-4">Casi reali dello studio</p>
+        <h2 id="casi-title" class="text-h2 reveal">Dove lo abbiamo applicato</h2>
+        <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {relProgetti.map((p) => (
+            <a href={`/progetti/${p!.slug}/`} class="reveal group block">
+              <div class="img-r aspect-[4/3] bg-sand"><Img id={p!.cover} sizes="(min-width:1024px) 30vw, (min-width:640px) 46vw, 92vw" class="gray-img size-full object-cover" /></div>
+              <span class="meta-row mt-3 items-start"><span class="font-semibold leading-snug">{p!.name}</span><span class="mono shrink-0">{p!.city}</span></span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <Faq items={g.faq} eyebrow="Domande frequenti" title={g.breve} />
+
+  <section class="bg-sand-light py-10 md:py-14" aria-labelledby="correlati-title">
+    <div class="container-site">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <h2 id="correlati-title" class="text-h2 reveal">Servizi e guide <em>correlati</em></h2>
+        <a href="/guide/" class="link-arrow">Tutte le guide <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="mt-8 grid gap-x-6 gap-y-10 md:grid-cols-3">
+        {relServizi.slice(0, 1).map((s) => <ServiceCard s={s} index={servizi.indexOf(s)} />)}
+        {altre.slice(0, relServizi.length ? 2 : 3).map((x) => (
+          <a href={`/guide/${x.slug}/`} class="reveal group flex flex-col">
+            <div class="img-r aspect-[16/10] bg-sand"><Img id={x.img} sizes="(min-width:768px) 30vw, 92vw" class="gray-img size-full object-cover" /></div>
+            <span class="meta-row mt-4 items-start"><span class="text-[1.1rem] font-semibold leading-snug tracking-[-0.02em] group-hover:text-stone">{x.domanda}</span><span class="mono shrink-0">Guida</span></span>
+            <span class="mt-2 text-[0.95rem] leading-relaxed text-stone">{x.description}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>

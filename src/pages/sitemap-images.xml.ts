@@ -24,10 +24,10 @@ export const GET: APIRoute = async () => {
   const pages: [string, string[]][] = [
     ["/", ["home/architettura", "chi-sono/ritratto", "sistemi/lsf-01", "sistemi/isotex-01", ...servizi.slice(0, 3).map((s) => s.card), ...progetti.filter((p) => p.home).map((p) => p.cover), ...metodo.map((m) => m.img)]],
     ["/servizi/", ["home/mappa-servizi", ...servizi.map((s) => s.card)]],
-    ["/chi-sono/", ["chi-sono/ritratto", "chi-sono/ritratto-studio", "chi-sono/ordine-architetti", "chi-sono/tavola-1", "chi-sono/tavola-2", "chi-sono/tavola-3", "chi-sono/tavola-4"]],
+    ["/chi-sono/", ["chi-sono/ritratto", "progetti/concorso-villa-della-regina/render-01", "progetti/direzione-cantiere/foto-01", "chi-sono/ordine-architetti", "chi-sono/tavola-1", "chi-sono/tavola-2", "chi-sono/tavola-3", "chi-sono/tavola-4"]],
     ["/sistemi-costruttivi/", ["sistemi/lsf-01", "sistemi/isotex-01", ...lsf.flatMap(blockImgs), ...isotex.flatMap(blockImgs)]],
     ["/progetti/", ["progetti/rotonda-mirandola/render-01", ...progetti.map((p) => p.cover)]],
-    ["/contatti/", ["home/progetto-su-carta"]],
+    ["/contatti/", ["progetti/uffici-medolla/render-01"]],
     ["/blog/", ["blog/skypass"]],
     ...servizi.map((s): [string, string[]] => [`/${s.slug}/`, [s.hero, ...s.blocks.flatMap(blockImgs)]]),
     ...progetti.map((p): [string, string[]] => [`/progetti/${p.slug}/`, [p.cover, ...p.gallery]]),

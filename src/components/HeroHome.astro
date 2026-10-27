@@ -1,0 +1,133 @@
+---
+// Hero della home (stile editoriale studioPANG): una capsula a bordo sottile con "Matteo" e "Casari" ai lati.
+// Allo scroll la finestra centrale si apre fino a riempire lo schermo e uno schizzo di progetto in bianco e nero
+// sfuma nella fotografia dell'opera realizzata: dal progetto al cantiere. Senza JS o con "riduci movimento" la hero
+// è statica e già aperta. Immagini originali dello studio (matteocasariarchitetto).
+import Img from "./Img.astro";
+
+interface Props { image?: string; old?: string }
+// Foto originale dello studio: Villa Molza (restauro). La hero la mostra prima in bianco e nero (archivio)
+// e la fa virare a colori allo scorrere, mentre la finestra si apre: dall'esistente all'opera restaurata.
+const { image = "home/architettura", old = "home/architettura" } = Astro.props;
+---
+
+<section class="hq on-dark relative text-white" data-no-reveal aria-labelledby="hero-title">
+  <div class="hq-stage sticky top-0 h-svh overflow-hidden">
+    <!-- finestra fotografica che si apre -->
+    <div class="hq-media absolute inset-0">
+      <Img id={image} eager sizes="100vw" class="absolute inset-0 size-full object-cover object-[50%_45%]" />
+      <Img id={old} eager sizes="100vw" class="hq-old bw absolute inset-0 size-full object-cover object-center" />
+      <span class="absolute inset-0 bg-gradient-to-t from-ink via-ink/25 to-ink/40" aria-hidden="true"></span>
+      <span class="hq-veil absolute inset-0 bg-ink/55 opacity-0" aria-hidden="true"></span>
+    </div>
+
+    <!-- capsula con il wordmark diviso -->
+    <div class="hq-pill pointer-events-none absolute inset-x-4 top-[15svh] h-[44svh] sm:inset-x-8 lg:inset-x-10 lg:top-[16svh] lg:h-[36svh]" aria-hidden="true">
+      <span class="hq-frame absolute inset-0 rounded-[999px] border border-white/30"></span>
+      <span class="hq-word hq-l font-wordmark absolute left-0 top-1/2 w-[42%] -translate-y-1/2 text-center text-mega">Matteo</span>
+      <span class="hq-word hq-r font-wordmark absolute right-0 top-1/2 w-[42%] -translate-y-1/2 text-center text-mega">Casari</span>
+    </div>
+
+    <!-- testo in basso a sinistra -->
+    <div class="hq-text container-site absolute inset-x-0 bottom-0 pb-8 md:pb-12">
+      <div class="flex items-end justify-between gap-8">
+        <div class="max-w-xl">
+          <h1 id="hero-title" class="text-[clamp(1.9rem,2vw+1.1rem,3rem)] font-bold leading-[1.04] tracking-[-0.035em]">
+            <span class="sr-only">Matteo Casari, studio di architettura a Mirandola: </span>Studio di architettura<br /> a Mirandola
+          </h1>
+          <p class="mt-4 max-w-md text-sm leading-relaxed text-white/70">Progettazione e direzione lavori, interni, acustica, energia e sicurezza nei cantieri, dal primo sopralluogo al collaudo, nella bassa modenese.</p>
+          <div class="mt-7 flex gap-1.5">
+            <a href="/progetti/" class="btn btn-primary min-w-[13rem] sm:min-w-[16rem]">Guarda i progetti</a>
+            <a href="/chi-sono/" class="btn-arrow" aria-label="Scopri lo studio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
+          </div>
+        </div>
+        <p class="mono hidden pb-1 text-white/55 md:block">Scorri</p>
+      </div>
+    </div>
+
+    <!-- frase che compare a finestra aperta -->
+    <div class="hq-after container-site pointer-events-none absolute inset-x-0 top-1/2">
+      <p class="max-w-5xl text-display">Dal progetto al cantiere, un solo <span class="text-white/55">interlocutore</span> per l’intera opera.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hq { height: 240svh; background: var(--color-ink); }
+  .hq-word { white-space: nowrap; will-change: transform, opacity; }
+  @media (min-width: 768px) { .hq-word { font-size: clamp(3rem, 6.6vw, 7.75rem); } }
+  .hq-media { will-change: clip-path; }
+  .hq-after { opacity: 0; }
+  @media (max-width: 767px) {
+    .hq-word { font-size: clamp(2.6rem, 13vw, 3.8rem); width: auto; }
+    .hq-l { left: 50%; top: 11%; translate: none; }
+    .hq-r { left: 50%; right: auto; top: auto; bottom: 11%; translate: none; }
+    .hq-dot { display: none; }
+  }
+  :global(html:not(.js)) .hq, .hq.is-static { height: auto; }
+  :global(html:not(.js)) .hq-stage, .hq.is-static .hq-stage { position: relative; }
+  :global(html:not(.js)) .hq-old, .hq.is-static .hq-old { opacity: 0; }
+  :global(html:not(.js)) .hq-pill, .hq.is-static .hq-pill { display: none; }
+</style>
+
+<script>
+  const sec = document.querySelector<HTMLElement>(".hq");
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (sec && reduce) sec.classList.add("is-static");
+  if (sec && !reduce) {
+    const media = sec.querySelector<HTMLElement>(".hq-media")!;
+    const old = sec.querySelector<HTMLElement>(".hq-old")!;
+    const pill = sec.querySelector<HTMLElement>(".hq-pill")!;
+    const frame = sec.querySelector<HTMLElement>(".hq-frame")!;
+    const l = sec.querySelector<HTMLElement>(".hq-l")!;
+    const r = sec.querySelector<HTMLElement>(".hq-r")!;
+    const text = sec.querySelector<HTMLElement>(".hq-text")!;
+    const after = sec.querySelector<HTMLElement>(".hq-after")!;
+    const veil = sec.querySelector<HTMLElement>(".hq-veil")!;
+    const clamp = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+    const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+    const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
+    let ticking = false;
+    let intro = 0;
+    const t0 = performance.now();
+
+    const apply = () => {
+      ticking = false;
+      const vw = innerWidth, vh = innerHeight;
+      const range = sec.offsetHeight - vh;
+      const p = clamp(-sec.getBoundingClientRect().top / (range * 0.72));
+      const e = ease(p);
+      const box = pill.getBoundingClientRect();
+      const mobile = vw < 768;
+      const w0 = box.width * (mobile ? 0.62 : 0.17) * intro;
+      const pad = box.height * (mobile ? 0.33 : 0.14);
+      const top = lerp(box.top + pad, 0, e), bottom = lerp(vh - box.bottom + pad, 0, e);
+      const left = lerp(box.left + box.width / 2 - w0 / 2, 0, e), right = lerp(vw - (box.left + box.width / 2 + w0 / 2), 0, e);
+      const rad = lerp((box.height - 2 * pad) / 2, 0, e);
+      media.style.clipPath = `inset(${top}px ${right}px ${bottom}px ${left}px round ${rad}px)`;
+      if (mobile) {
+        const sy = e * vh * 0.3;
+        l.style.transform = `translate3d(-50%, ${-sy}px, 0)`;
+        r.style.transform = `translate3d(-50%, ${sy}px, 0)`;
+      } else {
+        const spread = e * vw * 0.42;
+        l.style.transform = `translate3d(${-spread}px, 0, 0)`;
+        r.style.transform = `translate3d(${spread}px, 0, 0)`;
+      }
+      l.style.opacity = r.style.opacity = String(1 - clamp(p * 1.8));
+      frame.style.opacity = String(1 - clamp(p * 2.5));
+      old.style.opacity = String(1 - clamp((p - 0.35) / 0.45));
+      text.style.opacity = String(1 - clamp(p * 3));
+      text.style.transform = `translate3d(0, ${p * 60}px, 0)`;
+      const a = clamp((p - 0.82) / 0.18);
+      after.style.opacity = String(a);
+      veil.style.opacity = String(clamp((p - 0.6) / 0.3));
+      after.style.transform = `translate3d(0, calc(-50% + ${(1 - a) * 40}px), 0)`;
+    };
+    const tick = () => { if (!ticking) { ticking = true; requestAnimationFrame(apply); } };
+    const open = (now: number) => { intro = ease(clamp((now - t0 - 250) / 1200)); apply(); if (intro < 1) requestAnimationFrame(open); };
+    requestAnimationFrame(open);
+    addEventListener("scroll", tick, { passive: true });
+    addEventListener("resize", tick);
+  }
+</script>

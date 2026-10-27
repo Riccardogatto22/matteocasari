@@ -45,7 +45,7 @@ async function processOne(s) {
   await mkdir(dirname(join(outDir, s.id)), { recursive: true });
   for (const w of widths) {
     await img.clone().resize({ width: w, withoutEnlargement: true, kernel: "lanczos3" })
-      .webp({ quality: 80, effort: 5, smartSubsample: true })
+      .webp({ quality: 88, effort: 6, smartSubsample: true })
       .toFile(join(outDir, `${s.id}-${w}.webp`));
   }
   const lqip = await img.clone().resize({ width: 24 }).webp({ quality: 40 }).toBuffer();

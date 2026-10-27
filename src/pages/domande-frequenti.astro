@@ -1,0 +1,68 @@
+---
+// Tutte le domande frequenti per area: pagina pensata per motori di ricerca e assistenti AI (FAQPage unico),
+// con collegamenti ai servizi e alle guide di approfondimento.
+import Base from "../layouts/Base.astro";
+import PageHero from "../components/PageHero.astro";
+import { faqAree } from "../data/faq-aree";
+import { guide } from "../data/guide";
+import { faqPage } from "../lib/schema";
+
+const crumbs = [{ name: "Domande frequenti", path: "/domande-frequenti/" }];
+const id = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const tutte = faqAree.flatMap((a) => a.items);
+const guidePer = (pagina: string) => guide.filter((g) => g.servizi.some((s) => pagina === `/${s}/`));
+---
+
+<Base footerCta={false}
+  title="Domande frequenti: architetto a Mirandola | Arch. Matteo Casari"
+  description="Costi dell'architetto, CILA e SCIA, sanatorie, bonus edilizi 2026, APE, acustica, sicurezza in cantiere, perizie ed eventi: le risposte dell'Arch. Matteo Casari di Mirandola alle domande più frequenti."
+  image="progettazione/schizzo"
+  overlay
+  crumbs={crumbs}
+  schema={[faqPage("/domande-frequenti/", tutte)]}
+>
+  <PageHero image="progetti/villetta-x-lam-mirandola/foto-02" eyebrow="Domande frequenti" title={`${tutte.length} domande, *risposte chiare*`} text="Le domande che le persone fanno più spesso su architetti, pratiche edilizie e servizi tecnici nella bassa modenese, con risposte dell’Arch. Matteo Casari." crumbs={crumbs} />
+
+  <nav class="container-site pt-10 md:pt-14" aria-label="Aree">
+    <ul class="flex flex-wrap gap-2">
+      {faqAree.map((a) => <li><a href={`#${id(a.area)}`} class="inline-block rounded-full border border-line px-4 py-2 text-xs font-semibold uppercase tracking-[0.1em] transition-colors hover:border-ink hover:bg-ink hover:text-white">{a.area} <span class="opacity-50">{a.items.length}</span></a></li>)}
+    </ul>
+  </nav>
+
+  {faqAree.map((a) => {
+    const gp = guidePer(a.pagina);
+    return (
+      <section id={id(a.area)} class="container-site scroll-mt-28 py-8 md:py-10" aria-labelledby={`${id(a.area)}-t`}>
+        <div class="grid gap-8 border-t border-line pt-8 lg:grid-cols-[1fr_1.8fr] lg:gap-16">
+          <div class="lg:sticky lg:top-28 lg:self-start">
+            <h2 id={`${id(a.area)}-t`} class="text-h2 reveal">{a.area}</h2>
+            <a href={a.pagina} class="link-arrow mt-5">Vai al servizio <span aria-hidden="true">→</span></a>
+            {gp.length > 0 && (
+              <ul class="mt-6 space-y-2 text-[0.95rem]">
+                {gp.map((g) => <li><a href={`/guide/${g.slug}/`} class="underline decoration-line underline-offset-4 hover:decoration-ink">Guida: {g.breve}</a></li>)}
+              </ul>
+            )}
+          </div>
+          <div class="divide-y divide-line border-y border-line">
+            {a.items.map((f) => (
+              <details class="group reveal" name={id(a.area)}>
+                <summary class="flex cursor-pointer list-none items-start justify-between gap-6 py-5 transition-colors hover:text-accento-deep [&::-webkit-details-marker]:hidden">
+                  <h3 class="text-[1.15rem] font-semibold leading-snug tracking-[-0.01em]">{f.q}</h3>
+                  <span class="mt-1 grid size-7 shrink-0 place-items-center rounded-full border border-line text-accento-deep transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
+                </summary>
+                <p class="max-w-2xl pb-6 pr-10 leading-relaxed text-ink/75">{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+    );
+  })}
+
+  <section class="container-site pb-14 pt-6">
+    <div class="reveal on-dark flex flex-col items-start justify-between gap-6 rounded-2xl bg-ink p-8 text-white md:flex-row md:items-center md:p-10">
+      <h2 class="text-h2 max-w-2xl text-white">Non trovi la tua domanda?</h2>
+      <a href="/contatti/#richiesta" class="btn btn-primary shrink-0">Scrivi allo studio</a>
+    </div>
+  </section>
+</Base>

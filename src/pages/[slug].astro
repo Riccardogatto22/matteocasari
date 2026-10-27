@@ -8,6 +8,7 @@ import ServiceCard from "../components/ServiceCard.astro";
 import ProjectCard from "../components/ProjectCard.astro";
 import { servizi, type Servizio } from "../data/servizi";
 import { progetto } from "../data/progetti";
+import { guidePerServizio } from "../data/guide";
 import { md } from "../lib/md";
 import { faqPage, serviceSchema } from "../lib/schema";
 
@@ -23,6 +24,7 @@ const altri = [1, 2, 3].map((k) => servizi[(idx + k) % servizi.length]);
 // le strisce dei blocchi si alternano bianco/nero: "Progetti correlati" prende il tono opposto all'ultima
 const correlatiScuri = s.blocks.length % 2 === 1;
 const correlati = (s.progetti ?? []).map(progetto).filter((p) => p !== undefined);
+const guideUtili = guidePerServizio(s.slug);
 ---
 
 <Base footerCta={false} title={s.seoTitle} description={s.description} image={s.hero} overlay crumbs={crumbs} schema={[serviceSchema(s.slug), faqPage(path, s.faq)]}>
@@ -31,7 +33,7 @@ const correlati = (s.progetti ?? []).map(progetto).filter((p) => p !== undefined
   <section class="container-site py-10 md:py-14">
     <div class="grid gap-8 lg:grid-cols-[1.5fr_1fr] lg:gap-16">
       <p class="reveal text-[clamp(1.2rem,1vw+0.95rem,1.6rem)] leading-[1.5] text-ink [&_strong]:text-ink" set:html={md(s.lead)} />
-      <aside class="reveal self-start border-l-4 border-sun pl-6">
+      <aside class="reveal self-start border-l-4 border-accento pl-6">
         <p class="eyebrow mb-3">In sintesi</p>
         <ul class="space-y-1.5 text-[0.95rem]">
           {s.tags.map((t) => <li class="flex gap-3"><span class="text-ink">—</span>{t}</li>)}
@@ -48,7 +50,7 @@ const correlati = (s.progetti ?? []).map(progetto).filter((p) => p !== undefined
     <section class:list={["py-12 md:py-14", correlatiScuri ? "on-dark bg-ink text-white" : "border-t border-line bg-white"]} aria-labelledby="correlati-title">
       <div class="container-site">
         <div class="flex flex-wrap items-end justify-between gap-6">
-          <h2 id="correlati-title" class="text-h2 reveal">Progetti <em class:list={[correlatiScuri ? "text-sun" : "text-ink"]}>correlati</em></h2>
+          <h2 id="correlati-title" class="text-h2 reveal">Progetti <em>correlati</em></h2>
           <a href="/progetti/" class="link-arrow">Tutti i progetti <span aria-hidden="true">→</span></a>
         </div>
         <div class="mt-8 grid gap-8 md:grid-cols-3 md:gap-6">{correlati.map((p) => <ProjectCard p={p!} />)}</div>
@@ -56,10 +58,32 @@ const correlati = (s.progetti ?? []).map(progetto).filter((p) => p !== undefined
     </section>
   )}
 
+  {guideUtili.length > 0 && (
+    <section class="container-site pt-10 md:pt-14" aria-labelledby="guide-title">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <div>
+          <p class="eyebrow mb-4">Guide utili</p>
+          <h2 id="guide-title" class="text-h2 reveal">Le domande più frequenti su <em>{s.nav.toLowerCase()}</em></h2>
+        </div>
+        <a href="/guide/" class="link-arrow">Tutte le guide <span aria-hidden="true">→</span></a>
+      </div>
+      <ol class="mt-6 divide-y divide-line border-y border-line">
+        {guideUtili.map((g) => (
+          <li class="reveal">
+            <a href={`/guide/${g.slug}/`} class="group flex flex-col gap-1 py-5 md:flex-row md:items-baseline md:justify-between md:gap-8">
+              <span class="text-[1.15rem] font-semibold tracking-[-0.01em] transition-colors group-hover:text-stone">{g.domanda}</span>
+              <span class="max-w-xl text-[0.95rem] text-stone">{g.description}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+  )}
+
   <section class="container-site py-10 md:py-12">
-    <div class="reveal flex flex-col items-start justify-between gap-6 rounded-2xl bg-sun p-8 md:flex-row md:items-center md:p-10">
-      <h2 class="text-h2 max-w-2xl text-ink">{s.cta}</h2>
-      <a href="/contatti/#richiesta" class="btn btn-dark shrink-0">Contatta lo studio</a>
+    <div class="reveal on-dark flex flex-col items-start justify-between gap-6 rounded-2xl bg-ink p-8 text-white md:flex-row md:items-center md:p-10">
+      <h2 class="text-h2 max-w-2xl text-white">{s.cta}</h2>
+      <a href="/contatti/#richiesta" class="btn btn-primary shrink-0">Contatta lo studio</a>
     </div>
   </section>
 

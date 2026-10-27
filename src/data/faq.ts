@@ -18,10 +18,6 @@ export const faqGenerali = [
     a: "Sì. Dal 2016 Matteo Casari è direttore di cantiere per un’impresa della bassa modenese nei cantieri post-terremoto Emilia 2012, e lo studio segue le pratiche per il Sisma Bonus: fattibilità, progetto degli interventi, asseverazioni e gestione burocratica.",
   },
   {
-    q: "Dove si trova lo studio?",
-    a: "In via La Marchesa 25, 41037 Mirandola (MO). Lo studio è nato nel 2007 a San Felice sul Panaro e lavora in tutta la bassa modenese. Per un appuntamento si può chiamare il +39 328 022 5705 o scrivere a matteocasariarchitetto@gmail.com.",
-  },
-  {
     q: "Come si richiede un preventivo?",
     a: "Compilando il modulo nella pagina Contatti, telefonando al +39 328 022 5705 o scrivendo a matteocasariarchitetto@gmail.com: lo studio ricontatta al più presto per capire insieme il progetto.",
   },

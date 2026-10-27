@@ -3,18 +3,17 @@ import Img from "./Img.astro";
 import type { Servizio } from "../data/servizi";
 interface Props { s: Servizio; index: number; headingLevel?: "h2" | "h3" }
 const { s, index, headingLevel: H = "h3" } = Astro.props;
-// numerazione con i quattro colori del logo, a rotazione
-const tone = ["bg-logo-red text-white", "bg-logo-yellow text-ink", "bg-logo-green text-white", "bg-logo-blue text-white"][index % 4];
 ---
 
-<a href={`/${s.slug}/`} class="reveal group flex flex-col img-r bg-white ring-1 ring-line transition-shadow hover:shadow-[0_24px_60px_-30px_rgb(0_0_0/.45)]">
-  <div class:list={["relative aspect-[16/10] overflow-hidden", s.cardContain ? "bg-white" : "bg-ink"]}>
-    <Img id={s.card} sizes="(min-width:1024px) 30vw, (min-width:640px) 50vw, 100vw" class:list={["zoom-img size-full", s.cardContain ? "object-contain p-3" : "object-cover"]} />
-    <span class:list={["absolute left-0 top-0 rounded-br-xl px-3 py-1.5 font-heading text-base", tone]}>{String(index + 1).padStart(2, "0")}</span>
+<a href={`/${s.slug}/`} class="reveal group flex flex-col">
+  <div class:list={["img-r relative aspect-[16/10] overflow-hidden bg-sand", s.cardContain && "bg-white ring-1 ring-line"]}>
+    <Img id={s.card} sizes="(min-width:1024px) 30vw, (min-width:640px) 50vw, 92vw" class:list={["size-full", s.cardContain ? "object-contain p-3" : "gray-img object-cover"]} />
+    <span class="pointer-events-none absolute inset-0 bg-ink/0 transition-colors duration-500 group-hover:bg-ink/10"></span>
   </div>
-  <div class="flex flex-1 flex-col p-6">
-    <H class="text-h3 transition-colors group-hover:text-stone">{s.name}</H>
-    <p class="mt-2.5 flex-1 text-[0.95rem] leading-relaxed text-ink/70">{s.short}</p>
-    <span class="link-arrow mt-5">Scopri il servizio <span aria-hidden="true">→</span></span>
+  <div class="meta-row mt-4 items-start">
+    <H class="text-[1.15rem] font-semibold leading-snug tracking-[-0.02em] transition-colors group-hover:text-stone">{s.name}</H>
+    <span class="mono shrink-0 text-accento-deep">{String(index + 1).padStart(2, "0")}</span>
   </div>
+  <p class="mt-2 flex-1 text-[0.95rem] leading-relaxed text-stone">{s.short}</p>
+  <span class="link-arrow mt-5">Scopri il servizio <span aria-hidden="true">→</span></span>
 </a>

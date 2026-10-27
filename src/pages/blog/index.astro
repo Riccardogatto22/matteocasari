@@ -9,9 +9,9 @@ import { media } from "../../lib/media";
 const posts = (await getCollection("blog")).sort((a, b) => +b.data.date - +a.data.date);
 const fmt = (d: Date) => d.toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" });
 const crumbs = [{ name: "Blog", path: "/blog/" }];
-// colori del logo per numeri e segmenti di avanzamento
-const tone = ["bg-logo-red", "bg-logo-yellow", "bg-logo-green", "bg-logo-blue"];
-const toneText = ["bg-logo-red text-white", "bg-logo-yellow text-ink", "bg-logo-green text-white", "bg-logo-blue text-white"];
+// numeri in accento, segmenti di avanzamento neutri (stile editoriale sobrio)
+const tone = ["bg-ink", "bg-ink", "bg-ink", "bg-ink"];
+const toneText = ["bg-accento text-white", "bg-accento text-white", "bg-accento text-white", "bg-accento text-white"];
 const blog = { "@type": "Blog", "@id": abs("/blog/#blog"), name: "Blog di Matteo Casari Architetto", publisher: { "@id": abs("/#studio") }, blogPost: posts.map((p) => ({ "@id": abs(`/blog/${p.id}/#articolo`) })) };
 ---
 

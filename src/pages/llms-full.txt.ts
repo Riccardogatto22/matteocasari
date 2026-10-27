@@ -6,6 +6,7 @@ import { servizi, type Block } from "../data/servizi";
 import { lsf, isotex } from "../data/sistemi";
 import { progetti, iniziative } from "../data/progetti";
 import { faqGenerali } from "../data/faq";
+import { guide, type Sezione } from "../data/guide";
 import { plain } from "../lib/md";
 
 const blockText = (b: Block): string => {
@@ -36,6 +37,21 @@ export const GET: APIRoute = async () => {
     ...progetti.map((p) => `## Progetto: ${p.name} – ${p.city} (${p.province}) (${u(`/progetti/${p.slug}/`)})\n${p.categoria} · ${p.tipologia}${p.year !== "—" ? ` · ${p.year}` : ""}${p.committente ? ` · Committente: ${p.committente}` : ""}\n${plain(p.intro)}\n\n${p.paras.map(plain).join("\n\n")}${p.list ? "\n" + p.list.flatMap((l) => l.items).map((x) => `- ${x}`).join("\n") : ""}`),
     ...iniziative.map((x) => `## ${x.title} – ${x.place}${x.year ? ` (${x.year})` : ""}\n${x.text}`),
     `## Domande frequenti\n${faqGenerali.map((f) => `### ${f.q}\n${f.a}`).join("\n\n")}`,
+    ...guide.map((g) => [
+      `## Guida: ${g.domanda} (${u(`/guide/${g.slug}/`)})`,
+      `Autore: Arch. Matteo Casari, Mirandola (MO). Aggiornata il ${g.aggiornata}.`,
+      `In breve: ${plain(g.inBreve)}`,
+      `Punti chiave:\n${g.punti.map((p) => `- ${plain(p)}`).join("\n")}`,
+      ...g.sezioni.map((s: Sezione) => [
+        `### ${s.h2}`,
+        ...(s.paras ?? []).map(plain),
+        ...(s.list ?? []).map((x) => `- ${plain(x)}`),
+        ...(s.steps ?? []).map((st, k) => `${k + 1}. ${st.t}: ${plain(st.d)}`),
+        ...(s.table ? [`| ${s.table.head.join(" | ")} |`, ...s.table.rows.map((r) => `| ${r.map(plain).join(" | ")} |`)] : []),
+      ].join("\n")),
+      `### Domande frequenti\n${g.faq.map((f) => `- ${f.q} ${f.a}`).join("\n")}`,
+      `Fonti: ${g.fonti.map((f) => `${f.t} (${f.url})`).join("; ")}`,
+    ].join("\n\n")),
     ...posts.map((p) => `## ${p.data.title} (${u(`/blog/${p.id}/`)})\nPubblicato: ${p.data.date.toISOString().slice(0, 10)}\n\n${p.body}`),
   ];
   return new Response(out.join("\n\n---\n\n"), { headers: { "Content-Type": "text/plain; charset=utf-8" } });

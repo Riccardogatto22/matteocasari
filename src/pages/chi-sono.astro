@@ -40,8 +40,22 @@ const about = { "@type": "ProfilePage", "@id": abs("/chi-sono/#profilo"), mainEn
   <section class="container-site py-10 md:py-14" aria-labelledby="percorso-title">
     <div class="grid gap-8 lg:grid-cols-[1.4fr_1fr] lg:gap-14">
       <div class="prose-mc reveal">{bio.map((p) => <p set:html={md(p)} />)}</div>
-      <div class="reveal overflow-hidden rounded-2xl bg-sand">
-        <Img id="chi-sono/ritratto-studio" sizes="(min-width:1024px) 30vw, 100vw" class="aspect-square w-full object-cover lg:aspect-auto lg:h-full" />
+      <!-- Due momenti del percorso raccontato a fianco: i concorsi (2005-2011) e la ricostruzione dopo il sisma 2012 -->
+      <div class="grid gap-5 sm:grid-cols-2 lg:flex lg:flex-col">
+        {[
+          { img: "progetti/concorso-villa-della-regina/render-01", href: "/progetti/concorso-villa-della-regina-torino/", k: "I concorsi di architettura", v: "Villa della Regina, Torino" },
+          { img: "progetti/direzione-cantiere/foto-01", href: "/progetti/direzione-cantiere-post-sisma-emilia-2012/", k: "La ricostruzione dopo il sisma 2012", v: "Cantieri nella bassa modenese" },
+        ].map((x) => (
+          <a href={x.href} class="reveal group flex flex-col lg:flex-1">
+            <div class="img-r relative aspect-[4/3] bg-sand lg:aspect-auto lg:min-h-[13rem] lg:flex-1">
+              <Img id={x.img} sizes="(min-width:1024px) 30vw, (min-width:640px) 46vw, 92vw" class="gray-img absolute inset-0 size-full object-cover" />
+            </div>
+            <span class="meta-row mt-3 items-start">
+              <span class="text-[0.98rem] font-semibold leading-snug tracking-[-0.01em] transition-colors group-hover:text-stone">{x.k}</span>
+              <span class="mono shrink-0 pt-0.5">{x.v}</span>
+            </span>
+          </a>
+        ))}
       </div>
     </div>
 
@@ -50,7 +64,7 @@ const about = { "@type": "ProfilePage", "@id": abs("/chi-sono/#profilo"), mainEn
     <ol class="timeline mt-10 grid gap-x-5 gap-y-6 sm:grid-cols-4 lg:grid-cols-8">
       {tappe.map(([y, t], i) => (
         <li class="reveal relative border-l-2 border-line pl-5 sm:border-l-0 sm:border-t-2 sm:pl-0 sm:pt-5">
-          <span class:list={["absolute -left-[7px] top-1 size-3 rounded-full sm:-top-[7px] sm:left-0", ["bg-logo-red", "bg-logo-yellow", "bg-logo-green", "bg-logo-blue"][i % 4]]} aria-hidden="true"></span>
+          <span class="absolute -left-[7px] top-1 size-3 rounded-full bg-accento sm:-top-[7px] sm:left-0" aria-hidden="true"></span>
           <span class="font-heading text-lg text-ink">{y}</span>
           <p class="mt-0.5 text-[0.9rem] leading-snug text-ink/75">{t}</p>
         </li>
@@ -58,21 +72,47 @@ const about = { "@type": "ProfilePage", "@id": abs("/chi-sono/#profilo"), mainEn
     </ol>
   </section>
 
+  <!-- Scheda sintetica dell'entità: dati verificabili in testo visibile (per motori di ricerca e assistenti AI) -->
+  <section class="bg-sand-light py-10 md:py-14" aria-labelledby="scheda-title">
+    <div class="container-site">
+      <p class="eyebrow mb-4">In breve</p>
+      <h2 id="scheda-title" class="text-h2 reveal">Matteo Casari, <em>architetto a Mirandola</em></h2>
+      <dl class="mt-8 grid gap-px overflow-hidden rounded-2xl bg-line ring-1 ring-line sm:grid-cols-2 lg:grid-cols-3">
+        {[
+          ["Professione", "Architetto, iscritto all’Ordine degli Architetti PPC della Provincia di Modena dal 2004"],
+          ["Studio", `${site.address.street}, ${site.address.postalCode} ${site.address.city} (${site.address.province}). Aperto nel 2007 a San Felice sul Panaro, oggi a Mirandola`],
+          ["Formazione", "Diploma tecnico all’I.T.G. Guarini di Modena; laurea in Architettura all’Università di Firenze (2004)"],
+          ["Abilitazioni", "Tecnico competente in acustica (dal 2008), certificatore energetico (dal 2016), coordinatore della sicurezza nei cantieri, CTU presso il Tribunale di Modena, garden designer"],
+          ["Incarichi", "Consigliere dell’Ordine degli Architetti di Modena (dal 2025), componente della CQAP del Comune di San Prospero"],
+          ["Zona", "Mirandola, San Felice sul Panaro, Medolla, Cavezzo, San Possidonio, Concordia sulla Secchia, Finale Emilia, Camposanto e provincia di Modena"],
+        ].map(([k, v]) => (
+          <div class="bg-white p-6">
+            <dt class="mono">{k}</dt>
+            <dd class="mt-2 leading-relaxed text-ink/85">{v}</dd>
+          </div>
+        ))}
+      </dl>
+      <p class="mt-6 max-w-3xl text-[0.95rem] leading-relaxed text-stone">
+        Il ruolo di consigliere è pubblicato sulla <a href="https://www.ordinearchitetti.mo.it/ordine/consiglio/" rel="noopener" target="_blank" class="underline underline-offset-4 hover:text-ink">pagina del Consiglio dell’Ordine degli Architetti di Modena</a>. Lo studio dell’Arch. Matteo Casari di Mirandola non ha legami con lo studio “Matteo Casari Architetti” di Verdellino (BG).
+      </p>
+    </div>
+  </section>
+
   <section id="qualifiche" class="on-dark scroll-mt-24 bg-ink py-12 text-white md:py-16">
     <div class="container-site grid gap-10 lg:grid-cols-2 lg:gap-16">
       <div class="reveal">
         <p class="eyebrow mb-3">Qualifiche</p>
-        <h2 class="text-h2">Architetto e <em class="text-sun">tecnico abilitato</em></h2>
+        <h2 class="text-h2">Architetto e <em>tecnico abilitato</em></h2>
         <ul class="mt-6 divide-y divide-white/10 border-y border-white/10">
-          {qualifiche.map((q) => <li class="flex gap-4 py-3"><span class="text-sun" aria-hidden="true">●</span>{q}</li>)}
+          {qualifiche.map((q) => <li class="flex gap-4 py-3"><span class="text-accento-deep" aria-hidden="true">●</span>{q}</li>)}
         </ul>
         <p class="mt-5 text-sm leading-relaxed text-white/65">Attività di CTU o CTP per cause civili (ex art. 844) o penali (ex art. 659) di immissione di rumore o per la valutazione dei requisiti acustici passivi degli edifici.</p>
       </div>
       <div class="reveal">
         <p class="eyebrow mb-3">Incarichi</p>
-        <h2 class="text-h2">Al servizio della <em class="text-sun">professione</em></h2>
+        <h2 class="text-h2">Al servizio della <em>professione</em></h2>
         <ul class="mt-6 divide-y divide-white/10 border-y border-white/10">
-          {incarichi.map((q) => <li class="flex gap-4 py-3"><span class="text-sun" aria-hidden="true">●</span>{q}</li>)}
+          {incarichi.map((q) => <li class="flex gap-4 py-3"><span class="text-accento-deep" aria-hidden="true">●</span>{q}</li>)}
         </ul>
         <div class="mt-6 inline-block rounded-lg bg-white p-3"><Img id="chi-sono/ordine-architetti" sizes="15rem" class="h-16 w-auto" /></div>
       </div>
@@ -82,7 +122,7 @@ const about = { "@type": "ProfilePage", "@id": abs("/chi-sono/#profilo"), mainEn
   <section class="container-site py-10 md:py-14" aria-labelledby="tavole-title">
     <div class="reveal max-w-3xl">
       <p class="eyebrow mb-3">Il lavoro in sintesi</p>
-      <h2 id="tavole-title" class="text-h2">Concorsi, progetti, restauri e <em class="text-ink">urbanistica</em></h2>
+      <h2 id="tavole-title" class="text-h2">Concorsi, progetti, restauri e <em>urbanistica</em></h2>
       <p class="mt-4 leading-relaxed text-ink/75">Le tavole di sintesi dello studio: clicca per ingrandirle.</p>
     </div>
     <div class="mt-8 grid grid-cols-2 gap-3 md:gap-4 lg:grid-cols-4" data-lightbox-group>

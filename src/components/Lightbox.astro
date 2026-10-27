@@ -9,9 +9,9 @@ const map = Object.fromEntries(allMedia().map((m) => [m.id, { src: m.large, alt:
     <img alt="" class="max-h-[85svh] w-auto max-w-full rounded-2xl object-contain" />
     <figcaption class="max-w-3xl text-center text-sm text-white/75"></figcaption>
   </figure>
-  <button type="button" data-close class="absolute right-4 top-4 grid size-12 place-items-center text-3xl text-white hover:text-sun" aria-label="Chiudi">×</button>
-  <button type="button" data-prev class="absolute left-2 top-1/2 grid size-12 -translate-y-1/2 place-items-center text-3xl text-white hover:text-sun md:left-6" aria-label="Immagine precedente">‹</button>
-  <button type="button" data-next class="absolute right-2 top-1/2 grid size-12 -translate-y-1/2 place-items-center text-3xl text-white hover:text-sun md:right-6" aria-label="Immagine successiva">›</button>
+  <button type="button" data-close class="absolute right-4 top-4 grid size-12 place-items-center text-3xl text-white hover:text-accent-bright" aria-label="Chiudi">×</button>
+  <button type="button" data-prev class="absolute left-2 top-1/2 grid size-12 -translate-y-1/2 place-items-center text-3xl text-white hover:text-accent-bright md:left-6" aria-label="Immagine precedente">‹</button>
+  <button type="button" data-next class="absolute right-2 top-1/2 grid size-12 -translate-y-1/2 place-items-center text-3xl text-white hover:text-accent-bright md:right-6" aria-label="Immagine successiva">›</button>
 </dialog>
 <script is:inline type="application/json" id="lightbox-data" set:html={JSON.stringify(map)} />
 

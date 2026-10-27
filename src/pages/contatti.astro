@@ -11,18 +11,23 @@ const osm = `https://www.openstreetmap.org/?mlat=${site.geo.lat}&mlon=${site.geo
 <Base
   title="Contatti e dove siamo: studio a Mirandola | Arch. Matteo Casari"
   description="Studio di architettura Matteo Casari, Via La Marchesa 25, 41037 Mirandola (MO). Tel. +39 328 022 5705, matteocasariarchitetto@gmail.com. Lun–ven 9–18, sabato 9–12."
-  image="home/progetto-su-carta"
+  image="progetti/uffici-medolla/render-01"
   crumbs={crumbs}
   pageType="ContactPage"
+  overlay
   footerCta={false}
 >
-  <section data-hero class="on-dark relative overflow-hidden bg-ink text-white">
-    <Img id="home/progetto-su-carta" eager sizes="100vw" class="absolute inset-0 size-full object-cover opacity-30" />
-    <div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/85 to-ink/40" aria-hidden="true"></div>
-    <div class="container-site relative py-10 md:py-14">
-      <p class="eyebrow mb-4">Contatti</p>
-      <h1 class="text-h1 max-w-3xl">Parliamo del tuo <em class="text-sun">progetto</em></h1>
-      <p class="text-lead mt-5 max-w-2xl text-white/80">Per informazioni di carattere tecnico e commerciale contattami ai recapiti qui sotto oppure compila il modulo: sarai ricontattato al più presto.</p>
+  <section class="bg-white pt-[5.5rem]">
+    <div class="container-site pt-3 md:pt-5">
+      <div class="on-dark relative isolate flex min-h-[42svh] items-end overflow-hidden rounded-[1.5rem] bg-ink text-white md:min-h-[46svh] md:rounded-[2rem]">
+        <Img id="progetti/uffici-medolla/render-01" eager sizes="(min-width:1440px) 1440px, 100vw" class="absolute inset-0 -z-10 size-full object-cover opacity-30" />
+        <div class="absolute inset-0 -z-10 bg-gradient-to-r from-ink via-ink/85 to-ink/40" aria-hidden="true"></div>
+        <div class="relative w-full px-6 pb-12 pt-20 md:px-14 md:pb-14 md:pt-24">
+          <p class="eyebrow mb-5">Contatti</p>
+          <h1 class="text-h1 max-w-3xl">Parliamo del tuo <em>progetto</em></h1>
+          <p class="text-lead mt-6 max-w-2xl text-white/80">Per informazioni di carattere tecnico e commerciale contattami ai recapiti qui sotto oppure compila il modulo: sarai ricontattato al più presto.</p>
+        </div>
+      </div>
     </div>
   </section>
 

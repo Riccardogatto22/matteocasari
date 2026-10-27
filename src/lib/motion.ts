@@ -11,7 +11,7 @@ if (main && !reduce) {
   // 1. reveal automatico su testo e immagini che non ne hanno già uno
   const auto = main.querySelectorAll<HTMLElement>(":is(.prose-mc > *, p, li, figure, blockquote, dl, form, .img-r, .btn)");
   auto.forEach((el) => {
-    if (el.closest(".reveal, .split, [data-no-reveal], dialog, details > div, .hero-img") || el.querySelector(".reveal")) return;
+    if (el.closest(".reveal, .split, [data-no-reveal], dialog, details > div, .hero-img, astro-island") || el.querySelector(".reveal")) return;
     if (el.closest("section")?.querySelector(".hero-img")) return; // la hero entra subito, senza attese
     el.classList.add("reveal");
   });
@@ -26,7 +26,7 @@ if (main && !reduce) {
 
   // 3. titoli parola per parola
   main.querySelectorAll<HTMLElement>("h1, h2").forEach((h) => {
-    if (h.closest("summary, [data-no-reveal]")) return;
+    if (h.closest("summary, [data-no-reveal], astro-island")) return;
     let i = 0;
     const walk = (node: Node) => {
       [...node.childNodes].forEach((c) => {

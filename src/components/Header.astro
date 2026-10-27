@@ -1,122 +1,136 @@
 ---
 import Logo from "./Logo.astro";
+import { site, mapsUrl } from "../data/site";
 import { servizi } from "../data/servizi";
 
 const path = Astro.url.pathname;
+const active = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
 const isServizi = servizi.some((s) => path.startsWith(`/${s.slug}/`)) || path === "/servizi/";
-const links = [
-  { href: "/sistemi-costruttivi/", label: "Sistemi costruttivi" },
-  { href: "/progetti/", label: "Progetti" },
-  { href: "/blog/", label: "Blog" },
-];
-const active = (href: string) => path.startsWith(href);
-// voce di menu: lineetta gialla sotto il testo, che entra da sinistra verso destra al passaggio del mouse
-// e resta visibile sulla pagina attiva
-const item = (on: boolean) => ["nav-link relative px-2.5 py-2", on && "is-active"];
 ---
 
-<header id="site-header" class="fixed inset-x-0 top-0 z-[60] text-white transition-[background-color,box-shadow,height] duration-300" data-solid="false">
-  <div class="logo-bar h-1" aria-hidden="true"></div>
-  <div class="container-site flex h-[5rem] items-center justify-between gap-6 xl:gap-8">
-    <a href="/" class="shrink-0 text-[0.95rem] transition-colors hover:text-sun" aria-label="Matteo Casari Architetto, torna alla home">
+<header id="site-header" class="fixed inset-x-0 top-0 z-[60]">
+  <div class="header-blend container-site flex h-[5.5rem] items-center justify-between">
+    <a href="/" class="shrink-0 text-[1rem] leading-none" aria-label="Matteo Casari Architetto, torna alla home">
       <Logo />
     </a>
-
-    <nav aria-label="Menu principale" class="hidden flex-1 items-center justify-end gap-1.5 whitespace-nowrap font-heading text-[0.9rem] uppercase tracking-[0.08em] xl:flex">
-      <a href="/" class:list={item(path === "/")} aria-current={path === "/" ? "page" : undefined}>Home</a>
-      <a href="/chi-sono/" class:list={item(active("/chi-sono/"))} aria-current={active("/chi-sono/") ? "page" : undefined}>Chi sono</a>
-      <div class="group relative" data-dropdown>
-        <button type="button" class:list={[...item(isServizi), "flex items-center gap-1.5 uppercase tracking-[0.08em]"]} aria-expanded="false" aria-controls="menu-servizi">
-          Servizi
-          <svg class="size-3 transition-transform group-[.open]:rotate-180" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5 6 8l4-3.5" fill="none" stroke="currentColor" stroke-width="1.5" /></svg>
-        </button>
-        <div id="menu-servizi" class="invisible absolute left-1/2 top-full w-[23rem] -translate-x-1/2 translate-y-2 pt-3 opacity-0 transition-all duration-200 group-[.open]:visible group-[.open]:translate-y-0 group-[.open]:opacity-100">
-          <ul class="overflow-hidden rounded-xl border border-white/10 bg-ink p-2 font-sans normal-case tracking-normal shadow-2xl">
-            <li>
-              <a href="/servizi/" class="flex items-center justify-between rounded-lg px-4 py-3 font-heading text-[0.85rem] uppercase tracking-[0.1em] text-sun hover:bg-white/5">Tutti i servizi <span aria-hidden="true">→</span></a>
-            </li>
-            {servizi.map((s) => (
-              <li>
-                <a href={`/${s.slug}/`} class:list={["block rounded-lg px-4 py-2 text-[0.92rem] transition-colors hover:bg-white/5 hover:text-sun", active(`/${s.slug}/`) && "text-sun"]}>{s.nav}</a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </div>
-      {links.map((l) => <a href={l.href} class:list={item(active(l.href))} aria-current={active(l.href) ? "page" : undefined}>{l.label}</a>)}
-    </nav>
-    <a href="/contatti/" class:list={["btn btn-primary hidden shrink-0 !px-6 !py-3 xl:inline-flex", active("/contatti/") && "!bg-sun-light"]} aria-current={active("/contatti/") ? "page" : undefined}>Contatti</a>
-
-    <button type="button" id="menu-toggle" class="relative z-[60] -mr-2 flex size-11 items-center justify-center xl:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="Apri il menu">
-      <span class="relative block h-3 w-6">
-        <span class="absolute left-0 top-0 h-px w-6 bg-current transition-transform duration-300 [[aria-expanded=true]_&]:translate-y-1.5 [[aria-expanded=true]_&]:rotate-45"></span>
-        <span class="absolute bottom-0 left-0 h-px w-6 bg-current transition-transform duration-300 [[aria-expanded=true]_&]:-translate-y-1.5 [[aria-expanded=true]_&]:-rotate-45"></span>
+    <button
+      type="button"
+      id="menu-toggle"
+      class="group -mr-1 flex items-center gap-3"
+      aria-expanded="false"
+      aria-controls="overlay-menu"
+      aria-label="Apri il menu"
+    >
+      <span class="hidden font-mono text-xs font-semibold uppercase tracking-[0.18em] sm:inline">Menu</span>
+      <span class="menu-icon relative block size-6" aria-hidden="true">
+        <span class="absolute left-1/2 top-1/2 h-px w-5 -translate-x-1/2 -translate-y-1/2 bg-current transition-transform duration-300"></span>
+        <span class="absolute left-1/2 top-1/2 h-5 w-px -translate-x-1/2 -translate-y-1/2 bg-current transition-transform duration-300"></span>
       </span>
     </button>
   </div>
 </header>
 
-<!-- Menu mobile fuori dall'header: il backdrop-filter dell'header altrimenti lo ritaglierebbe -->
-<div id="mobile-menu" class="invisible fixed inset-0 z-[55] overflow-y-auto overscroll-contain bg-ink text-white opacity-0 transition-opacity duration-300 xl:hidden [&.open]:visible [&.open]:opacity-100">
-  <div class="container-site flex min-h-full flex-col pb-10 pt-28">
-    <nav aria-label="Menu principale mobile" class="flex flex-col items-end gap-1 text-right font-heading text-3xl uppercase">
-      <a href="/" class:list={["py-2", path === "/" && "text-sun"]}>Home</a>
-      <a href="/chi-sono/" class:list={["py-2", active("/chi-sono/") && "text-sun"]}>Chi sono</a>
-      <details class="group w-full py-2">
-        <summary class:list={["flex cursor-pointer list-none items-center justify-end gap-4 [&::-webkit-details-marker]:hidden", isServizi && "text-sun"]}><span class="text-sun transition-transform group-open:rotate-45" aria-hidden="true">+</span>Servizi</summary>
-        <ul class="ml-auto mt-3 space-y-1 border-r border-sun/50 pr-4 font-sans text-base normal-case">
-          <li><a href="/servizi/" class="block py-1.5 text-sun">Tutti i servizi</a></li>
-          {servizi.map((s) => <li><a href={`/${s.slug}/`} class:list={["block py-1.5", active(`/${s.slug}/`) ? "text-sun" : "text-white/85"]}>{s.nav}</a></li>)}
+<!-- Overlay menu a tutto schermo: voci allineate a destra, "Servizi" come menù a tendina (accordion) -->
+<div id="overlay-menu" class="on-dark invisible fixed inset-0 z-[55] overflow-y-auto overscroll-contain bg-night text-white opacity-0 transition-opacity duration-500 [&.open]:visible [&.open]:opacity-100">
+  <div class="container-site flex min-h-full flex-col items-end justify-center pb-10 pt-28 text-right max-md:justify-between">
+    <nav aria-label="Menu principale" class="ml-auto flex w-full max-w-2xl flex-col items-end">
+      <a href="/" class:list={["nav-big w-full border-t border-white/12 py-2", path === "/" && "is-active"]} aria-current={path === "/" ? "page" : undefined}><span class="text-display">Home</span></a>
+
+      <a href="/chi-sono/" class:list={["nav-big w-full border-t border-white/12 py-2", active("/chi-sono/") && "is-active"]} aria-current={active("/chi-sono/") ? "page" : undefined}><span class="text-display">Chi sono</span></a>
+
+      <details class="group w-full border-t border-white/12" open={isServizi ? true : undefined}>
+        <summary class:list={["nav-big flex cursor-pointer list-none items-center justify-end gap-5 py-2 [&::-webkit-details-marker]:hidden", isServizi && "is-active"]}>
+          <span class="text-display">Servizi</span>
+          <span class="text-3xl font-light leading-none transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
+        </summary>
+        <ul class="flex flex-col items-end gap-2 pb-5 pt-1">
+          <li><a href="/servizi/" class:list={["text-sm font-mono uppercase tracking-[0.14em] text-accent-bright transition-opacity hover:opacity-80", path === "/servizi/" && "underline underline-offset-4"]}>Tutti i servizi</a></li>
+          {servizi.map((s) => (
+            <li><a href={`/${s.slug}/`} class:list={["text-base text-white/70 transition-opacity hover:text-white", active(`/${s.slug}/`) && "text-white underline underline-offset-4"]}>{s.nav}</a></li>
+          ))}
         </ul>
       </details>
-      {links.map((l) => <a href={l.href} class:list={["py-2", active(l.href) && "text-sun"]}>{l.label}</a>)}
+
+      <a href="/sistemi-costruttivi/" class:list={["nav-big w-full border-t border-white/12 py-2", active("/sistemi-costruttivi/") && "is-active"]} aria-current={active("/sistemi-costruttivi/") ? "page" : undefined}><span class="text-display">Sistemi costruttivi</span></a>
+      <a href="/progetti/" class:list={["nav-big w-full border-t border-white/12 py-2", active("/progetti/") && "is-active"]} aria-current={active("/progetti/") ? "page" : undefined}><span class="text-display">Progetti</span></a>
+      <a href="/contatti/" class:list={["nav-big w-full border-y border-white/12 py-2", active("/contatti/") && "is-active"]} aria-current={active("/contatti/") ? "page" : undefined}><span class="text-display">Contatti</span></a>
     </nav>
-    <div class="mt-10 grid gap-3">
-      <a href="/contatti/" class="btn btn-primary w-full">Contatti</a>
+
+    <!-- Dati di contatto in fondo alla tendina (riempie lo spazio vuoto) -->
+    <div class="mt-10 w-full border-t border-white/12 pt-7 text-right text-sm text-white/70">
+      <a href={`tel:${site.phone.tel}`} class="block text-base text-white hover:text-accent-bright">{site.phone.label}</a>
+      <a href={`mailto:${site.email}`} class="mt-1 block break-all text-white/80 hover:text-accent-bright">{site.email}</a>
+      <p class="mt-3 not-italic">{site.address.street}, {site.address.postalCode} {site.address.city} ({site.address.province})</p>
+      <div class="mt-4 flex flex-wrap justify-end gap-x-5 gap-y-1.5 text-xs text-white/55">
+        <a href={site.facebook} rel="noopener" target="_blank" class="hover:text-white">Facebook ↗</a>
+        <a href={mapsUrl} rel="noopener" target="_blank" class="hover:text-white">Mappa ↗</a>
+        <a href="/privacy-policy/" class="hover:text-white">Privacy</a>
+        <a href="/cookie-policy/" class="hover:text-white">Cookie</a>
+      </div>
     </div>
   </div>
 </div>
 
 <script>
-  const header = document.getElementById("site-header")!;
-  const onScroll = () => (header.dataset.solid = String(window.scrollY > 40));
-  onScroll();
-  window.addEventListener("scroll", onScroll, { passive: true });
-
-  // Dropdown servizi: hover su desktop, click/tastiera ovunque
-  document.querySelectorAll<HTMLElement>("[data-dropdown]").forEach((dd) => {
-    const btn = dd.querySelector("button")!;
-    const set = (open: boolean) => { dd.classList.toggle("open", open); btn.setAttribute("aria-expanded", String(open)); };
-    let t: number | undefined;
-    dd.addEventListener("mouseenter", () => { clearTimeout(t); set(true); });
-    dd.addEventListener("mouseleave", () => { t = window.setTimeout(() => set(false), 150); });
-    btn.addEventListener("click", () => set(!dd.classList.contains("open")));
-    dd.addEventListener("focusout", (e) => { if (!dd.contains(e.relatedTarget as Node)) set(false); });
-    dd.addEventListener("keydown", (e) => { if (e.key === "Escape") { set(false); btn.focus(); } });
-  });
-
   const toggle = document.getElementById("menu-toggle")!;
-  const menu = document.getElementById("mobile-menu")!;
-  const setMenu = (open: boolean) => {
+  const menu = document.getElementById("overlay-menu")!;
+  const header = document.getElementById("site-header")!;
+  const setOpen = (open: boolean) => {
     menu.classList.toggle("open", open);
     toggle.setAttribute("aria-expanded", String(open));
     toggle.setAttribute("aria-label", open ? "Chiudi il menu" : "Apri il menu");
+    toggle.classList.toggle("is-open", open);
+    header.classList.toggle("menu-open", open);
     document.documentElement.style.overflow = open ? "hidden" : "";
-    header.dataset.menu = String(open);
   };
-  toggle.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
-  menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && menu.classList.contains("open")) { setMenu(false); toggle.focus(); } });
-  matchMedia("(min-width: 1280px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
+  toggle.addEventListener("click", () => setOpen(!menu.classList.contains("open")));
+  menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setOpen(false)));
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && menu.classList.contains("open")) { setOpen(false); toggle.focus(); } });
+
+  // Colore dell'header adattivo: bianco sopra le sezioni scure, scuro sopra quelle chiare.
+  const darkEls = [...document.querySelectorAll<HTMLElement>(".on-dark, .bg-night, .bg-ink")].filter((el) => !el.closest("#site-header, #overlay-menu"));
+  let raf = 0;
+  const updateNav = () => {
+    raf = 0;
+    header.classList.toggle("is-scrolled", window.scrollY > 8);
+    if (menu.classList.contains("open")) return;
+    const dark = darkEls.some((el) => { const r = el.getBoundingClientRect(); return r.top <= 24 && r.bottom > 24; });
+    header.classList.toggle("nav-dark", dark);
+  };
+  const queue = () => { if (!raf) raf = requestAnimationFrame(updateNav); };
+  addEventListener("scroll", queue, { passive: true });
+  addEventListener("resize", queue, { passive: true });
+  addEventListener("load", updateNav);
+  updateNav();
 </script>
 
 <style>
-  #site-header[data-solid="true"],
-  :global(body[data-header="solid"]) #site-header {
-    background-color: rgb(0 0 0 / 0.92);
-    backdrop-filter: blur(10px);
-    box-shadow: 0 1px 0 rgb(255 255 255 / 0.06);
+  .header-blend { color: #0a0a0a; transition: color 0.35s var(--ease-out-soft), height 0.35s var(--ease-out-soft); }
+  #site-header.nav-dark .header-blend, #site-header.menu-open .header-blend { color: #fff; }
+
+  #site-header { transition: background-color 0.35s ease, box-shadow 0.35s ease, backdrop-filter 0.35s ease, -webkit-backdrop-filter 0.35s ease; }
+  #site-header.is-scrolled {
+    background-color: rgb(255 255 255 / 0.72);
+    -webkit-backdrop-filter: blur(16px) saturate(1.4);
+    backdrop-filter: blur(16px) saturate(1.4);
+    box-shadow: 0 1px 0 rgb(10 10 10 / 0.07);
   }
-  #site-header[data-solid="true"] > div:nth-child(2) { height: 4.25rem; }
-  #site-header[data-menu="true"] { background-color: var(--color-ink); backdrop-filter: none; box-shadow: none; }
+  #site-header.is-scrolled.nav-dark { background-color: rgb(10 10 10 / 0.55); box-shadow: 0 1px 0 rgb(255 255 255 / 0.08); }
+  #site-header.is-scrolled .header-blend { height: 4.5rem; }
+  #site-header.menu-open { background-color: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; }
+  @media (prefers-reduced-motion: reduce) { .header-blend, #site-header { transition: none; } }
+
+  #menu-toggle.is-open .menu-icon { transform: rotate(45deg); }
+  #menu-toggle .menu-icon { transition: transform 0.4s var(--ease-out-soft); }
+
+  /* Su desktop le voci sono dimensionate in base all'ALTEZZA del viewport, così entrano tutte senza scorrere. */
+  @media (min-width: 768px) {
+    #overlay-menu .text-display { font-size: clamp(1.6rem, 5.4vh, 3rem); line-height: 1.05; }
+    #overlay-menu .container-site { padding-top: 6rem; padding-bottom: 2.5rem; }
+  }
+
+  .nav-big .text-display { display: inline-block; color: rgb(255 255 255 / 0.82); transition: transform 0.4s var(--ease-out-soft), color 0.3s ease; transform-origin: right center; }
+  .nav-big:is(:hover, :focus-visible) .text-display { transform: translateX(-1.1rem); color: #fff; }
+  .nav-big.is-active .text-display { color: #fff; }
+  @media (prefers-reduced-motion: reduce) { .nav-big .text-display, #menu-toggle .menu-icon { transition: none; } }
 </style>

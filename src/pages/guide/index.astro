@@ -1,0 +1,51 @@
+---
+import Base from "../../layouts/Base.astro";
+import PageHero from "../../components/PageHero.astro";
+import Img from "../../components/Img.astro";
+import { guide } from "../../data/guide";
+import { abs } from "../../lib/schema";
+
+const crumbs = [{ name: "Guide", path: "/guide/" }];
+const categorie = [...new Set(guide.map((g) => g.categoria))];
+const raccolta = {
+  "@type": "CollectionPage",
+  "@id": abs("/guide/#raccolta"),
+  name: "Guide dell'Arch. Matteo Casari: architettura, pratiche edilizie e servizi tecnici nella bassa modenese",
+  url: abs("/guide/"),
+  inLanguage: "it-IT",
+  mainEntity: { "@type": "ItemList", itemListElement: guide.map((g, i) => ({ "@type": "ListItem", position: i + 1, url: abs(`/guide/${g.slug}/`), name: g.domanda })) },
+};
+---
+
+<Base footerCta={false}
+  title="Guide: pratiche edilizie, bonus, APE, acustica | Arch. Casari"
+  description="Risposte chiare dell'Arch. Matteo Casari di Mirandola alle domande più frequenti: costi dell'architetto, CILA e SCIA, sanatorie, APE, acustica, bonus edilizi 2026, sicurezza in cantiere ed eventi."
+  image="progettazione/schizzo"
+  overlay
+  crumbs={crumbs}
+  schema={[raccolta]}
+>
+  <PageHero image="progettazione/schizzo" eyebrow="Guide" title="Le risposte alle domande *più frequenti*" text="Costi, pratiche edilizie, sanatorie, APE, acustica, bonus, sicurezza ed eventi: spiegati in modo semplice dall’Arch. Matteo Casari, con le norme di riferimento e la data di aggiornamento." crumbs={crumbs} />
+
+  {categorie.map((c, ci) => (
+    <section class:list={["py-10 md:py-12", ci % 2 === 1 && "bg-sand-light"]} aria-label={c}>
+      <div class="container-site">
+        <h2 class="eyebrow mb-2">{c}</h2>
+        <ol class="divide-y divide-line border-y border-line">
+          {guide.filter((g) => g.categoria === c).map((g) => (
+            <li class="reveal">
+              <a href={`/guide/${g.slug}/`} class="group grid items-center gap-5 py-6 md:grid-cols-[12rem_1fr_auto] md:gap-8">
+                <div class="img-r aspect-[16/10] bg-sand"><Img id={g.img} sizes="(min-width:768px) 12rem, 100vw" class="gray-img size-full object-cover" /></div>
+                <div>
+                  <h3 class="text-h3 transition-colors group-hover:text-stone">{g.domanda}</h3>
+                  <p class="mt-2 max-w-3xl leading-relaxed text-stone">{g.description}</p>
+                </div>
+                <span class="link-arrow hidden md:inline-flex">Leggi <span aria-hidden="true">→</span></span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  ))}
+</Base>

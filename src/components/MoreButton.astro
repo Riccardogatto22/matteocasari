@@ -1,15 +1,15 @@
 ---
 // Pulsante "curiosità" sotto le sezioni della home: mostra quanti elementi restano e porta alla pagina dedicata
-interface Props { href: string; count: number; question: string; label: string }
+interface Props { href: string; count?: number; question: string; label: string }
 const { href, count, question, label } = Astro.props;
 ---
 
 <div class="reveal mt-8 flex justify-center md:mt-10">
-  <a href={href} class="group inline-flex max-w-full items-center gap-4 rounded-full bg-sun py-2.5 pl-2.5 pr-7 shadow-[0_18px_40px_-26px_rgb(0_0_0/.6)] transition-all hover:bg-sun-light hover:shadow-[0_22px_50px_-24px_rgb(0_0_0/.6)] md:gap-5">
-    <span class="grid size-12 shrink-0 place-items-center rounded-full bg-ink font-heading text-lg text-sun transition-transform duration-300 group-hover:scale-105">+{count}</span>
-    <span class="min-w-0">
-      <span class="block text-sm text-ink/75">{question}</span>
-      <span class="mt-0.5 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-ink">{label} <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span></span>
+  <a href={href} class="group inline-flex max-w-full items-center gap-4 rounded-full border border-current/20 bg-transparent py-2.5 pl-2.5 pr-7 transition-colors hover:bg-ink hover:text-white [.on-dark_&]:hover:bg-white [.on-dark_&]:hover:text-ink md:gap-5">
+    <span class="grid size-12 shrink-0 place-items-center rounded-full bg-ink font-mono text-sm font-semibold text-white transition-colors duration-300 group-hover:bg-white group-hover:text-ink [.on-dark_&]:bg-white [.on-dark_&]:text-ink [.on-dark_&]:group-hover:bg-ink [.on-dark_&]:group-hover:text-white">{count ? `+${count}` : "→"}</span>
+    <span class="min-w-0 text-left">
+      <span class="block text-sm text-stone transition-colors group-hover:text-white/70 [.on-dark_&]:text-white/60 [.on-dark_&]:group-hover:text-ink/70">{question}</span>
+      <span class="mt-0.5 flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-[0.14em]">{label} <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span></span>
     </span>
   </a>
 </div>

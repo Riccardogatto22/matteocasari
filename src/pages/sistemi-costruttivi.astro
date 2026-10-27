@@ -21,18 +21,22 @@ const sistemi = [
   crumbs={crumbs}
   schema={schema}
 >
-  <section data-hero class="on-dark relative overflow-hidden bg-ink text-white">
-    <div class="container-site pb-10 pt-32 md:pb-12 md:pt-36">
-      <p class="eyebrow mb-4">Sistemi costruttivi</p>
-      <h1 class="text-h1 max-w-4xl">Progettare in <em class="text-sun">Light Steel Frame</em> e <em class="text-sun">Isotex</em></h1>
-      <div class="mt-8 grid gap-4 md:grid-cols-2">
-        {sistemi.map((s) => (
-          <a href={`#${s.id}`} class="group relative isolate flex min-h-[16rem] items-end overflow-hidden rounded-2xl p-6">
-            <Img id={s.img} eager sizes="(min-width:768px) 46vw, 100vw" class="zoom-img absolute inset-0 -z-20 size-full object-cover" />
-            <span class="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/50 to-transparent" aria-hidden="true"></span>
-            <span><span class="block font-heading text-3xl uppercase">{s.name}</span><span class="mt-1 block max-w-md text-white/80">{s.claim}</span></span>
-          </a>
-        ))}
+  <section class="bg-white pt-[5.5rem]">
+    <div class="container-site pt-3 md:pt-5">
+      <div class="on-dark relative isolate overflow-hidden rounded-[1.5rem] bg-ink text-white md:rounded-[2rem]">
+        <div class="px-6 pb-10 pt-16 md:px-14 md:pb-12 md:pt-20">
+          <p class="eyebrow mb-5">Sistemi costruttivi</p>
+          <h1 class="text-h1 max-w-4xl">Progettare in <em>Light Steel Frame</em> e <em>Isotex</em></h1>
+          <div class="mt-9 grid gap-4 md:grid-cols-2">
+            {sistemi.map((s) => (
+              <a href={`#${s.id}`} class="group relative isolate flex min-h-[16rem] items-end overflow-hidden rounded-2xl p-6">
+                <Img id={s.img} eager sizes="(min-width:768px) 46vw, 100vw" class="zoom-img absolute inset-0 -z-20 size-full object-cover" />
+                <span class="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/50 to-transparent" aria-hidden="true"></span>
+                <span><span class="block text-2xl font-bold tracking-[-0.02em]">{s.name}</span><span class="mt-1 block max-w-md text-white/80">{s.claim}</span></span>
+              </a>
+            ))}
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -50,9 +54,9 @@ const sistemi = [
   ))}
 
   <section class="container-site py-10 md:py-14">
-    <div class="reveal flex flex-col items-start justify-between gap-6 rounded-2xl bg-sun p-8 md:flex-row md:items-center md:p-10">
-      <h2 class="text-h2 max-w-2xl text-ink">Valuta l’LSF o Isotex per il tuo prossimo progetto</h2>
-      <a href="/contatti/#richiesta" class="btn btn-dark shrink-0">Richiedi una consulenza</a>
+    <div class="reveal on-dark flex flex-col items-start justify-between gap-6 rounded-2xl bg-ink p-8 text-white md:flex-row md:items-center md:p-10">
+      <h2 class="text-h2 max-w-2xl text-white">Valuta l’LSF o Isotex per il tuo prossimo progetto</h2>
+      <a href="/contatti/#richiesta" class="btn btn-primary shrink-0">Richiedi una consulenza</a>
     </div>
   </section>
 </Base>

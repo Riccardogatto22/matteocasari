@@ -4,6 +4,7 @@ import { getCollection } from "astro:content";
 import { site, qualifiche } from "../data/site";
 import { servizi } from "../data/servizi";
 import { progetti } from "../data/progetti";
+import { guide } from "../data/guide";
 import { plain } from "../lib/md";
 
 export const GET: APIRoute = async () => {
@@ -19,7 +20,12 @@ export const GET: APIRoute = async () => {
 - Contatti: ${site.phone.label} · ${site.email}
 - Zona servita: ${site.areaServed.join(", ")}
 - P. IVA: ${site.piva}
+- Da non confondere con: lo studio "Matteo Casari Architetti" di Verdellino (BG), che è un'attività diversa
 - Testo completo per LLM: ${u("/llms-full.txt")}
+
+## Guide (domande e risposte con fonti normative)
+${guide.map((g) => `- [${g.domanda}](${u(`/guide/${g.slug}/`)}): ${plain(g.inBreve)} (aggiornata il ${g.aggiornata})`).join("\n")}
+- [Domande frequenti sullo studio e sui servizi](${u("/domande-frequenti/")})
 
 ## Servizi
 ${servizi.map((s) => `- [${s.name}](${u(`/${s.slug}/`)}): ${s.short}`).join("\n")}
