@@ -34,7 +34,7 @@ export const GET: APIRoute = async () => {
     ...servizi.map((s) => `## ${s.name} (${u(`/${s.slug}/`)})\n${plain(s.lead)}\n\n${s.blocks.map(blockText).filter(Boolean).join("\n\n")}\n\n### Domande frequenti\n${s.faq.map((f) => `- ${f.q} ${f.a}`).join("\n")}`),
     `## Sistemi costruttivi: Light Steel Frame (${u("/sistemi-costruttivi/#lsf")})\n${lsf.map(blockText).filter(Boolean).join("\n\n")}`,
     `## Sistemi costruttivi: Isotex (${u("/sistemi-costruttivi/#isotex")})\n${isotex.map(blockText).filter(Boolean).join("\n\n")}`,
-    ...progetti.map((p) => `## Progetto: ${p.name} – ${p.city} (${p.province}) (${u(`/progetti/${p.slug}/`)})\n${p.categoria} · ${p.tipologia}${p.year !== "—" ? ` · ${p.year}` : ""}${p.committente ? ` · Committente: ${p.committente}` : ""}\n${plain(p.intro)}\n\n${p.paras.map(plain).join("\n\n")}${p.list ? "\n" + p.list.flatMap((l) => l.items).map((x) => `- ${x}`).join("\n") : ""}`),
+    ...progetti.map((p) => `## Progetto: ${p.name} – ${p.city} (${p.province}) (${u(`/progetti/${p.slug}/`)})\n${p.categoria} · ${p.tipologia}${p.year !== "—" ? ` · ${p.year}` : ""}${p.committente ? ` · Committente: ${p.committente}` : ""}\n${plain(p.intro)}\n\n${p.paras.map(plain).join("\n\n")}${p.list ? "\n" + p.list.flatMap((l) => l.items).map((x) => `- ${plain(x)}`).join("\n") : ""}${p.documento ? `\nDocumento: ${p.documento.titolo} (${u(p.documento.href)})` : ""}`),
     ...iniziative.map((x) => `## ${x.title} – ${x.place}${x.year ? ` (${x.year})` : ""}\n${x.text}`),
     `## Domande frequenti\n${faqGenerali.map((f) => `### ${f.q}\n${f.a}`).join("\n\n")}`,
     ...guide.map((g) => [

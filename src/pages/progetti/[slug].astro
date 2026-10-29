@@ -1,7 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import PageHero from "../../components/PageHero.astro";
-import Img from "../../components/Img.astro";
+import Galleria from "../../components/Galleria.astro";
 import Video from "../../components/Video.astro";
 import ProjectCard from "../../components/ProjectCard.astro";
 import { progetti, type Progetto } from "../../data/progetti";
@@ -16,9 +16,8 @@ export function getStaticPaths() {
 const { p } = Astro.props as { p: Progetto };
 const path = Astro.url.pathname;
 const crumbs = [{ name: "Progetti", path: "/progetti/" }, { name: p.name, path }];
-const VISIBILI = 12;
-const primo = p.gallery.slice(0, VISIBILI);
-const altre = p.gallery.slice(VISIBILI);
+// sezioni della galleria: quelle del progetto, oppure un'unica galleria
+const gruppi = p.gruppi ?? (p.gallery.length > 1 ? [{ titolo: "Galleria", testo: "", ids: p.gallery }] : []);
 const heroImg = media(p.cover);
 const fullHero = heroImg.w >= 1000 && !heroImg.portrait;
 const year = p.year.match(/\d{4}/)?.[0];
@@ -33,6 +32,7 @@ const work = {
   creator: { "@id": PERSON },
   ...(p.committente ? { funder: { "@type": "Organization", name: p.committente } } : {}),
   image: [p.cover, ...p.gallery.filter((x) => x !== p.cover).slice(0, 20)].map((id) => imageObject(id)),
+  ...(p.documento ? { associatedMedia: { "@type": "MediaObject", name: p.documento.titolo, contentUrl: abs(p.documento.href), encodingFormat: "application/pdf" } } : {}),
   spatialCoverage: { "@type": "Place", name: `${p.city} (${p.province})`, address: { "@type": "PostalAddress", addressLocality: p.city, addressRegion: p.province, addressCountry: "IT" } },
   keywords: [p.tipologia, p.categoria, p.city, "Matteo Casari architetto"].join(", "),
   ...(p.video ? { video: videoObject(p.video, plain(p.intro), year ? `${year}-01-01` : undefined) } : {}),
@@ -46,7 +46,7 @@ const seoTitle = [`${base} | Arch. Matteo Casari`, `${base} | Arch. Casari`, `${
 ---
 
 <Base footerCta={false} title={seoTitle} description={`${plain(p.intro)} ${p.tipologia} a ${p.city} (${p.province}).`} image={p.cover} overlay crumbs={crumbs} pageType="ItemPage" schema={[work]}>
-  <PageHero image={p.cover} split={!fullHero} contain={false} eyebrow={`${p.categoria} · ${p.city} (${p.province})${p.year !== "—" ? ` · ${p.year}` : ""}`} title={p.name} text={p.intro} crumbs={crumbs} />
+  <PageHero image={p.cover} split={!fullHero} contain={false} eyebrow={`${p.categoria}, ${p.city} (${p.province})${p.year !== "—" ? `, ${p.year}` : ""}`} title={p.name} text={p.intro} crumbs={crumbs} />
 
   <section class="container-site py-10 md:py-14">
     <div class="grid gap-10 lg:grid-cols-[1fr_2fr] lg:gap-16">
@@ -66,38 +66,40 @@ const seoTitle = [`${base} | Arch. Matteo Casari`, `${base} | Arch. Casari`, `${
           {p.paras.map((x) => <p set:html={md(x)} />)}
           {p.list?.map((l) => <>{l.title && <h3>{l.title}</h3>}<ul>{l.items.map((it) => <li set:html={md(it)} />)}</ul></>)}
         </div>
+        {p.documento && (
+          <a href={p.documento.href} download class="group mt-8 flex items-center gap-5 rounded-2xl border border-line p-5 transition-colors hover:border-ink md:p-6">
+            <span class="grid size-12 shrink-0 place-items-center rounded-xl bg-ink font-mono text-xs font-bold tracking-[0.08em] text-white">PDF</span>
+            <span class="min-w-0 flex-1">
+              <span class="block font-semibold leading-snug">{p.documento.titolo}</span>
+              <span class="mt-1 block text-sm text-stone">{p.documento.info}</span>
+            </span>
+            <span class="link-arrow shrink-0"><span class="hidden sm:inline">Scarica</span> <span aria-hidden="true">↓</span></span>
+          </a>
+        )}
         {p.video && <Video id={p.video.id} thumb={p.video.thumb} title={p.video.title} class="mt-8" />}
       </div>
     </div>
   </section>
 
-  {p.gallery.length > 1 && (
-    <section class="container-site py-10 md:py-14" aria-labelledby="galleria-title">
-      <h2 id="galleria-title" class="text-h3 mb-5">Galleria <span class="text-stone">· {p.gallery.length} immagini</span></h2>
-      <div data-lightbox-group>
-        <div class="grid grid-cols-2 gap-2.5 md:grid-cols-3 md:gap-3 lg:grid-cols-4">
-          {primo.map((id, i) => (
-            <button type="button" data-lightbox={id} class:list={["group relative block img-r bg-sand", i === 0 && "col-span-2 row-span-2"]} aria-label="Ingrandisci l’immagine">
-              <Img id={id} sizes={i === 0 ? "(min-width:1024px) 50vw, 100vw" : "(min-width:1024px) 25vw, 50vw"} class="zoom-img aspect-[4/3] size-full object-cover" />
-            </button>
-          ))}
-        </div>
-        {altre.length > 0 && (
-          <details class="group mt-3">
-            <summary class="flex cursor-pointer list-none justify-center [&::-webkit-details-marker]:hidden">
-              <span class="btn btn-primary group-open:hidden">Mostra altre {altre.length} foto</span>
-              <span class="btn btn-primary hidden group-open:inline-flex">Nascondi</span>
-            </summary>
-            <div class="mt-3 grid grid-cols-3 gap-2 md:grid-cols-5 lg:grid-cols-6">
-              {altre.map((id) => (
-                <button type="button" data-lightbox={id} class="group block overflow-hidden rounded-lg bg-sand" aria-label="Ingrandisci l’immagine">
-                  <Img id={id} sizes="(min-width:1024px) 16vw, 33vw" class="zoom-img aspect-square size-full object-cover" />
-                </button>
-              ))}
+  {gruppi.length > 0 && (
+    <section class="container-site py-10 md:py-14" aria-labelledby="galleria-title" data-lightbox-group>
+      <h2 id="galleria-title" class="text-h2 reveal">{gruppi.length > 1 ? "Le foto del progetto" : "Galleria"} <span class="text-stone">({p.gallery.length})</span></h2>
+      {gruppi.length > 1 && (
+        <nav class="mt-5 flex flex-wrap gap-2" aria-label="Sezioni della galleria">
+          {gruppi.map((g, k) => <a href={`#foto-${k + 1}`} class="inline-block rounded-full border border-line px-3 py-1.5 text-xs font-bold uppercase tracking-[0.08em] hover:border-ink hover:bg-ink hover:text-white">{g.titolo} <span class="text-stone">{g.ids.length}</span></a>)}
+        </nav>
+      )}
+      {gruppi.map((g, k) => (
+        <div id={`foto-${k + 1}`} class:list={["scroll-mt-28", gruppi.length > 1 ? "mt-10 border-t border-line pt-6 md:mt-12" : "mt-6"]}>
+          {gruppi.length > 1 && (
+            <div class="mb-5 flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2">
+              <h3 class="text-h3">{g.titolo}</h3>
+              <p class="max-w-xl text-[0.95rem] leading-relaxed text-stone">{g.testo}</p>
             </div>
-          </details>
-        )}
-      </div>
+          )}
+          <Galleria ids={g.ids} visibili={g.ids.length > 15 ? 10 : 15} />
+        </div>
+      ))}
     </section>
   )}
 

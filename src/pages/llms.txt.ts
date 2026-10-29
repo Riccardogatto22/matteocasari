@@ -14,7 +14,7 @@ export const GET: APIRoute = async () => {
 
 > ${site.description}
 
-- Titolare: Arch. Matteo Casari, nato a Mirandola nel 1978, laurea in Architettura all'Università di Firenze (2004), studio aperto nel 2007, consigliere dell'Ordine degli Architetti della Provincia di Modena dal 2025
+- Titolare: Arch. Matteo Casari, nato a Mirandola nel 1978, laurea in Architettura all'Università di Firenze (2004), iscritto all'Ordine degli Architetti della Provincia di Modena con il n. 678, studio aperto nel 2007, consigliere dell'Ordine degli Architetti della Provincia di Modena dal 2025
 - Qualifiche: ${qualifiche.join("; ")}
 - Indirizzo: ${site.address.street}, ${site.address.postalCode} ${site.address.city} (${site.address.province}), ${site.address.region}
 - Contatti: ${site.phone.label} · ${site.email}

@@ -21,6 +21,9 @@ export type Progetto = {
   paras: string[];
   list?: { title?: string; items: string[] }[];
   gallery: string[];
+  // gallerie divise per sezioni (se presenti sostituiscono la galleria unica nella pagina)
+  gruppi?: { titolo: string; testo: string; ids: string[] }[];
+  documento?: { href: string; titolo: string; info: string };
   video?: { id: string; thumb: string; title: string };
   servizi: string[];
   home?: boolean;
@@ -51,6 +54,45 @@ export const progetti: Progetto[] = [
     gallery: ["progetti/cippo-tre-martiri/prima-dopo"],
     servizi: ["progettazione-direzione-lavori-e-collaudo"],
     home: true,
+  },
+  {
+    slug: "cimitero-motta-cavezzo",
+    name: "Coperture del Cimitero di Motta",
+    city: "Cavezzo",
+    province: "MO",
+    year: "2026",
+    categoria: "Restauro e opere pubbliche",
+    tipologia: "Ripristino di coperture e lattonerie su bene vincolato",
+    committente: "Comune di Cavezzo",
+    cover: "progetti/cimitero-motta/drone-10",
+    intro: "Dopo il furto di tutte le lattonerie in rame, il progetto per rimettere in sicurezza le coperture di un cimitero monumentale del 1920, autorizzato dalla Soprintendenza.",
+    paras: [
+      "Il **Cimitero di Motta**, in via Nuova Molza a Cavezzo, corrisponde in gran parte al progetto del **1920** dell’architetto **Giacomo Masi**: un loggiato chiuso su tre lati in **stile dorico pestano**, con al centro una cappella a **pronao tetrastilo** e trabeazione a triglifi. Muratura in mattoni pieni faccia vista, pilastri quadrati di 50×50 cm, tetti a falde in tegole marsigliesi su orditura in legno. È un bene di interesse storico-artistico, tutelato dagli artt. 10 e 12 del D.Lgs. 42/2004.",
+      "Ad **aprile 2026** ignoti hanno asportato **tutte le lattonerie in rame** della copertura: canali di gronda, scossaline, converse di colmo e pluviali. Lo strappo ha danneggiato il manto in laterizio e le membrane impermeabili. Dopo le forti piogge del **18 maggio 2026** il sopralluogo ha trovato infiltrazioni attive nelle murature, l’intradosso dei portici deteriorato e i giunti di malta della trabeazione degradati: ogni ritardo esponeva il bene a danni irreversibili.",
+      "Incaricato dal **Comune di Cavezzo**, l’Arch. Matteo Casari ha redatto il progetto di ripristino delle coperture e delle lattonerie, **autorizzato dalla Soprintendenza ABAP** di Modena, Reggio Emilia e Ferrara il **3 luglio 2026** (art. 21 del D.Lgs. 42/2004), e ne è il **direttore dei lavori**: su un edificio vincolato la direzione spetta a un architetto, come prevede l’art. 52 del R.D. 2537/1925.",
+    ],
+    list: [
+      { title: "Le prescrizioni della Soprintendenza", items: ["Manto di copertura in **tegole di laterizio**, al posto delle tegole in cemento colorato proposte", "Linee vita **non a paletto** e a basso impatto visivo, con ganci sottotegola e rasocoppo"] },
+      {
+        title: "Gli interventi",
+        items: [
+          "Nuove lattonerie in **acciaio zincato preverniciato color testa di moro**: canali di gronda, scossaline, converse e pluviali",
+          "Rimaneggiamento dell’intera falda, circa **1.050 m²**, e sostituzione delle tegole rotte su circa **260 m²** con marsigliesi in laterizio",
+          "Nuova membrana traspirante sottotegola su circa **155 m²** e stuccatura di colmi e displuvi",
+          "**4 linee vita di tipo C** (UNI EN 795:2012), una per corpo di fabbrica, con ganci in acciaio inox AISI 304",
+          "Ponteggi perimetrali su circa **1.200 m²** e ripristino con malta di calce di intonaci e tinteggiature di portici, cornicioni e trabeazione",
+        ],
+      },
+    ],
+    gallery: [],
+    gruppi: [
+      { titolo: "Il complesso prima del furto", testo: "Lo stato del cimitero documentato nella relazione: copertura integra, lattonerie in rame e portici colonnati.", ids: serie("progetti/cimitero-motta/prima") },
+      { titolo: "I danni dopo il furto", testo: "I sopralluoghi del 7 aprile e del 19 maggio 2026: gronde senza canale, converse asportate, infiltrazioni nei portici.", ids: serie("progetti/cimitero-motta/danni") },
+      { titolo: "Le coperture viste dal drone", testo: "Il rilievo dall’alto delle falde e delle cappelle, base del computo degli interventi.", ids: serie("progetti/cimitero-motta/drone") },
+      { titolo: "Il cantiere", testo: "Il porticato con i ponteggi durante i lavori, ottobre 2026.", ids: serie("progetti/cimitero-motta/cantiere") },
+    ],
+    documento: { href: "/documenti/relazione-tecnica-cimitero-motta-cavezzo.pdf", titolo: "Relazione tecnica di progetto", info: "PDF, 12 pagine, 3,5 MB" },
+    servizi: ["progettazione-direzione-lavori-e-collaudo"],
   },
   {
     slug: "cimitero-san-possidonio",
@@ -438,8 +480,17 @@ export const progetti: Progetto[] = [
     paras: [
       "Restauro e ristrutturazione di un **edificio cinquecentesco** destinato a servizio di catering. La villa fu dimora temporanea della **nobile famiglia Molza**, proprietaria terriera tra Bomporto e Modena; vi soggiornò per anni **Francesco Maria Molza**, scrittore e poeta accreditato presso la corte dei Papi.",
       "Si trova nel Comune di Bomporto, in zona agricola vicino alla frazione di Solara, a poca distanza dalla Strada Provinciale Panaria Bassa e facilmente raggiungibile da Modena, Mantova, Bologna e Ferrara. L’edificio si sviluppa su tre piani: seminterrato, piano rialzato (piano nobile) e sottotetto.",
+      "Nel **PSC di Bomporto** la villa rientra tra i **principali complessi architettonici storici** del territorio rurale. Le foto del cantiere documentano le sale e le cantine con le **murature in mattoni a vista**, oggi illuminate dal basso per gli eventi, lo **scalone esterno** e le **vasche d’acqua** in laterizio, il muro di cinta e il **viale d’ingresso** con i pilastri rossi del cancello.",
+      "Nella villa è conservato un **plastico in legno dipinto** dell’edificio, che si smonta in più parti: lo studio lo ha fotografato pezzo per pezzo, dalla facciata con l’orologio al torrino d’altana, fino al salone interno con la balaustra circolare.",
     ],
     gallery: serie("progetti/villa-molza/foto"),
+    gruppi: [
+      { titolo: "Il progetto", testo: "La facciata cinquecentesca e i render del restauro.", ids: serie("progetti/villa-molza/foto") },
+      { titolo: "Esterni, scalone e vasche", testo: "Il prospetto rosso, lo scalone in mattoni, le vasche, il muro di cinta, i cippi e i frammenti di colonne in pietra del giardino.", ids: serie("progetti/villa-molza/esterni") },
+      { titolo: "Interni e cantine", testo: "Le sale e le cantine in mattoni a vista restaurate per il catering, i bagni in vetro e le demolizioni prima dei lavori.", ids: serie("progetti/villa-molza/interni") },
+      { titolo: "Il viale d’ingresso", testo: "Il viale con il filare di pioppi e i pilastri rossi del cancello, durante i lavori.", ids: serie("progetti/villa-molza/viale") },
+      { titolo: "Il plastico in legno", testo: "Il modello in legno dipinto della villa, fotografato smontato e ricomposto.", ids: serie("progetti/villa-molza/plastico") },
+    ],
     servizi: ["progettazione-direzione-lavori-e-collaudo"],
     home: true,
   },
@@ -588,5 +639,8 @@ export const iniziative = [
     text: "Relazioni tecniche e piani di sicurezza per manifestazioni all’aperto con aree di pubblico spettacolo fino a 200 persone.",
   },
 ];
+
+// con le gallerie divise per sezioni, la galleria completa (conteggi, schema, sitemap immagini) è la loro somma
+for (const p of progetti) if (p.gruppi) p.gallery = p.gruppi.flatMap((g) => g.ids);
 
 export const progetto = (slug: string) => progetti.find((p) => p.slug === slug);

@@ -228,7 +228,7 @@ export const guide: Guida[] = [
       { t: "R.D. 23 ottobre 1925 n. 2537, art. 52 (professioni di ingegnere e architetto)", url: N("stato:regio.decreto:1925-10-23;2537") },
     ],
     servizi: ["progettazione-direzione-lavori-e-collaudo"],
-    progetti: ["restauro-cippo-tre-martiri-cavezzo", "villa-molza-bomporto", "cimitero-san-possidonio"],
+    progetti: ["cimitero-motta-cavezzo", "restauro-cippo-tre-martiri-cavezzo", "villa-molza-bomporto"],
     img: "progetti/palazzina-via-tassi/render-04",
     pubblicata: OGGI,
     aggiornata: OGGI,

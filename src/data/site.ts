@@ -23,7 +23,7 @@ export const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encode
 
 // Qualifiche elencate nella pagina "Chi sono" del sito originale
 export const qualifiche = [
-  "Architetto iscritto all’Ordine degli Architetti PPC della Provincia di Modena",
+  "Architetto iscritto all’Ordine degli Architetti PPC della Provincia di Modena (n. 678)",
   "Tecnico abilitato in acustica ambientale",
   "Coordinatore della sicurezza nei cantieri edili in fase di progettazione ed esecuzione",
   "Garden designer",

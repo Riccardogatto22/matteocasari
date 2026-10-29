@@ -1,6 +1,6 @@
 // Genera le immagini del sito dalle foto ORIGINALI di matteocasariarchitetto.weebly.com
 // (versione "_orig" a piena risoluzione, scaricata in .media-cache/; mappa in scripts/media-sources.json).
-// Fonte unica: il sito originale dello studio (nessun materiale da altri siti).
+// Fonti: il sito originale dello studio e il materiale fornito direttamente dallo studio (nessun materiale da altri siti).
 //
 // Per ogni immagine: WebP a 480…2000 px (mai ingrandite), placeholder sfocato (LQIP), colore dominante.
 // Output in public/media/, manifest in src/data/media.json.

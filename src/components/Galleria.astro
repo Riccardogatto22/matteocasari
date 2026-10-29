@@ -1,0 +1,38 @@
+---
+// Galleria a righe giustificate: ogni foto mantiene le proporzioni e ogni riga riempie tutta la larghezza
+// (nessun riquadro vuoto in fondo). Oltre `visibili` foto, il resto si apre con "Mostra altre".
+import Img from "./Img.astro";
+import { media } from "../lib/media";
+
+interface Props {
+  ids: string[];
+  visibili?: number;
+}
+const { ids, visibili = 12 } = Astro.props;
+const primo = ids.slice(0, visibili);
+const altre = ids.slice(visibili);
+const ar = (id: string) => Math.min(Math.max(media(id).ratio, 0.6), 2.4).toFixed(3);
+---
+
+<div class="jgal">
+  {primo.map((id) => (
+    <button type="button" data-lightbox={id} style={`--ar:${ar(id)}`} class="group block overflow-hidden rounded-lg bg-sand" aria-label="Ingrandisci l’immagine">
+      <Img id={id} sizes="(min-width:1024px) 34vw, (min-width:768px) 45vw, 60vw" class="zoom-img size-full object-cover" />
+    </button>
+  ))}
+</div>
+{altre.length > 0 && (
+  <details class="group/more mt-2.5 md:mt-3">
+    <summary class="flex cursor-pointer list-none justify-center [&::-webkit-details-marker]:hidden">
+      <span class="btn btn-primary group-open/more:hidden">Mostra altre {altre.length} foto</span>
+      <span class="btn btn-primary hidden group-open/more:inline-flex">Nascondi</span>
+    </summary>
+    <div class="jgal mt-2.5 md:mt-3">
+      {altre.map((id) => (
+        <button type="button" data-lightbox={id} style={`--ar:${ar(id)}`} class="group block overflow-hidden rounded-lg bg-sand" aria-label="Ingrandisci l’immagine">
+          <Img id={id} sizes="(min-width:1024px) 34vw, (min-width:768px) 45vw, 60vw" class="zoom-img size-full object-cover" />
+        </button>
+      ))}
+    </div>
+  </details>
+)}

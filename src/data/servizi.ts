@@ -121,7 +121,7 @@ export const servizi: Servizio[] = [
       { q: "Lo studio fa anche direzione lavori?", a: "Sì: direzione lavori generale e direzioni specialistiche, con riunioni settimanali, controllo di materiali, tempi e costi, contabilità di cantiere e assistenza fino al collaudo e alla chiusura dei lavori." },
       { q: "Che tipi di collaudo vengono seguiti?", a: "Collaudi amministrativi, tecnico-funzionali e collaudi delle strutture in calcestruzzo, legno o acciaio, anche in corso d’opera." },
     ],
-    progetti: ["dehor-chiosco-kakao-san-felice-sul-panaro", "cimitero-san-possidonio", "muro-di-cinta-via-smerieri-mirandola"],
+    progetti: ["cimitero-motta-cavezzo", "dehor-chiosco-kakao-san-felice-sul-panaro", "muro-di-cinta-via-smerieri-mirandola"],
   },
   {
     slug: "architettura-dinterni",

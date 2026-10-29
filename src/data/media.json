@@ -591,6 +591,523 @@
   "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQBACdASoYAA4APu1iqU2ppaQiMAgBMB2JYwDCoMgDA1kgkK8J+0rIAAD+0wQi66DbCLcxKIhpkgXvy4xiVgEjd5ZoWaud3B+MDSJrlk4Jpa+IyYN4o4XBbn8rwobVnfZmrIe9EAAAAA==",
   "color": "rgb(200,200,200)"
  },
+ "progetti/cimitero-motta/cantiere-01": {
+  "w": 5712,
+  "h": 4284,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): il porticato con i ponteggi durante i lavori, ottobre 2026",
+  "src": "cimitero-motta-cantiere-01.jpg",
+  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACQBQCdASoYABIAPu1mqk8ppaOiKA1RMB2JYwCdMsdBxDGc6e6I/9c+iT2ahzUnX3Zq4ffhAAD2RDgwd/S0IqXM6aU3FC5Ll39i17h+ZztRLR6DF5tkKhwzCnE6k2YqZA3lAsl4uoYOiH0M1gh93ovlCEs2ir5kfm7/3N/YIbkPMmxRL+YJD/Iu15hVDU+D6zm8VUs7xjBIazR0hBwAAA==",
+  "color": "rgb(216,232,248)"
+ },
+ "progetti/cimitero-motta/danni-01": {
+  "w": 900,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): gronda completamente priva del canale in rame, tavolato e membrana esposti",
+  "src": "cimitero-motta-danni-01.jpg",
+  "lqip": "data:image/webp;base64,UklGRlABAABXRUJQVlA4IEQBAADwBwCdASoYACsAPu1srlIppaQipWsxMB2JZgCdMoHgd58xTRqlFwAT4onFSyddeBPdjKrLyNq5yi071rfvddiDX6rQ3X8sAAAA/urYgbn66yORAF3TaesFmGQp5B5E0Jup3AOU+/636DNR91FFe92194eUb6Qs9ioe54XQHZUWX58eZI5LOFI3zApck0pM1JrBl1zEoW9hsgepjA6FTQ+kLtIxTzO3F5ATn5nrsXJnRZG3SNaRBZ8OKqrUyssd+r2u7pilFn9DqlpfvwidJ/oSdIb4/c43UpPzQqgcla0BWkDS3nPUjwyAYXrp+mbdIXvTRFr41vy7eH1VKutRS09edycr+SbffUA0Jt8XtLODhzkN3LXnkJ1RtfIE4UJ9vqdjmkhjkH55h4KIGIPr4wUqaDYADIoIrD0gj6tFvuNv5F2AAAA=",
+  "color": "rgb(24,24,24)"
+ },
+ "progetti/cimitero-motta/danni-02": {
+  "w": 900,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): mantovana divelta dopo il furto delle lattonerie in rame",
+  "src": "cimitero-motta-danni-02.jpg",
+  "lqip": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAAAwBgCdASoYACsAPulipU2pJaOiNVgIASAdCWIAwZBv6ImAd//0f+4s/pJnjHdvXuMiMUuEHoX7cOAAAP5sHfqHWe0MoljuuPg6c+5tFP9xGYGeI/IRXDWzZFAoeYzlTMTqJpscKT4fLT2Qzkn178zkmRRCR5rI22YB3pD5MwpngG73oevd9MxhnwWXKSsQ2+TVptPGurvgXL1GsrvEqK68r9GqvYn2iuAX01KD6Rce8iiNW+NzmjNLECGmNthlUdsFYhXb8ta2xvOleh0Ys8RDET2stYg+dzXN+bC/mtz8EJO5CBaGX5/tyrMeOAgF+EaxEQAA",
+  "color": "rgb(168,168,152)"
+ },
+ "progetti/cimitero-motta/danni-03": {
+  "w": 900,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): gronda priva del canale in rame con la membrana lacerata",
+  "src": "cimitero-motta-danni-03.jpg",
+  "lqip": "data:image/webp;base64,UklGRkwBAABXRUJQVlA4IEABAABQBwCdASoYACsAPu1urlCppqQiqqgBMB2JaAC+gUE7AZ5mKJleEqFXNuBt+FEL9mex/iGZAxB5LUJ0m5PyBnOx+xw4AOj9ldrb2Wkaxe/uRcC42/097Kig49400psmfcs4ceA+NSJ7o2r7lA53M4A2XmpDE798dSx9PZseT7KihAPHFcxaM+dzGLG0i6t9LRm4EKszFAqQRrYAiexyiiyVWDzndNQLuBxC6zlPYwHPsOxpM4iUXgQlrcpFEVH7Sw8MqIcysRIPJKAOIcIKvin58atHQzrjaGXTBSZ8q6QC3DPWtT0zuZjysrjb7FmzouRPmn9UypsmZD6DYBJkTYUnkjVNog9L7TgjMDtqGdg5gnXC/m1erkEtknH1rESqIPiCUwndGyMBjfGvZMvynTupC6qZh+uJlUDHYi7JA8iAAA==",
+  "color": "rgb(216,136,104)"
+ },
+ "progetti/cimitero-motta/danni-04": {
+  "w": 900,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): canale di gronda asportato, guaina e sottomanto visibili",
+  "src": "cimitero-motta-danni-04.jpg",
+  "lqip": "data:image/webp;base64,UklGRjABAABXRUJQVlA4ICQBAADQBgCdASoYACsAPu1kqU2ppaQiMBVdUTAdiWYAxQd3TJG6IJQi3qOmdyavhqognC0OrPhR1TBW9517n/TaAAAA7ofin+epkc04arNr6iOTr543jWzUpdwt+fvvT9NLG8HHH7kJwfsoN8JtDnoE/Ku6cZ/XskOXk1rKczyamTzxkmcX0ejI7Ar3xrfVAt3bvP6FmDzWilxyWI6FENs+yNP7IHpLmkW+/fGJ1Ln/t7FbWtTP8sM8diHqOnRXEKWFX1Yf53ksjoRf9mQUwSKmtybusns38VNWjBkzBT4SrKO+ver7dAfEpcTjTit2Gk0zFQ8bXx+832dgnh6r4Az1wTE1FK5NX7twIwGFj7MnXKfh1ZtxVrcFlBU+f5P4KABglAKdYAAA",
+  "color": "rgb(56,56,56)"
+ },
+ "progetti/cimitero-motta/danni-05": {
+  "w": 900,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): scossaline e converse asportate, intonaco e laterizio danneggiati",
+  "src": "cimitero-motta-danni-05.jpg",
+  "lqip": "data:image/webp;base64,UklGRlwBAABXRUJQVlA4IFABAADwBwCdASoYACsAPu1qrVEppaQiqrgKATAdiWwApbLydZu0ogJlZne3lwpb+EaafkEhfc5Z/9kEEPho5MhGYubdVuKpHR3VRSAA/pFYNPQKXAzahpX8vldHhik/PfJtOiCoH3pA4KpbkfrxXzvmQ0x7u9/u43or+78pgAmYTMA4yqTH7MjfjMjOpRwGMfsBVEGjKSSX0p1XNaoNU9hKKXcrCj3x+KwBTzkbzhXBdHTeiJHjXpO3/smEfbNJuiG5J44RLIeEAXPb50iuCTSFo8V58duEnjJ8pAgDERTj2LVQ+SeD0UAK1njsW0HhhEAfCygY2hsmuu1l04/OjRCqrAKKDY8pdZPAwFpTdr9KCHpdr0Qx9xiyjgcD7cWKuz6qOOnIOjJDDAUc3Oyp7LgYL9T/LUhEGDJlyIEdaGSxgGQcsBPBlF2rE060pGPlGNVcAAA=",
+  "color": "rgb(24,24,24)"
+ },
+ "progetti/cimitero-motta/danni-06": {
+  "w": 900,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): scossalina divelta e tegole spostate vicino a una finestra",
+  "src": "cimitero-motta-danni-06.jpg",
+  "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAABQBgCdASoYACsAPu1oq1AppaOiqrgMATAdiWUAyMtfsRwGdE8b9kEgqh2nh5qu84NtnSp691HZeIpgAAD+1gXDFFH4Dl85LCAxtQcByK8WnDaLuB5XQp+VkX8ERIi+UHDfYlkmDfkefT37u1yZ64GjwVU5YgMzMz01dbksEInqNNOYCnYTcD9YlvhyCfAU0voB5AgfmU3dvIIZG9BqMZmQxrAlRrGG5ST/2X2gX/NTHiHvdvswM/oHr4LUQ/pePG1mzxX9+xuJ3r9qjuUTQv3eIAAAAA==",
+  "color": "rgb(184,184,168)"
+ },
+ "progetti/cimitero-motta/danni-07": {
+  "w": 900,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): raccordo tra due falde con le converse asportate, punto vulnerabile alle infiltrazioni",
+  "src": "cimitero-motta-danni-07.jpg",
+  "lqip": "data:image/webp;base64,UklGRlYBAABXRUJQVlA4IEoBAACwBwCdASoYACsAPu1eqU4ppKOiMBVdUTAdiWwAt+tr98J/1NKKpMF9fvX9cgLST2sbo0vjV6+xlKxZ4XLcWO2ruo1eeweAAOSqAN+5ZI+J9D4x4aF+r4T8gOL58VYPJXXyzd7WBUWJ9oN+IpGrwSNj7Y5J7c5QgtqK6EzMpGRRPTmGTYotgT4k7SSTEM4a4hBXqMqnFIigS+8pHLOO9XYEX06LSY8pYzY2GuZa5idaH0pthh0G3t/ClXQcRmX4UdMkZjtdOqAtuaWfVAlraRaUHLAnDhR/qgf2hXDT12wQZf5h7Uqcuk7rSOpU+Vqj3JfEL7KfbM9g4354v+4VRtrVhGo+L93m2tWJw8j/MNuZWCsaHEbiV3mp75EXAmK7z+OzrAm7G5YrtNNZcIREbn2Gh7cbFM+UUetDSthKgYnL2ZPD9KdzhcRnAAA=",
+  "color": "rgb(24,24,24)"
+ },
+ "progetti/cimitero-motta/danni-08": {
+  "w": 900,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): angolo di gronda con la scossalina divelta e il tavolato ligneo esposto",
+  "src": "cimitero-motta-danni-08.jpg",
+  "lqip": "data:image/webp;base64,UklGRjYBAABXRUJQVlA4ICoBAAAwBwCdASoYACsAPu1srVEppiQiqrgKATAdiUAWo32HfQKgad45gwIyvd5o1ktmhk0+n3S7drMi7njmVRZWY6mDAAAA/I/NzNilui52tpOe9E5Wo51la8+KYG7FlOVuQPgqG8S5ftK3sseyzOxjrLwIP5mPSzBvJ71Yh81x/HTfAm8+/OQxREBgIbKNKTEm5sXz0vWttLyhQ+G1JbgVRjjdNbK1f7JbtytuDD0M3IlMBb2N+iLTlEd6wt4MusSoGCtTf3avp6sZBiYIMBGxZP1pGPlb3RRsGUb101/W9acittfrfw3rpziPhJW9soQ4IKwQFXnLrQs7b5xfFdR2uYGydgJ5GXMSTpwhABOsDhTnZXFw+uQtx2cx3KFIR7XPsvPbSjFpkWfHoAAA",
+  "color": "rgb(88,88,88)"
+ },
+ "progetti/cimitero-motta/danni-09": {
+  "w": 900,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): dettaglio dell'angolo di gronda, tavolato e membrana in precario stato di conservazione",
+  "src": "cimitero-motta-danni-09.jpg",
+  "lqip": "data:image/webp;base64,UklGRkwBAABXRUJQVlA4IEABAABwBwCdASoYACsAPu1srVIppaQipWsxMB2JZACdM1egzShDNnCELCqCnrIHNIgIGhvX6qoya8spK6Eq8qrgs3WBqcTgAAD+56iDoSlIfQrpaNvYqWRyEkDBzhvvaaye39TUAT5O37bAAua9xU3IGGonvTcH7lRlIumDp53esYD6v0ACAt8UAS3u9gx7AVAjjnhZ9FIT33WW7fr8ObsUYWnFiDe1F+484CZ2V0zyDjCQmg7jUJyxpnLx7IZfiYFPb46mdcZe05sYD7QeKCloVOkqPaIk5SDSteiPwsfWR/iCA5tQSulaewjxvmqwoki20QH0An5ZJs07Tx4ttjwczS3cZFt3NcbPMJxFCBqSlLqvbkCokrQOHGj+SGSeC9YRBVHjrceFynq2ttBEYO4FLGP4nvcN4ejGGhyXLVgqgGAAAA==",
+  "color": "rgb(24,24,24)"
+ },
+ "progetti/cimitero-motta/danni-10": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): il porticato con tavolato ligneo e membrana esposti dopo le piogge del 18 maggio 2026",
+  "src": "cimitero-motta-danni-10.jpg",
+  "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBACdASoYAA0APu1iqk4ppaQiMAgBMB2JbACdMoMYADu+ANPg1EAtb9wA+8NAFQ6trsHGs9slJT6Vcp1Qffp/lgpvHW2fj2jO8HxmvgDdGCpvGnWRhs3ZGNKEPZME0zWQY/QJiWLiwo01c5mVUZHVPdevoPwhDZ+aMzHbmjLm7lL4wgs6YNNGAAA=",
+  "color": "rgb(104,168,232)"
+ },
+ "progetti/cimitero-motta/danni-11": {
+  "w": 404,
+  "h": 416,
+  "widths": [
+   404
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): intradosso del porticato con infiltrazioni e intonaco deteriorato",
+  "src": "motta-relazione-p6_1.jpg",
+  "lqip": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAACQBQCdASoYABkAPu1aq02ppKQiMBgMATAdiWIAuwWoBd59dh4uPyspLfUmU94RQ3r5OpVUAAD31CWtzLChqaDmRYa1m6mZ3Fe4r9Iq3xMuJtTHkP+tx5cKKvpPYYS/sebEui3XjeNZE0a+SVziT647fDfjWDHh5M7Ikufjzs6HP+t8/rt0XLf34NEdfLbr7epMkvWrMNQI2iNNrSYzjieUv/eK31nPw9YQZ7MGKwEtMv8/VeXzcxi+NdoG4+XI0HNw8CrAAAA=",
+  "color": "rgb(200,200,184)"
+ },
+ "progetti/cimitero-motta/danni-12": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): fronte colonnato con dilavamento della muratura e accumulo d'acqua in copertura",
+  "src": "cimitero-motta-danni-12.jpg",
+  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JQBOgA6dnzCoDwhHAOrdeQAD+uYhO1AoeF6ghuM4yINUQGlXnOV8jPh6oVE6q7jsXx1g2CIuiIQWlQyzuhYKq33KAazepJJI/kft3Q71pZNMRE+iBzvS/lOIKFU9iSAr7L5RbhUBcASmryrdh+Vk17trp9Q/sOROVpZQLSXPgHKliY9AAAA==",
+  "color": "rgb(88,56,40)"
+ },
+ "progetti/cimitero-motta/danni-13": {
+  "w": 900,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): l'intradosso del portico con le macchie delle infiltrazioni",
+  "src": "cimitero-motta-danni-13.jpg",
+  "lqip": "data:image/webp;base64,UklGRhwBAABXRUJQVlA4IBABAACQBgCdASoYACsAPu1epE2ppKMiMBqtUTAdiUAXnBAvQ1kMC9/d01/mT8l+Ypdaen/rKY2oTrzsqxVdUilAAN2Qx4MNfyjNlZVXrcAwxKe80l04WPhsK0xaE+q65gzZ2Kms5mOiWu8v9wT3LJOlUqo2JLQ6Zd+NBH7xQWT4LvPWZK1K3P/vdEhYmzxjSATMgHGfN7pgBTKl0fMeSuEpXYFCGREq9eIgj4fB29+GOi46odc0S4wASDhxr0pmKN5U+Pql/geKix5pjcyIfBGzoMCHqH8S/TkBdxzzh0P5VTsB/ex+nRfW206NcefX+iq+1dpEILMbZfQjAJjPwsyqVbp/uRMuAH74Jgb+LxGZ1k3gAA==",
+  "color": "rgb(200,200,184)"
+ },
+ "progetti/cimitero-motta/danni-14": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): la trabeazione in mattoni del portico vista dal basso",
+  "src": "cimitero-motta-danni-14.jpg",
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABwBACdASoYAA0APu1orU2ppqSiMAgBMB2JagCdMoMiAJBz/4Dx7sjee23zAAD+2r3/CWfvHTTXSAeVgiiwTi6+fSK4D4Cb6fTU6rBDxR9DF1TUOMkEME6x/UgKAAAA",
+  "color": "rgb(72,152,248)"
+ },
+ "progetti/cimitero-motta/drone-01": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista dal drone del complesso con le ali porticate e il campo interno",
+  "src": "cimitero-motta-drone-01.jpg",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADQAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JZQC7ACGwatvAe4m8cCAA/s0EmHwQ1Cei3O9d/2VjtlEon5DVcHo2wCZcg30Q1SRRg406qHuNLv1rCYIyMs5SvbS6dUrNr9Jb26QOZU49/UEooGWTTl9ffyDLHI/5HRVJ0AAA",
+  "color": "rgb(168,168,168)"
+ },
+ "progetti/cimitero-motta/drone-02": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista dal drone dell'ala porticata e delle cappelle laterali",
+  "src": "cimitero-motta-drone-02.jpg",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADQAwCdASoYAA0APu1iqU2ppaQiMAgBMB2JQBdgA242zaVMZlM7egAA/s3vtjfA4mnzcfBK58b5AZvHVEC9czlhNC/YbRkE4M25ZFBheuYcB4cx/az9Or6phrJAhpIV07JxJc/OuMuzv6KG8nqzmQl7q3HPV+QkkKUzwAAA",
+  "color": "rgb(152,152,152)"
+ },
+ "progetti/cimitero-motta/drone-03": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista dal drone della copertura in tegole marsigliesi dell'ala d'angolo",
+  "src": "cimitero-motta-drone-03.jpg",
+  "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwAwCdASoYAA0APu1mqk4ppaOiMAgBMB2JZACdAB04jvvx3tuPtipAAPqSVE4FdoI4DYI36W4a+Kim41aBFxKhiqjnIVeF5Zc+bDXMH0QaZtCQnqgFXl+f3Gthdmz9JXZPp5eJ0CBsotEbtlSCAAAA",
+  "color": "rgb(184,168,152)"
+ },
+ "progetti/cimitero-motta/drone-04": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista dal drone del lungo corpo porticato e della sua copertura a falde",
+  "src": "cimitero-motta-drone-04.jpg",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoYAA0APu1iqU2ppaQiMAgBMB2JQBOgBGBEx3XwnLnNjy6JAAD+pX5MBZiTDF6vevkvT3o0dbgt/QQ5lzzquLNpmUqR3tvMAQ1/a2FHHi34l92aAViJRdcTszHrQwS1deGuWvXoeU2pjHjMAzOsK/V9oghwaAAA",
+  "color": "rgb(152,152,152)"
+ },
+ "progetti/cimitero-motta/drone-05": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista dal drone del fronte esterno in mattoni e della copertura",
+  "src": "cimitero-motta-drone-05.jpg",
+  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoYAA0APu1iqk4ppaQiMAgBMB2JQBOmUABwTn15o6cffIcwAO/hub6AsTSKFJSxd5Q/ACfKuAOT0YdQjzRE/xfkrZzjIpV6CSHLqmkfFOPhXJhjOLK8xdd229xKIhJgJ8+rou4q2m7Ya6UAPpyQAA==",
+  "color": "rgb(152,136,136)"
+ },
+ "progetti/cimitero-motta/drone-06": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista dal drone della cappella centrale con il lucernario e le falde",
+  "src": "cimitero-motta-drone-06.jpg",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADQAwCdASoYAA0APu1kqk4ppaQiMAgBMB2JQBadA3C8oKygOMXKxAAA8UE9ORETQ3VDNMu4USWJLgkk14dIKPB8DAyXycSQ7ODl2Scl+viAX3qh8X3SW/lZaPqf7Z4Na94y07ImkMEPZLm8v6zKSKebw2HVpHn7nwy0SgAA",
+  "color": "rgb(24,40,40)"
+ },
+ "progetti/cimitero-motta/drone-07": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista dal drone dell'ala porticata verso il bosco",
+  "src": "cimitero-motta-drone-07.jpg",
+  "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQAwCdASoYAA0APu1mqk4ppaOiMAgBMB2JYgCsACHcUt/qJgSz9oAA+7fcz41u721MaIKwC+07DdgOw+Iwb0XveAa5EwXTJhJ/77O+wHOHfE7cAq7o/A5DwkqwwNxYNKgh6Aq3jU9VzGE8tOHUAAAA",
+  "color": "rgb(40,72,56)"
+ },
+ "progetti/cimitero-motta/drone-08": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista dal drone della cappella a pronao tetrastilo e del portico",
+  "src": "cimitero-motta-drone-08.jpg",
+  "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASoYAA0APu1kq04ppaQiMAgBMB2JYwCdAB83NTxw0+306yIAAPna1F9wGF5BxsduSoZpM6diOCE/9V2tBB8RjN7/s8tvi/2qbXZ08p4T0CaOFs1aGm5zl6JEAQ4JCGwft1AAAA==",
+  "color": "rgb(168,168,152)"
+ },
+ "progetti/cimitero-motta/drone-09": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista dal drone della copertura della cappella e delle ali porticate",
+  "src": "cimitero-motta-drone-09.jpg",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JQBOgA79RpZ1NQeIZq3I2AAD+40oolM4BGh22OBNJXWHCSBpsJ5Bh6jrL2JqF0TT7+2fTnaagyYd/TbdoN9+ezI6XQUq3un6ILRgVrqkmkqj+EQRJxuAt2UW1QNQpY3BGIuAA",
+  "color": "rgb(152,152,152)"
+ },
+ "progetti/cimitero-motta/drone-10": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista dal drone del fronte interno con la cappella centrale",
+  "src": "cimitero-motta-drone-10.jpg",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACwAwCdASoYAA0APu1iqk2ppaQiMAgBMB2JQBOgAeLe2vONdPSx2AD+uwjWV1HXqh3lA4nMeHqJHQLHdbDP1aIBsgMjz+tqcELGR9SVVZ7cBgfDHfeOzvq0uX1auPskTFiAxl3CFSGU0XDkfxO01PRJDUfS+Iu2NgmzzrAA",
+  "color": "rgb(184,168,168)"
+ },
+ "progetti/cimitero-motta/drone-11": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista dal drone del complesso porticato chiuso su tre lati",
+  "src": "cimitero-motta-drone-11.jpg",
+  "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAACwAwCdASoYAA0APu1kqU4ppaOiMAgBMB2JYwC06CHVa+fWu0A7AAD+urjJPhxgV2hMQixcqPPjY9CFW/dJdMABjmpN2GF2ehLs8OO5tfT8gGgjJDLGGwZ22Kbz07cGubWgNDx5e9ODrfHRgFIagg7a8AA=",
+  "color": "rgb(56,72,72)"
+ },
+ "progetti/cimitero-motta/drone-12": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista dal drone dell'ala d'angolo e del campo comune",
+  "src": "cimitero-motta-drone-12.jpg",
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADQAwCdASoYAA0APu1krU2ppaSiMAgBMB2JYgC06B7HTcc0EzRlfAAA+or+am3wi3MgIxodLR4tkRfOBmrQgeOrd4h0gZjG0JX3UF5rxObarJE2TMBcd0ihcV2rs5dYUmrH3g/0gDZeghG70iAHD8jJ5bRMzEJyfK88PeVFcYboAA==",
+  "color": "rgb(152,152,152)"
+ },
+ "progetti/cimitero-motta/drone-13": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista dal drone del portico centrale e della cappella",
+  "src": "cimitero-motta-drone-13.jpg",
+  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACQAwCdASoYAA0ALrV2u12jqampiYC0SyAFYAHok4L4JyDTbNqAAP0sMn7d1ZMvCXpKh3PglZHrAvYnGkFNuFM2+E7jCaL+OXzEbw3qutBaZWS3SDHGhnZl9TcbxLwNqX7I/q+XxkpQZq1chKNR38Z5mUBwAA==",
+  "color": "rgb(168,152,152)"
+ },
+ "progetti/cimitero-motta/drone-14": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista dal drone del fronte esterno sul lato della campagna",
+  "src": "cimitero-motta-drone-14.jpg",
+  "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACwAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JYgCdABhB3Lrl7EZbgADK8Y0BKyZdh/N5saVmeLAu0u1Mn6JAb/tQ5PlN5qd1VqjnhwW5g5Hw8EJC7zBLj0hDuQATbAzOLR+wAA==",
+  "color": "rgb(168,168,168)"
+ },
+ "progetti/cimitero-motta/drone-15": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista dal drone della copertura della cappella e delle ali laterali",
+  "src": "cimitero-motta-drone-15.jpg",
+  "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JQBhQAuS514pQ47sqWAAAzIFqU9x/np8VD04NNFtgPNxgFh/w1zeiJEHw/kuMqKAl6qdmgQIHOQI7dkTct5Z9PcNnIkCMWumORUvNCtlp37Bj+OGaRczJy4KIjKAA",
+  "color": "rgb(24,40,40)"
+ },
+ "progetti/cimitero-motta/drone-16": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista dal drone della falda dell'ala porticata",
+  "src": "cimitero-motta-drone-16.jpg",
+  "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAwCdASoYAA0APu1oqk6ppiQiMAgBMB2JQBWGUABweF9aOIxuwADN4JDu1zp6jzA6GnuurYtzzOkeq6CJpGQlytcRZO4+xPippjHNuzECmWkP902FU6LPQAA=",
+  "color": "rgb(168,152,152)"
+ },
+ "progetti/cimitero-motta/prima-01": {
+  "w": 1275,
+  "h": 430,
+  "widths": [
+   480,
+   800,
+   1200,
+   1275
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista frontale del complesso con la cappella centrale e i portici colonnati, prima del furto",
+  "src": "motta-relazione-p3_0.jpg",
+  "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASoYAAgAPu1iqk4ppaQiMAgBMB2JYgCdMoADgFd426QoSxaIAP6hckqkm1PhvT413kx+/9Q+ScIv+tksQKrU4A78RZJb65wsk2yu+iTERm+OyPI8ZrehEYgQwFYLh8n5/XhgAA==",
+  "color": "rgb(152,184,232)"
+ },
+ "progetti/cimitero-motta/prima-02": {
+  "w": 640,
+  "h": 480,
+  "widths": [
+   480,
+   640
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): il campo interno con le ali porticate e la copertura integra, prima del furto",
+  "src": "cimitero-motta-prima-02.jpg",
+  "lqip": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAAAQBQCdASoYABIAPu1gq1AppKOisBgIATAdiWYAnSEgAYGft8KUGzuKXU4eYN80kzIAAMpybHZ7Kg6u9qBZH4JdyJUOd/RMF6CiWimRtOhLnWr9gC36VLgViZ2w9m8xcnUzp3MxwqV+eXF2LYvT4J6VgK67LovJJ/c4RWtZ/kIlUX4l9ud9tFHm19xbtCOe7Q+eW71IIIPMxkJR68lKfpI5+sBo0djMGAAAAA==",
+  "color": "rgb(88,152,232)"
+ },
+ "progetti/cimitero-motta/prima-03": {
+  "w": 640,
+  "h": 480,
+  "widths": [
+   480,
+   640
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): vista frontale dei portici e della cappella con la copertura in laterizio, prima del furto",
+  "src": "cimitero-motta-prima-03.jpg",
+  "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAQBQCdASoYABIAPu1iq1AppSOisBgIATAdiWQAsR8OgakocoAbhtgZKoeZOoRIzCsAAN1NbYbvXkZUt/dO/AQjRWeUM1FdV8+p8J0hIMn/G/MKXNv/X4xYr246eabCrr5M4BghIe7eAeR4pihHRL97z4WMLa2dQXlhAFh5QotIAxStCHUrsWhOm7SRbIXwQfA7eNDwAAA=",
+  "color": "rgb(72,152,232)"
+ },
+ "progetti/cimitero-motta/prima-04": {
+  "w": 640,
+  "h": 480,
+  "widths": [
+   480,
+   640
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): il porticato dorico in mattoni faccia vista con la copertura integra, prima del furto",
+  "src": "cimitero-motta-prima-04.jpg",
+  "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAABwBQCdASoYABIAPu1sqlGppaOiqAqpMB2JagBWwFwqGhkEGNwLTypHrtannl7CwPsrccEQAPse7c5BkMNxQoPtyaNxdXDO0ZibRxL1lIMRedps+LKABlh9gHX06DOCcPG+OK2E1zVm5Gi4TLveHjy/jMHdTnpjsaXhyc8SoHMed7GYZNu/FlaGI7/IRB9ywFnkj7Ge/o0xtz+EtqeJxDVW5aUkpmKK29LD5zPWmrvlGmrvY/bd9dfOJwT97M1ydAyAAA==",
+  "color": "rgb(56,136,232)"
+ },
+ "progetti/cimitero-motta/prima-05": {
+  "w": 640,
+  "h": 480,
+  "widths": [
+   480,
+   640
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): il viale interno verso la cappella centrale, prima del furto",
+  "src": "cimitero-motta-prima-05.jpg",
+  "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACwBQCdASoYABIAPu1qq1EppaOiqAqpMB2JZAC/cUDc2h/AJnyxooUd00UbN+Res3tGYWgegAAAypHwG19wrGVo3XB7cUoI4LkyfrycO2+XVGSTDCyiKPKMqBS02PtkY7rjAuf90IddD6ioJrm73TTwwR1MF03E32Jf6mwlVeq0Tx3YwhJzrs5VZtCBz7ZAOm+P/ydJIs2vxGWpJCrOGqkShdj9AAAA",
+  "color": "rgb(104,168,232)"
+ },
+ "progetti/cimitero-motta/prima-06": {
+  "w": 480,
+  "h": 640,
+  "widths": [
+   480
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): il corpo d'angolo in mattoni faccia vista con la cancellata, prima del furto",
+  "src": "cimitero-motta-prima-06.jpg",
+  "lqip": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAACwBQCdASoYACAAPu1iq1AppSOisBgIATAdiWoAnTMYBKh+m2gDSZEtLq4iCcm4d6clEiDl6kAA/E2vPBHop1Ed1fZUVfWJcF6ppUYyowJe6bjfo+/ig15Lr7FGEiC3692xmH4SzGUzi9+JAmQmKscS+HwR7HsO4eHjHMSdf4nSzjDP89/ocblhImH+zzA6jZ2ArkagJdtdNGU95A8DvxgylyjpboMhEXJQX9t7YRgaWSS3/T1SEI3pkqWAMyN6udfNVYmQcm3yHoAeCKAAAA==",
+  "color": "rgb(184,152,120)"
+ },
+ "progetti/cimitero-motta/prima-07": {
+  "w": 480,
+  "h": 640,
+  "widths": [
+   480
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): il corpo d'angolo in mattoni faccia vista e la cancellata in ferro, prima del furto",
+  "src": "cimitero-motta-prima-07.jpg",
+  "lqip": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAABQBQCdASoYACAAPu1iqE2ppaOiMAgBMB2JaACdM1eCAAJPNfLMNp5+jOP1kMq1kx8HxYAA9xaDhVO7dOnrB4UWRBoIEQVJ2G7pNGsq9syWsB5QMn4osTUoXOBma1ZtgPOtqpgKFzptKqJ8qx+FHXxzzRmFsleD81I28M+3Y4qWDTsIp7pcWDOx88HG54kDbZjXckqnQmIFCpa1wIsb6mfYv3NXvul6r9Op0XKM1UNlx5WfmmnQQ59RLgDy4H9rLD47+FBXzFwNT0F0TxCiAoUd6oTwpdwG17nP9R5TgAA=",
+  "color": "rgb(184,152,120)"
+ },
+ "progetti/cimitero-motta/prima-08": {
+  "w": 480,
+  "h": 640,
+  "widths": [
+   480
+  ],
+  "alt": "Cimitero di Motta a Cavezzo (MO): il corpo principale con il pluviale in rame ancora integro, prima del furto",
+  "src": "motta-relazione-p3_4.jpg",
+  "lqip": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAADwBQCdASoYACAAPu1iqlAppSOisBgIATAdiWoAnTMy/Khnt9EhhH/7+WfsYWjpVOXHHL9UfKvxAAD8Ta88EfQAr4FFGrSeSr45NIXnOoqJZknfCn/0fi7yXjiFrlozYvn17tjMPwlmMn0QXsdzxKJr+TRGpk0ev3AE4u5jhlf4nSzjDn89/ocblhZ5V/aBgdps7AVs5PuHGt062D9jn57hi5Tw6CfG0AHsPsi+Bq1Nvulo6GPyuYntqZewXcHoGXgj+ROHveafnuGfbt0AAA==",
+  "color": "rgb(184,152,120)"
+ },
  "progetti/cimitero-san-possidonio/foto-01": {
   "w": 800,
   "h": 1067,
@@ -5156,6 +5673,446 @@
   "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoYAAwAPu1iqU2ppaOiMAgBMB2JZQC7ACIF1Puzqeu+6a4igAD81vzgmqo7rCziCypB7mRGUWseL6N2GkSk/DYJJd2MsKW8a6ntGf8UEJ9tXv8fU3YjGrAZK6x9VHgeQPVIUlSa66wMyvlR95eu/6sJqnSc5/4A",
   "color": "rgb(184,184,200)"
  },
+ "progetti/villa-molza/esterni-01": {
+  "w": 1058,
+  "h": 1047,
+  "widths": [
+   480,
+   800,
+   1058
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): la facciata principale con il viale alberato",
+  "src": "villa-molza-esterni-01.jpg",
+  "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACwBQCdASoYABgAPu1mqk8ppaOiKA1RMB2JZgCdMyYA2BEFbGe9kT5YtZEMUeRfZLzmWHk6gQAA/R8FtoiB3E+OMfhSQkixSbz4hUQdnJp6J/ltOPSC7xdRhCmGzuEkS3t9vu1HDnowg2q+GR+TTk1ufQvDU5lTH4sT+thfunop8nHI6E3njJyDVmZiHNUgAXGqjMCG+DsuTegxEKeUo1vcN8kOjHlh0Jhuk3pEwGAAAA==",
+  "color": "rgb(168,184,200)"
+ },
+ "progetti/villa-molza/esterni-02": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): la scalinata d'ingresso in mattoni e il prospetto rosso",
+  "src": "villa-molza-esterni-02.jpg",
+  "lqip": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACQBQCdASoYABIAPu1qrlCppaQiqAqpMB2JYwDCgywAjQw69biWI0dwkIc+FcxuLZb4hSDVQAD+84Ge7++LyNbuIBQebupirl5nqM5RSvb4rpn7OSalWyaRbgHrm4GaobDhNFJwv+yTltxcdlmDDECo/46W4I798qVsPuyaFPTaV3f6Py024O+KRDM9g9Lai+O/NZNoSZYr8IsObHJF5jPpoU+WLqU6/Bp41kei/JNPWSGMBEihAAAA",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/esterni-03": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): lo scalone esterno in mattoni con le finestre a persiane gialle",
+  "src": "villa-molza-esterni-03.jpg",
+  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAABwBACdASoYABIAPu1qsFAppaSiqAqpMB2JYgAAGLwz2LM7rh0n4nT1NQS+AAD+LfBzDbZXpAMM7QLRXq4P89JDQdZZidXYM8mgzINifcWmTDj4jMbNxzgRIn/b9B0r/ztU4P0dQz7Vy0j6Yd2QZ3wOCJqihT+AGq8qDadbqV3KiA5FU+TuYwhasf+LHZTwSpzZr+SQ3DjO2AReimMhvGupZriS/B9/VUfh7S2u+Fs0ovhAAAA=",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/esterni-04": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il basamento in mattoni con l'ingresso al seminterrato",
+  "src": "villa-molza-esterni-04.jpg",
+  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQBACdASoYABIAPu1usFKppiSiqAgBMB2JQBdgAUT/2Q/N3i7TJ9LLb0PhE9LKAAD+nsW2lxGrgzYvKLsfIu0D1EEsT0IGav9MsZNoVrrCJSXHsWqS5a6cUabcHbyc6Och1RhzWPGIuIbIEivWhchulsPeULxDXt9fSvgb/I7VN6oTteB75dGpD5xkGDV8XawscVBvtqlajzpa32eKvkaZGz2Bu3cAAAA=",
+  "color": "rgb(136,56,56)"
+ },
+ "progetti/villa-molza/esterni-05": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): lo scalone laterale in mattoni sotto la facciata",
+  "src": "villa-molza-esterni-05.jpg",
+  "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADwBACdASoYABIAPu1or1AppaSiqAqpMB2JQBgbgZcD+z72o5F79GwOLp34VMp4kagA/bfqr94idsmYUIFYDirRpBvQIVcU/NQF3vC3kW/IVSrR6X3zICHgPaYawbbMqXDKHDT9XM6tPdLJ77mfWRnSrWoyRFCmSkjhylyam07O73qXLB13j1z2hpkcAVJf6kdZtAAA",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/esterni-06": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): la scalinata in mattoni vista dal basso",
+  "src": "villa-molza-esterni-06.jpg",
+  "lqip": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAABwBQCdASoYACAAPu1qrVCppaQiqAqpMB2JQBfnMZerSdWWblDwy+Yz39A/+Gw7NznwpYaAAP7ni2qrENLOwgur2PjkSnLQpkF9aaZQIOgA1B5FGoT2GxIKAqxVzCRkIUhRvTWvj1Qki+DZQwcHb6nwndbXD/ix5JWoALbYVYVwyWdDHSmL93nANgrh7uVoBwHKqzV8V4tYTq9PPUjFW7Nsfj1kU66mQBn1tNVVyZ5SxXHX4XRhuj2pTsk4hBGORoOi2tvWklTSg0LQOHcmApcxJxwRPueRzdkhJOw4AAA=",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/esterni-07": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): lo scalone e la facciata tra il verde",
+  "src": "villa-molza-esterni-07.jpg",
+  "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAACQBQCdASoYABIAPu1qq1EppaOiqAqpMB2JQBertgI/wJItmCshvBFJN+RrFsWJLUWwMf0BAAD+wn90v+nyXNQGjqsiHNLUVM79t32tmNAAeX1ePcaPydMdRV1HnWnaTHUM7iHQKGj2hzKaWuyMzibU1zXZalaVCFvHbDDV8qJll1JL+fV6VGxOh+22CKomBZPwlEJiVhegdXv08G3r3V/mdBpTT4U9MkWZ/V0umUuGDCNoNt/XpwWDNAAAAA==",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/esterni-08": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): lo scalone esterno e le vasche in mattoni",
+  "src": "villa-molza-esterni-08.jpg",
+  "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAADwBACdASoYABIAPu1qrlCppaQiqAqpMB2JZACdM0xBLeZenH0VLFIrQ6BniO3W4AAA/ut8GVhc6lDPM08mnfvWgxpY9zpuhN3tnJ7xzuSl0Sq+DcCctHhucU75r+CUP31e38cqSmrNljOSfpZn8TO/9A0NpIieyWDeX398XDS8LXJQd1sq9J1aG7rcxmOnoJ6xCpVcxPmOE6tw87YScl5RFLV4XE5dQExQ58TXXgTTSbIU92CYZKvgAAA=",
+  "color": "rgb(168,72,72)"
+ },
+ "progetti/villa-molza/esterni-09": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): la vasca d'acqua in mattoni davanti alla villa",
+  "src": "villa-molza-esterni-09.jpg",
+  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQBACdASoYABIAPu1ur1IppiQiqAgBMB2JZQDE2AmVH0iR5Z3fW/Htooo/HW17IAD+Pf/EY34fkI7b9oio3xMPqpvXPcwEpNys4blEYR3Ah/W468vlKkoIHBi80aBXAhzLW9P6dqw/68jItfoGzfvvnYuIFerCv/DmYowo4vVZywgubK6NVZdaCVFRLYtZQRJrEih1LyS6MAGMQvaLpW5K2o2ArguAAAA=",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/esterni-10": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): le vasche d'acqua in mattoni verso la campagna",
+  "src": "villa-molza-esterni-10.jpg",
+  "lqip": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAACQBQCdASoYABIAPu1qrlCppaQiqAqpMB2JQBbfUGWOg//MKXByvmcf0l7bIxfyDy7k69CkAAD+2rcLrBZvPPrfwB+/PncKmG8WGRqwp9L0hZwG1VItM6LF/eDexE8IeN9yBQnIdNwlpIl73nkIh1lswuMqyzbz3mBhaalb+lrEinzXm7DVB9Bc3BqeAW7gWmt2b6ghZWNB1grib1Xa+eKEwbvouFNIr0SKOtSUKamfzy89WELjPn03hy7dORi0rMoD5TeAAAA=",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/esterni-11": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): le vasche d'acqua durante i lavori",
+  "src": "villa-molza-esterni-11.jpg",
+  "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAABQBQCdASoYABIAPu1ur1IppiQiqAgBMB2JZACsAYzGZmLKwJlwL+dBGEPfp5Th+Hd3wwAA/oO4Dy07PM5PxOlumhWslznCoT8Js16u2xcPdKw/aAIDe41Bvf4weVMcXC7/Ehq+Lh4oJWhok5gDOhJiIEll/ftCXmNfwmVhrr78sWrSctfaJAp9OZMmj9f2XTrGuh5bWRr+4eddfvjeBlK9Wx3p7xeR5FfA3vRzKYAT7UY6siyNC4kQRAcEhSNOlfrxiJNQB9AAAA==",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/esterni-12": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): un pilastro in mattoni del recinto",
+  "src": "villa-molza-esterni-12.jpg",
+  "lqip": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAADwBACdASoYABIAPu1ur1IppiQiqAgBMB2JQBbZAi/GhMkapf4P+euqF5JdiTZYtpAA/vKyDsZr6OtIBq0miXcWPmrri8rfjmKcilm4gwhIrEx/h+5Uvpzmq5zZv6oHh4BPGEn7XMbft8lDM1nPAnf79SuEWuISowMT/dzLAtE17odtheIC7NcVj1m73l0CGgC1Srx/+b3qELb54zNvh9tYecBbqNM4GeVAAA==",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/esterni-13": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il muro di cinta e il cortile in mattoni",
+  "src": "villa-molza-esterni-13.jpg",
+  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADwBACdASoYABIAPu1or1AppaSiqAqpMB2JYwDGfA9mULDJk+a4t3DEAjtvjN9TZDAA/uGrQLiClUrSHiwNuXaEuZVAZ5Wl5IvTBE26TYdKMIJrmVQn4KEwQODy7LcBtKrfov9qthM7Bw9BHQ7UiK98FchVzeDq3GV0GW414fZSuAfNxWDaR+VSUeBxDbAAAAA=",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/esterni-14": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il cortile e il muro di cinta in mattoni",
+  "src": "villa-molza-esterni-14.jpg",
+  "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACQBACdASoYABIAPu1iqU2ppaQjMAgBMB2JQBdgBH23FFFcN/Auvwjs+uwtHYAA/sV0e8o1+07Iwl5zfIJf41oJBEk9ovf8KIFh3EY1k1uyET9PmWDWQCVz+duzzjd5gtK9PiY561kX3znCt42JIoC2sckZbnkL3uBdWOLAAAA=",
+  "color": "rgb(40,40,40)"
+ },
+ "progetti/villa-molza/esterni-15": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): la facciata vista dal cantiere del cortile",
+  "src": "villa-molza-esterni-15.jpg",
+  "lqip": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAAAwBQCdASoYABIAPu1sq1EppaOiqAqpMB2JYwCuHywA3t/3Hv6z/xY64G40qs/wXXNfQAD+ylFjCPORftY2/jjhFgV76j8syHZt0GM3T/zX1z+DSuFCRksFrY4ai9Zs9pcb1FOfE29Ot97vewZYRlCg1Bvz3798OgdCXJHkHWVGJWELEw+dqruKv3h8opvzlO7I3XksqG+wkioo0WYrgxlyIeH0pzblBnonT3p2/rP3FWSvmYjqnOzDgRgGCkOpggA=",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/esterni-16": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il muro di cinta e gli edifici rurali",
+  "src": "villa-molza-esterni-16.jpg",
+  "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAADQBACdASoYABIAPu1qrVCppaQiqAqpMB2JZACBhgRc+2R8Ys19Q9YQYfbT2439QAD8f1G92JHxpP2vjCRpbQlGKegZVYxKHNqzrKqaJxXBr4G8AhMKMRIi73aqTJd4/rRvXWI4CJtVXkBQeivAT5SaNzEZxzF/W36LaaiM9Rfgmu+J9hb7wnxuX23s2Po8MWoorc6pxGwGAp+rmFRI2YFPWAaeUTIKHn4XVp4+t/Qr6utCO3QAAA==",
+  "color": "rgb(120,168,216)"
+ },
+ "progetti/villa-molza/esterni-17": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il muro di cinta verso il rustico",
+  "src": "villa-molza-esterni-17.jpg",
+  "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADQBACdASoYABIAPu1qrFEppaQiqAqpMB2JQBUegeF6NyRw61rZve9xS5rEXqxccADNEs9dUHIS1Pq4FE/JoUUumIpff4bf2Oyk6zXrPi8dBnoEvE2vpmMD5W35zKWwkggcEC40zYu+cb2aKk7/AbYa4k4Pv25JLZ9C3zPKxI6UuZhyD7AWcUmvgVMhVxLBF2rZTPGc3OAAAA==",
+  "color": "rgb(24,24,24)"
+ },
+ "progetti/villa-molza/esterni-18": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il muro di cinta in mattoni lungo il cortile",
+  "src": "villa-molza-esterni-18.jpg",
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwBACdASoYABIAPu1mq0+ppSOiMBgIATAdiWUAyJgPSGAv6S44cKLPpx8XYCtg8RgA/DbHLyPtDW++4qigheHUDe5ECQKUinM5R3KORDHIqkR/XkY55NYLjmyje81FvhTCLwF/7toRFrKRWFbnn41GFpNJpaFM3dy4iFKVZAwVbWAA",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/esterni-19": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il fienile in mattoni durante i lavori",
+  "src": "villa-molza-esterni-19.jpg",
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAACwBACdASoYABIAPu1gqE4ppSOiMBgMATAdiUAWcAGqkZmhIHF7IaUNXbLI7T0AAPcGyqtALy1A65iAuoYslW+2H5fqGoJWBs49ddveXUsnuogU7c7V6n1CuVJ25CakCQgVa0ZQJFj2vQLe6L5BtBFOxLI7bR3xcNd0LDLiho94DO/YLAaDZullV1LydkHyDDQAAA==",
+  "color": "rgb(136,168,232)"
+ },
+ "progetti/villa-molza/esterni-20": {
+  "w": 1207,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1207
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): un cippo in pietra nel giardino davanti alla villa",
+  "src": "villa-molza-esterni-20.jpg",
+  "lqip": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAABwBQCdASoYACAAPu1qsFAppaSiqAqpMB2JQBOiP/xbNpbRsM8LzLvJ19wgB7qtoJTUOmkIAP7x38Bp1dLB7tD5aVlGgKNcKNV4YV0LupWPzZ0U0LU56UEiOQU1fY30GsYXkolFxYf6yqu8LbQY2jBr9q6ZKyFYBMivgGRHQjX/E+Qegjy1RYBav0xH5yMBvurjrET0tsda/907Pkjs7gnIqHfbwRvqupBOe96L9tru/CJdU2/D7Rr3XJSCOx7LOrfXkQO1AiBSpE9wkS3/lHja1IhZjQqUkPKg8D+hnAUJhX3uj1Eojdcm6WTmUvwwgzA0BNp1NqvSp4EpxVX2UpcGWCJ1RRYA",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/esterni-21": {
+  "w": 1172,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1172
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il cippo in pietra con lo stemma scolpito",
+  "src": "villa-molza-esterni-21.jpg",
+  "lqip": "data:image/webp;base64,UklGRiABAABXRUJQVlA4IBQBAACQBwCdASoYACEAPu1uqlAppqOiqrgMATAdiUAVsSvQ/zxKWACLE79+wwAKvmBX76vNmn3Xba7titjHpnRw3etWMq9Q2AwA/nmxeeWX8fJsMmlguBMzqL2/OP3TT++cjuOTtLKXD62LhM6MxSmgsB9H8GgrTw1YWbWVOA+wEVY/2wjsH60s/QHp4THTG7KNGFxMZaUBA8zML352jqTLUfTVa1ODQdEnpAfFbAo1jC9bTUJEHYSb7q90MNw+XjyIndDVy5cScggR6beguLce2mb5ALLAUlip3/UtAXju6w000wsfM2x1QGM/fr81AmHbAZaP2I6nO/a+XErBYlHC1QHcC0xkj2/CVqpTo1hmMXUyDFsAAAA=",
+  "color": "rgb(72,72,40)"
+ },
+ "progetti/villa-molza/esterni-22": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il cippo in pietra nel giardino",
+  "src": "villa-molza-esterni-22.jpg",
+  "lqip": "data:image/webp;base64,UklGRiwBAABXRUJQVlA4ICABAAAwBgCdASoYACAAPu1mqk2ppaQiMAgBMB2JZAC/aoA6gNJ20IMAoCYM4r1cJ4Eg+ZmIB5CdU/DI1PbAAOJlWP2mhNkxOUT9zGnZTfKqrkQfUoIjaAp5rRWgwflPwCJ7sovIQu98gsBgLi8nSE2rUq+ZdY+moZoN7s9VvkO9Sf/orVoZvw6dFce8OPqtB9lCG2oXyGv/rSCTErPG6oCUo+5JuI3zo4vczxrdGaL+0CSf3ie2qx7esQpwu5ihtAm0zbGqHToSi+4pVZcbeTEDQUV+3sAwS4FVBeWuzX3X+HMivrx5UlJKojjJE4mJLKMCzf7+8FPD3zaCPtsxn1LCzndJANk0PJimoma48b91lmG75SPRNMfPfOA9fkaIZ1rAAAA=",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/esterni-23": {
+  "w": 1598,
+  "h": 1184,
+  "widths": [
+   480,
+   800,
+   1200,
+   1598
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): frammenti di colonne in pietra sull'acciottolato",
+  "src": "villa-molza-esterni-23.jpg",
+  "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACQBACdASoYABIAPu1sqlEppaOiqAqpMB2JZQC/OBB+YvuG2e1gH5KMaZMKcqAA2/FZz8yExYAjypEEE+6n6IQ+HM0QjNrwjGZBNN62KBlnuNA9U1q/JeCCboV1fNL9Ue5pvvJmBlXiLGC9ouIbaRTYgImdibKeU2eNA7gf47Xk+CClIDAkDFFTCnMcb0FyyIqcdcafigUUyi/txiufwAAA",
+  "color": "rgb(120,104,88)"
+ },
+ "progetti/villa-molza/esterni-24": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): un rocchio di colonna sull'acciottolato",
+  "src": "villa-molza-esterni-24.jpg",
+  "lqip": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAADwBQCdASoYACAAPu1sqlGppaOiqAqpMB2JYwDA3DSqHNOL5iI6Gmpuwy7CDtEjAjkYI13h0XfeAAD+6PJN+niMjtR7GvwdU8Vq0ZHgtZXc54O6fzto9EDaLerFcDp5QfeMJk2e55m76Jh3r1LFuXO+iEj9FzjSTTL+bDL5FAoB4PFLiEbrEqSAUYb+o1JJcHu26ao2iXpudelydT9XcVQFCQ4BAOzrdlGAdfXZlHtBQNn4OVnAZmAETYvwwyG+MnkpabayxkYx59UIUEmUj6X8nNYGYsnY6e2Q/y1XsAA=",
+  "color": "rgb(56,56,40)"
+ },
+ "progetti/villa-molza/esterni-25": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): un rocchio di colonna sull'acciottolato",
+  "src": "villa-molza-esterni-25.jpg",
+  "lqip": "data:image/webp;base64,UklGRggBAABXRUJQVlA4IPwAAACwBgCdASoYACAAPu1sq1EppaOiqAqpMB2JZQC36zBpA4wZZkOm0eR6K1tLzZcRmBGmH7Z0u0+DnZR6oYcUAAD+76EPngUWCeF07qCirucgVCzfb5dm7/YxHf9kJpxUWzgor3x6lsQ/wAEUTOw5eE6bwJBGEbqRpPUXZrb2hXAX0VSbLhsZTbzsjbz5DW+sVvX3++y3tXHhoiJXRqdTUkxY+dKPV2Rwx4CFmk3CjEyLP5FTuY8Zm88fXZKxyt1LUeo0gPWQEqO6mYSS6T4Fsfw9YuInpQWN5tUOsxoishYGiyonntz9mObCzBqURsMP9IDiWIh5eYdCMoXgAAA=",
+  "color": "rgb(120,120,120)"
+ },
+ "progetti/villa-molza/esterni-26": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): un rocchio di colonna sull'acciottolato",
+  "src": "villa-molza-esterni-26.jpg",
+  "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAwBQCdASoYABIAPu1sq1EppaOiqAqpMB2JZQDH5AuPJsqqc41WH9qaE+4jvij4GNIt6AD9NlLuM6MF+D/bR0fcYI3FNaY8aGoB0+cChTHIWE43JPBoh8CZLhKaqcYiedvUAcdLGmCCnCoo2dozMq/mk5+n+9Hsm2QIU0xPCYh3uo8ztcamStXIbsuHhAnRcBfU8oACzf2wJhVoPy/qoccsPxgAAA==",
+  "color": "rgb(72,72,72)"
+ },
+ "progetti/villa-molza/esterni-27": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il piano di un rocchio di colonna",
+  "src": "villa-molza-esterni-27.jpg",
+  "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAQBQCdASoYABIAPu1wsFIppiSiqAgBMB2JYwC4MA3LY+k36g2CnS/DGuSq4fCRnCgAAP6Dz/kqTVind0KuR1s5A4mihGnzt59mcoKXvjtiY/+ukHePQNC5P+3ahqASpvfByi5hIGsLM0siCB1h2SETfrhsG3ZbYvp0O/Azz7buvU/bd9Ydso88xK25bFUg5edqMIvc6DBXELfgOf9NvJtsNVx+VKGIrsgnH9px7RSc5F8ZtAk64AtwAAA=",
+  "color": "rgb(40,40,40)"
+ },
+ "progetti/villa-molza/esterni-28": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): un frammento di colonna nell'erba",
+  "src": "villa-molza-esterni-28.jpg",
+  "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAADwBACdASoYABIAPu1srFEppaQiqAqpMB2JYwDG9BEHMVR6u1GZ89KshhCai0rY+AAA/tvS3r8WrNcovh91dhsPOKwuKjXLrtjRpNjxn1U0OHfrLEaUdnZ3VBSM0G0QZAWsaViAkaWzbgV8B3FTLIdjLFd2GfdakEzlilU7uDJAYzceV4pv4RkzWHZ8objxbyDmxXckOpDDNG+0jGKUvTqYMDbCsAAA",
+  "color": "rgb(24,24,8)"
+ },
+ "progetti/villa-molza/esterni-29": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): un frammento di colonna nell'erba",
+  "src": "villa-molza-esterni-29.jpg",
+  "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAwBQCdASoYABIAPu1qrlCppaQiqAqpMB2JYwDDZt8BRsGnwLp13X8ADzycHZkTpRsT4AD+te/8o2uSl8vJKO4ScRjeyQJrb/Czzq8RETKwplFxjUIojfZvpCslhAcap9Wdvp8+Q5X+pjFi4NEfpC83oO+HsvZw5qhHId+ldgvnjFbdQYpL+5MA54pFe6DO0/LfE9fxJxgw/NCcSebgAAAA",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/esterni-30": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): un frammento di colonna tra i rami",
+  "src": "villa-molza-esterni-30.jpg",
+  "lqip": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAABQBQCdASoYABIAPu1qrVCppaQiqAqpMB2JQBb3AZeE1ifnHYWYlCzjs/rtT+sckDQxNwAA/uzADtiU6/9EuAUg4JvQCqPf8UloEuUq7X3nbdvk/k2gEVyiWne923m1cUkQ5X4L274VmQ3z+366+EMVzoqITTejkuDUlc1Qs5NjvxEbCJIugNYuTjeo+Ycsj8yI0xWwi61yIRmRrhpmm7XgoVxxcGyDaMAAAA==",
+  "color": "rgb(24,24,8)"
+ },
+ "progetti/villa-molza/esterni-31": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): un frammento di colonna tra i rami",
+  "src": "villa-molza-esterni-31.jpg",
+  "lqip": "data:image/webp;base64,UklGRhYBAABXRUJQVlA4IAoBAADwBQCdASoYACAAPu1gqE2ppaOiMAgBMB2JQBdkJ3VIHu6Hh7ePhB9wq8pkynkxyJKaxx/RPK3+AAD+zgathsanu8FsfIlUD4oKHGKtnrWtXskYG8mc+PCPmuPaF5KJXdX3c4sCaTp3pZZtE8rcBoOjuT8N9+fDDqnmnawO/M1ga7nF8u/kl8OFJJ81nrvfer/WZU7EDlQTGEvzOXiF5iiNI/SZU1EdLOYk8Kh7eIh89ViQ7rPQOdn7fNLYB3CK2IYHFbE0LiXbpQOij0inuZupFzb4sLjBlUfcGP48Eg/r/9anWeRyVroLpUCdaIieoluDdB/zD2inIJGoVS3P71goflTonENrikAQAA==",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/esterni-32": {
+  "w": 1131,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1131
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): estratto del PSC con la villa tra i principali complessi architettonici storici",
+  "src": "villa-molza-esterni-32.jpg",
+  "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAADQBACdASoYACIAPu1kqE2ppaOiMBVdUTAdiUAZfAH3JcXI6KEYqP8vjqpqhdr8AAD+79XA7a+f9Nkm3pSMlRYpEz26XOhezuXBnganMNpHa0DyYWgNXQn2/FGA0/goGDBtAblhB6jtu/hK+EbXkWMPPM5TgbKVMTTj8jHEydf8U1qa94/Cmgl0o49P8WnV03+melzixOM68cn7tqBATwAA",
+  "color": "rgb(248,248,248)"
+ },
  "progetti/villa-molza/foto-01": {
   "w": 1066,
   "h": 800,
@@ -5194,6 +6151,920 @@
   "src": "chatgpt-image-19-apr-2025-10-49-11_orig.png",
   "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JQBOgAl4HYx2/GIqWQAD+Zf7CT3f+wk80PwWkVOt2KJ8un2VJZvAMCYx1VNcdpb57bIn8ISroLtjHKh+Xq0Dd6WPAI1ItWslJWWTvjwJLmgTK+xwZxbwmd0nxrhG+y1e/fkqnGigVQjkevRi2/4MvqdWfIp3vLGjfdrGYPWgkiVeKCMnGOm6gXA0yeAAA",
   "color": "rgb(152,152,152)"
+ },
+ "progetti/villa-molza/interni-01": {
+  "w": 600,
+  "h": 800,
+  "widths": [
+   480,
+   600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): la cantina in mattoni illuminata dal basso",
+  "src": "villa-molza-interni-01.jpg",
+  "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAACQBQCdASoYACAAPu1gp02ppSOiMAgBMB2JaACxHuOCmCbTfuotv5VoasQxBcWWGfSIYCYggAD2r6C6jElGa2Cko0R4k+vNZlZeoNIJzFbFyIIOtJzgMx/iB8m8pb8vkNaV00o4okCn9QDp0G85QRTS41ho0rhycW9w9UaulMajQpxxpGQQcuWegM92+wozp8IXeIW2Cv6qIvkiBPhSDAgbVgJsu3xDHGNUMbYJ99lri5X6mOa4xvQJCgAAAA==",
+  "color": "rgb(136,72,8)"
+ },
+ "progetti/villa-molza/interni-02": {
+  "w": 800,
+  "h": 600,
+  "widths": [
+   480,
+   800
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): le cantine in mattoni con gli archi e l'illuminazione a pavimento",
+  "src": "villa-molza-interni-02.jpg",
+  "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAwBQCdASoYABIAPu1ur1IppiQiqAgBMB2JYwC7M47Bq8d2YCRVyD25ocVqMZaYddo6gAD+6NULGgjfl0UNP3IrIVuqXlp01njzoOWpyE/2qZkws2afRBk+jCFYV3hRA8PdKGskO43/5NJTtKq9VAzzh3ZYeTQYeBscgFHnVPTKCasvocDtPJB42dzohSQPoLvD40wLBezPZi0Cu7tWMoJBPAAAAA==",
+  "color": "rgb(24,8,8)"
+ },
+ "progetti/villa-molza/interni-03": {
+  "w": 600,
+  "h": 800,
+  "widths": [
+   480,
+   600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): un passaggio tra i muri in mattoni a vista",
+  "src": "villa-molza-interni-03.jpg",
+  "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAADQBQCdASoYACAAPu1iq1AppSOisBgIATAdiUAWo2NmYw5Wt42eHxWYR+GwXNdwnfRnaun84ihQAP6Je4RgQvRaAQ5TL3F2FQ+rYcFhonQLWTfnspZRihO2XIvLXzI88MPW76+KG5rC5zSYQsekg4JOIzwb9kdQ23yvGLiWjRk2y0n3X6RFT7P3RdAtWyddj/sUtcCfWxgbdSFrswfZCKTncWv5GY2myOu5QA/erv7QAA==",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/interni-04": {
+  "w": 600,
+  "h": 800,
+  "widths": [
+   480,
+   600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): le sale in mattoni a vista illuminate per il catering",
+  "src": "villa-molza-interni-04.jpg",
+  "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAADQBACdASoYACAAPu1mqk2ppaQiMAgBMB2JYgC2yCBYCaJ6/Bl42Kp8jPcb7iOwdAD+n7gwLrNTAeRV7Eyt06BleHASy6BgNwY3PesMSLupn1KfNKsqnnD2BqLD+HB2MJybPZb5vnqMST7GQ28Zl2wE/C5qV05i2Mdeas+vhzFMaKUr5sXcnv42i0nfWJo3Nx+MC41RzvxoJTs9hyH27a2vS5iz8UBL8jbO3679zqcbkSEyMYAAAA==",
+  "color": "rgb(136,136,152)"
+ },
+ "progetti/villa-molza/interni-05": {
+  "w": 600,
+  "h": 800,
+  "widths": [
+   480,
+   600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): una sala in mattoni a vista con la finestra",
+  "src": "villa-molza-interni-05.jpg",
+  "lqip": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAAAwBQCdASoYACAAPu1wsFIppiSiqAgBMB2JbACdMoABqQZwyXFDO7+rFiK5vkh2BX7ogAD+5CHQktc0DWuExaVlU9ueU493WJorqahriaW2HqIgKLOGZd055yKUBAz7QuSIf9VARclJz7G4kIPLppsJuK4Z5feYVVWp5AJL7kd29SNex5tQS9U7a04/EXb91RiyRb4rZclHO3m4UqzVvGXXIKFNny/U0ivbcHjyWXLMYtrllBvWf2aoVEkN7xeqca4CC8qWDRSfDDcIQDDnS1AaLs0/0voAAAA=",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/interni-06": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): un pilastro in mattoni a vista con le luci a pavimento",
+  "src": "villa-molza-interni-06.jpg",
+  "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADQBACdASoYACAAPu1kqU4ppaOiMAgBMB2JQBWAAp254kU3Pv3acwVJBxLz5wbcIAD+D0WTKvVMXygWpiQyr09YprZKQeTrdEz+p6L8GBjRRDbMqjXjS/09oA57L90Jv/cAU16Gq/jhg7b4sYKU0Gx2ne+T+YbI+MVg1+v6iaYhHcDT0RJYLYnEsowbNGAA",
+  "color": "rgb(136,104,88)"
+ },
+ "progetti/villa-molza/interni-07": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): una sala con le murature in mattoni restaurate",
+  "src": "villa-molza-interni-07.jpg",
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBQCdASoYABIAPu1kqU2ppaQiMAgBMB2JYwDE2CHpdsGfQIRyMepNRhC8w6BGelQOQ8AA/uvrkU0gPJxZ1VnVI08YBIRiYU1KJDaTXnw+4AelOgzgveKIx2ugkAhSGKoFP3L61+sWTc8Ax3g2h8gmlZGK5TBvS8GNu1imw21VA62wwfg8Eg+tT0T+W2VeH0+AAA==",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/interni-08": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): una sala in mattoni a vista con il quadro rosso",
+  "src": "villa-molza-interni-08.jpg",
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABQBACdASoYABIAPu1mq06ppaOiKA1RMB2JQBbZAaePjwJTRHh4Lnyg2Z+AAPfWhLGpfkQVGBe7i75YJb5czx4W8hwth46rPQdT9+QZvWizKirIdRYjF/9dEsw0yH749Tu5Y7F8tTqOrb4bzJ8+4lJicga0urZ4IPzKF4aUVnQNpQAA",
+  "color": "rgb(104,88,72)"
+ },
+ "progetti/villa-molza/interni-09": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): la sala del catering con i mattoni a vista",
+  "src": "villa-molza-interni-09.jpg",
+  "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAwBQCdASoYABIAPu1wsFKppiSiqAgBMB2JYgCxHxMGYGAAH7Y+5fVlcPx6/h6JK4HnAADOOlOHcCBaARIqeggYTUK7zUEveQ4MmMM1Csi/eOA64HksxoTauU1EeyDiBemqLD0XDzSaHzoiLzMoUS8cdTmzXIj2gehoLK5hQD/sxi+aC2tXiMZe2T1yMhk3gweHQcFVck+m72bmiqjP2bA2o85RDedZuoUExgAA",
+  "color": "rgb(168,152,120)"
+ },
+ "progetti/villa-molza/interni-10": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il bagno in vetro e pietra con gli specchi tondi",
+  "src": "villa-molza-interni-10.jpg",
+  "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQBACdASoYABIAPuVgpU2pJaOiMAwBIByJZwDLaCDiaGh31ikkZHBYOZtO9xpgAAD4zV5Ax6sjRJxKqz5gFWPYKvPBKP+efqKB8bfBEOMiYC7J9cttnug9OYubCnWjDr1nHwOycyTOHvlsbkZjNAm6pAA=",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/interni-11": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il bagno con i lavabi in vetro e gli specchi tondi",
+  "src": "villa-molza-interni-11.jpg",
+  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADwBACdASoYABIAPu1srlCppaQiqAqpMB2JZQDGYMgBf1A+6i4vK4iMy+wNMwLOvwAA9lVTdQ25r/Ne2GSgW7xDD0MBNtrJhChnL+E6F3Z+fX59fA5v1tqcdLcXbji4PBzGAS/xP74mjxIpwGkuMTU9oMEgBNfkGMr5VlIhgGeXO6CTT+ML0n0LKZNPoI41JyL44Y8QzP+fwJN8xKlVBCyMkMgICSHAAAA=",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/interni-12": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il bagno con i lavabi in vetro e la muratura a vista",
+  "src": "villa-molza-interni-12.jpg",
+  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAwBQCdASoYABIAPu1oqk+ppiOiKA1RMB2JZQDKtBGNvqKMHJQDcv6+6KRVjFJJPsd6QAD+hboOivEPXHOFd3/DH3PG6WzzfNzqVptTc8YJGvaK1qePfIDP7HBbX4t6m30B/DWtd1v8eoXgj8Yl9Vysgmm/MymjpMO+pbSVNCEpLNlJgYLyYFGYguiJu/YYM4OShWfFG5zE8xaxjbgAAA==",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/interni-13": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): un quadro tecnico tra le murature in mattoni",
+  "src": "villa-molza-interni-13.jpg",
+  "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAQBQCdASoYACAAPu1kqE2ppaOiMAgBMB2JZQC7ABumgpVrRgfWvjtMVlMJtVj0SvhwAP7d97aREYj/iLEZm6KKT03dewdY0SkNSioo71eZ79bhf2Uz2sMonQoVYJAGZd69d7E84J2RB/8DO+HxMMvNVCuKH6nmKo7XR5PF1Pj/1zYwkAMQkAAA",
+  "color": "rgb(152,152,152)"
+ },
+ "progetti/villa-molza/interni-14": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): un locale prima del restauro",
+  "src": "villa-molza-interni-14.jpg",
+  "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAABwBQCdASoYACAAPtlapU2oJSOiN/qoAQAbCWUAwzRXPMIRy7QeGhAH31f9SkhGlDVWyZmAAP7kBl97US1aovO+WtaRB0iGp5VGLXot1dBi8K2nEqpr8JAtx8PVzDdcekfzY+XRi5vSHLuEdZASpyBWeKO4d4IleoC1YyswAAA=",
+  "color": "rgb(104,88,72)"
+ },
+ "progetti/villa-molza/interni-15": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): le demolizioni interne prima del restauro",
+  "src": "villa-molza-interni-15.jpg",
+  "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAwBQCdASoYACAAPu1orE4ppiSiMAgBMB2JZwDDcBjFlg+K+l63WlR5Y8JktRIEvy4hgAD2q738daTY148E4EdcKHLcbaw92brYXxerICVCVODcXraTz7q3+TJRHwrUYh02+8vwlGUcXSaaz+bjvP38UzhoYdr6m94wXdef9NGNvgrGxBahKr/lnvrF3cwQIZhysEzJXw5/jTSLXTMehoAA",
+  "color": "rgb(120,120,104)"
+ },
+ "progetti/villa-molza/interni-16": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): un vano di passaggio prima del restauro",
+  "src": "villa-molza-interni-16.jpg",
+  "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAADQBACdASoYACAAPuVgo02pJaMiMAwBIByJZwAA8YdIBrsWNGrcta4D49OLgtEHEAD+6l/BFTbHjte/W9zL0LPzXeRJnW9pGY7h3yM0BrRBZkrsx3VtsycqJ0+ndRNeSUHkSbAvVJJonwXlBX3IVvSnyhCtZIfE2RGVheXnVfPcKLIKSd6ua4Uw+DONrs1Q/d9ycYJiFhqe6c83Xhf4iuoA+AAAAA==",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/interni-17": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): le demolizioni dei vecchi servizi prima del restauro",
+  "src": "villa-molza-interni-17.jpg",
+  "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAAAwBQCdASoYACAAPu1sq1EppaOiqAqpMB2JZwDJEGllm+/qvIB45NmuEsf2Y/HAeknUAAD+8b/RI/9XPBt3oIJr9X8epPUak+9cxsNMTrpU8wbGh6DP8Ao0vYoSzSFfTmV1gtceT7MmDSbA1bDNBNwbHXNSQrq5ruRaPFgr717DoqeWbii1EFXy9psXB36DfHgewdsUNzhtVc5BE5WX2tMHgAA=",
+  "color": "rgb(24,24,24)"
+ },
+ "progetti/villa-molza/plastico-01": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: vista dall'alto della base con il foro centrale",
+  "src": "villa-molza-plastico-01.jpg",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwBACdASoYABIAPu1irFAppSQisBgIATAdiWUAsOwPS0zuBAO2T1N1nY/+AE5BpkAA/tzvzS4dATdOhWRYdTuQUmWqOeRsGbtydbom7DkUX7aerZfXCQwWK7qYFaDLhEcb6cCCSCZq81HCqELOoCXfFkoibpndaNodTswA",
+  "color": "rgb(152,120,104)"
+ },
+ "progetti/villa-molza/plastico-02": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il torrino d'altana appoggiato sul piano della copertura",
+  "src": "villa-molza-plastico-02.jpg",
+  "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADQBACdASoYABIAPu1kqk+ppSOiMBgIATAdiWUAQ/8An98QiGU0JX0cyJX82IvNAAD+6PHanriSuFz6j+BLD1nszTW41bxU/1ebarVXmS4V1tAinr2dVkpE+i90U7QO03zOzvkiVmmJ/0bqxXJ9if55wiEfVcYaIP45w/T6ZDwXX5jmzK76MbVegAAAAA==",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/plastico-03": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il torrino d'altana con la finestra ad arco",
+  "src": "villa-molza-plastico-03.jpg",
+  "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBQCdASoYABIAPu1irVAppSQmsBgIATAdiWMAtOgOksbBYdb26/YZekKGwMTtHrn4AAD+8rTOCGIF4W+oSLjzbaGl2Gu14sp/TyfZ1CV4/JfD8AVrcD3lHEs7N6zmE/bMPitId/bEN1c/vmUa0025npL7imkE7OnAtjvPrJTaybwUT8gAAA==",
+  "color": "rgb(40,24,24)"
+ },
+ "progetti/villa-molza/plastico-04": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il torrino d'altana sulla falda del tetto",
+  "src": "villa-molza-plastico-04.jpg",
+  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACwBACdASoYABIAPu1qrVEppaQiqAqpMB2JQBg5ghy++nPktlJ5SkguCNbdmEcAAP70IrLk3IXkla5j2uCBjlBnXEBhS6LQ7NlCsamNqXQ8LWbEc/9bKwwT6ygUKuDi0ixxsCbmTZnjz9BoxptVO49oKqAAAA==",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/plastico-05": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il fronte con l'orologio e le specchiature dipinte",
+  "src": "villa-molza-plastico-05.jpg",
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAQBQCdASoYABIAPu1grFAppSQisBgIATAdiWcAtOgQqCXy/aiVWk2reFRiMzCc2sAAAP7wy6Xc+9BOWRkbIfuMwwlZPcuGEYXnYxX2t4Z4CKNhjlfBe2OBZhZJI8AkfFXe1/82genqfpMQ2lcDBSgCl9r7Bl9vrkfhB+gn3WggAA==",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/plastico-06": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: la facciata laterale con le specchiature rosse",
+  "src": "villa-molza-plastico-06.jpg",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwBACdASoYABIAPu1qr1CppaQiqAqpMB2JQBYj6rg1PiIgSiX+Fqs7heQ675IdcAAA/tpxtgxWBuVyIWSj/aD4RNxwMfQSPtDhIubQfn7RB9nFGVwKQLSfQh8aifgVQaUHfFb1V89JS5teYgcIwec4RsPoC1bU+j9wAAAA",
+  "color": "rgb(56,40,40)"
+ },
+ "progetti/villa-molza/plastico-07": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il frontone mistilineo con l'oculo",
+  "src": "villa-molza-plastico-07.jpg",
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBQCdASoYABIAPu1irVAppSQisBgIATAdiWMAvzgPYGZ6uSG2Nq3gDDkmWA5g4W0AAP7zDbArBWHeTIeDJJQiw9JWre78e3LzQz7JOuCB7swv0nHp0M8lDqzawMfdm8cWNpGLcGkjKBTz1zRYI32pJCV+n012UlZtngdaNk0sAAAA",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/plastico-08": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: la facciata laterale smontata dal modello",
+  "src": "villa-molza-plastico-08.jpg",
+  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACQBACdASoYABIAPu1kq0+ppSOiMBgIATAdiUATpnHYNT4ifAIqyBeMqFW5WwAA/vQn6PwBvH2tDRPso2NCfsK9sKKWeakmZCOPecUOU3+bgvTODGyVVjp5KmPBZR2BVjBlX8pazfcD6LRLAJzAN9p7d8vCeCPY4CjrX1ArMtxjESL3QAA=",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/plastico-09": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il fondo della base visto dall'alto",
+  "src": "villa-molza-plastico-09.jpg",
+  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACQBACdASoYABIAPu1mqU+ppaOiMBgIATAdiWUAxNgQ7UNszGgZJDfLIur6oEgA/vQp7AROPomkjmW6Kv9QM+BG+GApHeT0zt+4FLpnUFhCbW7IJngfUDWsY6/38P2LZt1SYvEWmREiv0uMTvCw6rRJlUdKbzCwQAA=",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/plastico-10": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il torrino d'altana e la falda del tetto",
+  "src": "villa-molza-plastico-10.jpg",
+  "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAQBQCdASoYABIAPu1ur1IppiQiqAgBMB2JQBhQAiO7bhZEU3AdZPrVCIk34W18gDxYAP7w0NsbmfH62JkbHZE/Ey2XDO8Sw162zA37/VyiNkEGWq2oGQx80aa72yFGlp2SozQu01a0uIM6F78Vzpl8/5zQ4H8iZPdqhgQmw2v64Gb8wB4Cpk4V1lAzbAAA",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/plastico-11": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: un fronte smontato durante il rilievo",
+  "src": "villa-molza-plastico-11.jpg",
+  "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBQCdASoYABIAPu1gp02ppSMiMAgBMB2JQBZ0JABgAI9CABWwEqC31owp4DJgsrKAAP7wy1hKMqetbHJR24kKCEhJijhIVvbvbJnIeRQiA55QNnsy6GTvLtzEtQfNX4z/8RiFi3P4W+EP6HMSWhaKYEx1RXScuCdaWZAAAAA=",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/plastico-12": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: un fronte smontato appoggiato al tavolo",
+  "src": "villa-molza-plastico-12.jpg",
+  "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAACwBACdASoYABIAPu1sqlGppaOiqAqpMB2JQBjegewkZGrJlnOeNjA6Ymnr4zrAAPnrmWJkmW3MWOGDUxdT8jNO/RgiIk/rz6KgL/1jimt7FvfdOx9k1X0PTzcMjIwTORwke85RWV4c3vX7CZGWxG+BFvyASFMjsgk8BqwgDYIGZ7JmQEl+KSC817MTvaPu/nlLmImHRnsgAAAA",
+  "color": "rgb(24,24,24)"
+ },
+ "progetti/villa-molza/plastico-13": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il tetto con il torrino sollevato a mano",
+  "src": "villa-molza-plastico-13.jpg",
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAQBQCdASoYABIAPu1krE4ppaSiKA1RMB2JQBgBoMDMwD0O7fvSRxPHjXpKu413m+gwAP7yol85egW3MI/WNKjAu7TgeU4Sfr4zzuelSEa+coCb5lYba1v1Oj74Uwc3+xSUixeHuAQxqHyWFSgAXe7W4YwBTqL/LTmOtdXddV8AAA==",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/plastico-14": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: la base del modello vista dall'alto",
+  "src": "villa-molza-plastico-14.jpg",
+  "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAAAwBQCdASoYACAAPu1qqk8ppiOiMBgIATAdiWUAtOmM5Vg/tb8hX7wKmJY4h1+QOpWGAAD7xDSKMkMacbuxxJiuSU1t9fpUvsl8WTZ6/+awQebL8VGFdfk8An3ae1xWS3bPaD7foNThHgKwtGtknHWtyBZNA9ZN5bGtSbEy2XQ+k+7irKW6AWeYXk4dYfTlXKm/g7GHRt1cO67uxUm+Tsm/eTdttON2vtQhUC/qFl0LwtERDb9WOq9hPuW8b67JioAAAA==",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/plastico-15": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: la struttura interna del tetto",
+  "src": "villa-molza-plastico-15.jpg",
+  "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABQBQCdASoYABIAPu1eqE6ppKOiMBgMATAdiUATpmHQLfVcs6Q4uwn0A1WuYKUwyEQM7cAA/uhskBBqSq6809Z4WCo0I93FDPUBytxq3h3NV6ehTT3yEth7W7R763heBb9xLNve9Zh6bbFrjZOB+SsCglTAof7KWMgdeB5WGJae2VzAgPvyKnDbHP0isJH4Jw1NMFb4A7VayAOp1edebjdibRALjheM38IJkQAAAAA=",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/plastico-16": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il corpo scala laterale in legno dipinto",
+  "src": "villa-molza-plastico-16.jpg",
+  "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAQBQCdASoYABIAPu1or1CppaQiqAqpMB2JYgC7AA697hPUeW/IPnFosR7m9pIKjPvgAP6sRO6UJGQjqos+QRTWCs8WwyMTXMR3hTnTINaEi0mekEypFE5EhIPi7O4O+IBlr7ZZVh9f0vvikcnQonR2zv01z+FOFXyOCmYmIKuPPJ49B/x+d0qdLKu+uHDzaf+iWO73smxM3r+3ivRZ0fz5lHSB5I/88czsfl/4ohmBLiT1gPhHYogFvzlgUAAA",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/plastico-17": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: la facciata e il corpo scala laterale",
+  "src": "villa-molza-plastico-17.jpg",
+  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAACwBACdASoYABIAPu1qrFEppaQiqAqpMB2JQAAEs1h48BbSZMt6M+uRL0WQ0SyAAP2TJQlx8+IDkP/l/gcs69oo6q6nKcU+PZxrEfJUcObK4GAWwTzj/2EvgNBiVr7fA4Ez/8E8Et2G0xA3wX4ewS8XKypXABNeiJJE93NqvXs0vQvjpa6i/pOkd14ev6HPP2h1m2ZBYPDzy+zYh2DuZFwGJBNKQqQ+9hu6qa8UN59HDNQAAAA=",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/plastico-18": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il tetto sollevato per mostrare l'interno",
+  "src": "villa-molza-plastico-18.jpg",
+  "lqip": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAABQBQCdASoYABIAPu1ur1IppiQiqAgBMB2JQAq6F4CMIC/wGgoR0qPiZ8kNLDf3GMMTeQAA++xuapif9RQ8J56ZCVrAYUrvXFbufjQKNG3RXjdI9KvIhKx802asVpqDkpINTZaKWN5jK/9618VqtM4W+Nv9yozIP52AUqHuRULuv6BKMvWVyBY5WbchJMjEVdYx8zsRX1hhbgArmKmNCydxorx08P/XyWdZgMdqYSLaEP2+5PNnW/46JrwPSnRA9KSQHUpWVXamtRDVBvAAAA==",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/plastico-19": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: l'interno della base con il foro centrale",
+  "src": "villa-molza-plastico-19.jpg",
+  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQBACdASoYABIAPu1urlIppiQiqAgBMB2JZQC/OA8uSaC8OsoOry/bXOlUv1Q0CAD9UhyMwHyphhD4Jx4dvPrGoZNDCJi8oqZA24pSZk1X4M7ge7EfnodaOitQ9U0QUFCH4S5IQdP69x14E7WkxxXRTklscjy5+6WMGvvB2ntTaFAnqc0h3PpxnN0EJxw/aKdPe9FYOQhsSBLUg4ekWxAOHx8+qZAAAAA=",
+  "color": "rgb(184,168,152)"
+ },
+ "progetti/villa-molza/plastico-20": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il sottotetto interno illuminato",
+  "src": "villa-molza-plastico-20.jpg",
+  "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAQBQCdASoYABIAPu1srVEppiQiqAqpMB2JQBYj7OeVBKIG0JcOUp6X2QQat+p3RMYAAP7r2lLCJ5WKGGKn8RnXEBRzpgbOa7zQHmV+Uj9XJZ6u2g/HclOEEV8p/f8ohJ3/R6X+4iArXq8K0I8vB9A974kQOQcacJa/ig/U2ViW8qskV13RMdX0DH7ornhbVIdyQAihwIPYAA==",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/plastico-21": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: la base vista dall'alto sul tavolo intarsiato",
+  "src": "villa-molza-plastico-21.jpg",
+  "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAACQBQCdASoYACAAPu1kqE2ppaOiMAgBMB2JZQCw8AgR+1vYPLuXzXai+OOe6P60Jc/huLAcAAD+RAndf9P0aj6YCS3kuMsbrczuw5yE4bRyfmX53E4vfX5Ip2YsBwNEK71/aYtAjnvDPCThR3uKXwrlUyeTTOsRpKM33QRRchW3VG8G9csPRa0cYh5vTMw42oI4igV8tDlQtOLctVlHL+5SMQ37rpGJDKlw8BO1zswzdX5EYUeKKWI4e7itgAcyWauEsugMqkHrD+r6HQC3HcHTODAAAA==",
+  "color": "rgb(152,136,120)"
+ },
+ "progetti/villa-molza/plastico-22": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: l'interno del salone con la balaustra",
+  "src": "villa-molza-plastico-22.jpg",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACwBACdASoYABIAPuVep02pJSOiMAwBIByJZwAAW+sglItAqjP/u5D4PgxE2ZQAAP7vPk0lD3leWzO76gG7J92pbjcmqUfID3C29xqK5PHtSTPTUGce2PnEfRDft1r2Xomk/QPty+4mdOkUsTkzhS54h+8i7CKM6s9JRwAA",
+  "color": "rgb(24,24,24)"
+ },
+ "progetti/villa-molza/plastico-23": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il piano intarsiato del tavolo su cui poggia",
+  "src": "villa-molza-plastico-23.jpg",
+  "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAABQBQCdASoYABIAPu1ur1IppiQiqAgBMB2JZQC7BbLR+IUDrj0A7QL0ScDMgtcoRORecgAA/uNLLvXd87qkxuz6DsBKsIccktWiCU5Jv9lAMRoyM8tJpZUFkPPLA4qyKdDFvNJ4027NcHkJFFPaa4AhgyS60tYhNxZMMe9ip8Q1bUJjFfuRwI0N9U4tTlH4MQx0nEuQWKLIZst9TcpIHzSDJtpkNg49dGnO0g48IvBIe0wjehEs5+CEg8Jk2BLExIbKuEwezsRjWAAA",
+  "color": "rgb(24,24,24)"
+ },
+ "progetti/villa-molza/plastico-24": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: l'interno del modello visto dall'alto",
+  "src": "villa-molza-plastico-24.jpg",
+  "lqip": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAACQBQCdASoYACAAPu1qrFEppaQiqAqpMB2JZwDNwdwBeIGWYf5ivTVvnCFGVM7AqLt1njYoAAD++cfOczGtOdFnqBHSpI8mFsVqFFqrqztRMImO4R8rTnRg/D+gxvpN2+x6VQs/OZUNVjnB0bUN6PwSlq+ZtjCgoHP8AUvETlyzaXpAG+aTG3sahQmnsxsqPqPLWzdxKOTPNUfj4IRVn5HEhFHDUC964dGLhD54QTnf70yXxS4tBJqQjGVc3J78iK65lIqWk6w6LtKpHUUTHEtcoAA=",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/plastico-25": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il salone interno in penombra",
+  "src": "villa-molza-plastico-25.jpg",
+  "lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAwCdASoYABIAPu1kqU2ppaQiMAgBMB2JaQAAW+svWkp0ex72gAD+9BpsKdpUv7mK+oTvb28DBeXw5XNNvugAAAA=",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/plastico-26": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il salone interno con la balaustra circolare",
+  "src": "villa-molza-plastico-26.jpg",
+  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABQBQCdASoYACAAPu1oqk8ppiOiKA1RMB2JZQCo9BF4CtJGf6Xtsr5S777taUvEjUaNhMAA/uvjL2CkpzziqKOg1Q4KNT1OvVglqXX2J1DRv9E9Nwmtd9mWipBLth6tawNZ/rEPwGp011ZXU1YERYBO6PyCqn+zKqpWu7p2mT9ABGl2EcJVnnDYZSMDGAAAAAA=",
+  "color": "rgb(40,24,24)"
+ },
+ "progetti/villa-molza/plastico-27": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: uno scorcio interno attraverso una porta",
+  "src": "villa-molza-plastico-27.jpg",
+  "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAACwBQCdASoYACAAPu1mrVAppSQisBgIATAdiWUAtuNfwRPPFrG81LSu3Qh/hSs02cTFR2T/rrgA/vzalCu17/dy0goC1BztmjkGISUqWJduI5vBlEMGUZXOBGZjsetRtgWta9yA0Pz4yhtxlI07w/3av4YoIA4kqSCSFQhfAHDeSW9REWmUJIr5x7Gz74nk+6/SY+MYaN4RnjQ3/+mUJ45dsbpJyim5W5lMGSzzTmbemtimSBRZYIQgQ4E1PBnz4G/vrvsitpYaUAAA",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/plastico-28": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il salone interno con la balaustra circolare",
+  "src": "villa-molza-plastico-28.jpg",
+  "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBQCdASoYABIAPu1irFAppSQisBgIATAdiWUAnQAQqgbBE18qeuQGNSjoTWTJoZrgAP7bGaYARSN8WkFuRPu7kHipxJcy0XzDoz1NAzUpq1kwsq/HkmNknlY0aNKfbqlHkRZPT1lofTwIBSYAAA==",
+  "color": "rgb(72,56,40)"
+ },
+ "progetti/villa-molza/plastico-29": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il modello ricomposto con il torrino d'altana",
+  "src": "villa-molza-plastico-29.jpg",
+  "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAACwBACdASoYABIAPu1ur1IppiQiqAgBMB2JQBTigjDeCOPmNv+Cq1S3VyHPiwswAP5O//I4fqvoD9pxKUmGV7SrKsIoCKLQB5ovvW7HsAS+XTTf8GBAj6kSGq5xy3GDtvKIUCZAIpRHxM9n3SxClhGatF6uAyj8Ml17qbfiMGj40HayxHQAAA==",
+  "color": "rgb(88,40,24)"
+ },
+ "progetti/villa-molza/plastico-30": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il fronte con il frontone mistilineo nello studio",
+  "src": "villa-molza-plastico-30.jpg",
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBACdASoYABIAPu1qr1CppaQiqAqpMB2JYwCdABEkfQhv5DkX/GUcFUoAAP7jXipEwAmbENkltmeyh64+XWLh//q5eEaxzgsSfk9T2ccWsqhs+IiohIyHuCfvwe1+647uc9bltnor10CUsHcTlOFJt7Jkc0w+00s18KF+Tuo2LIN7q4VRlggJYXlO6q6gkYAAAA==",
+  "color": "rgb(40,24,24)"
+ },
+ "progetti/villa-molza/plastico-31": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: la facciata laterale e il corpo scala",
+  "src": "villa-molza-plastico-31.jpg",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwBQCdASoYABIAPu1qrVCppaQiqAqpMB2JYwC7M2QBsrTaBD6YRVzvBsfIg0U4fB3aUAD+7ohfLC00eefyIQ61WGehgLiPOxPZO5h8R79vYu7Xs2uizy9xwvWZPkpgMhlehlu6QWQ/Rari0sVAiOzHfGsW6GN8/B7mgAAA",
+  "color": "rgb(56,24,24)"
+ },
+ "progetti/villa-molza/plastico-32": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il fronte con l'orologio",
+  "src": "villa-molza-plastico-32.jpg",
+  "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwBACdASoYABIAPu1orVCppaQiqAqpMB2JQBOmZfg1QGGIb0IYE7OBR5Vmu/+hXjQA/u6ITJwgxHCSybvCjbzruN/51n9LarPzSk3/LlsyvG2UW1zvA27q7hEwFy6NN6/WlPHgezBsYWq3IwgAH9uvwS3utJPzmuwR/r/CQXeUAxCxv17JoAAA",
+  "color": "rgb(56,24,24)"
+ },
+ "progetti/villa-molza/plastico-33": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il fronte mistilineo e la facciata laterale",
+  "src": "villa-molza-plastico-33.jpg",
+  "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACQBACdASoYABIAPu1qrFEppaQiqAqpMB2JYwAALa51axyYBVCNyexcGwhUVgAA/u6IX9gOgvL0oHdJa3Sl/jfLAxnLor/jWefykawTY8hf2vfH+60WB+lToKzRn/ElR+CSe04mMeIRZGtqzX5pLfD1cPlJX0HxkaGoFU9wAAA=",
+  "color": "rgb(56,24,24)"
+ },
+ "progetti/villa-molza/plastico-34": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: la facciata principale con lo scalone",
+  "src": "villa-molza-plastico-34.jpg",
+  "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBQCdASoYABIAPu1iq1AppSOisBgIATAdiWQAnQAQ8Ccah0F/0G+cOA25K4lWscSMAAD+zUpkVEtDsTWQVAS+XmbXzcJKgKUm5nbx9XanIjDW64D/c+VOnty4bEHoJk3FURM2SM8fhtXG7RqFt0KRxGaZ3IYR0bYNnwTqqim7KUTuUaU4fwRvYD1TCU+2sT/i0QAA",
+  "color": "rgb(120,56,40)"
+ },
+ "progetti/villa-molza/plastico-35": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: la facciata principale ricomposta",
+  "src": "villa-molza-plastico-35.jpg",
+  "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACQBQCdASoYABIAPu1oqU8ppiOiMBgIATAdiWIAuzOTPAgVI4AfCA7Miuvckn/KbQXn441IQAD+oh6l5Xs4Kw9taQi9+r86ypmdui47h2fWG6DSmq6osV8GJGkdBOeqRVS6qWi+49AOeKpeJAyIHYu4V9G3vAdvxuyuliUgOk2xGktqoloBMeAAAAA=",
+  "color": "rgb(136,72,40)"
+ },
+ "progetti/villa-molza/plastico-36": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: la facciata principale sul tavolo d'epoca",
+  "src": "villa-molza-plastico-36.jpg",
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACwBACdASoYABIAPu1qrlCppaQqqAqpUB2JYgCzgBDblVb4t/dYizRgUMy3a/GAAP7aEPURq654NydevZaS/7RwFa3/+R7957Ta9LgqxmJii7bPbiANRi0LupH/mGHeWLcYoEUwqI5g8tCZkCNdH6SzysHbbC5MbK/t/IkEApwAAA==",
+  "color": "rgb(24,24,24)"
+ },
+ "progetti/villa-molza/plastico-37": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: la facciata laterale con il torrino",
+  "src": "villa-molza-plastico-37.jpg",
+  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAADwBACdASoYABIAPu1qrlCppaQiqAqpMB2JQBXDgZCK1/c65JqHlatX5LyQgU/YWAAA/rbCjFx/StJ5lbfjKYR7mPmtSNU1Q4AJTGOYxckg1MHq8vjLpzrsNtM3jI0Bne5nd/apW+SJHW2CovBLgLWw3v6s+b/Fbi0GzERtHb0aeh5eFESKPsARKfHozR04tw/dOhKqzYw/5KdTNQAAAA==",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/plastico-38": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: la facciata principale con il frontone",
+  "src": "villa-molza-plastico-38.jpg",
+  "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABQBQCdASoYABIAPu1qrVCppaQiqAqpMB2JQBUe5YAbdwTqJfWw9is9adz0Stmdn8YKooAA/uVuIkuRORBdBo9kAlCtQj+jF+gvUAb+VyFvgBjSaVvdcG1ZBeTN7evDLTh+X4xoonRPGXrLcbd8myATteoXR8D328Aw6B8JF2KMe4K9uuuTVWgdoId7976sLXXdhg6CLKAxWvs3e9qga4b0hSrwRuIzN/ORRxCEAAA=",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/plastico-39": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: la facciata principale e il torrino d'altana",
+  "src": "villa-molza-plastico-39.jpg",
+  "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABwBQCdASoYABIAPu1sq1EppaOiqAqpMB2JZgCo9BE+BrEfL/yuJGcHqnHj+se/s9iN47gAAP7NccWbKcAR+WH39v3XYE1NVlckXL8znQSZqtI3UQvZ796m1VSVckXWx+XV9uIEHw9p+ToJ7YNufbeCihOw6aZxbLtszf8F+NcII1X0apN8MPud+aIAAA==",
+  "color": "rgb(120,56,40)"
+ },
+ "progetti/villa-molza/plastico-40": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: la facciata principale nella sala rossa",
+  "src": "villa-molza-plastico-40.jpg",
+  "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAwBQCdASoYABIAPu1orlCppaQiqAqpMB2JYgCdM6HBiua0u8I6bPq2GexDjzin0XezcAD+u/HD9yHdelfonRkUdmfvASkHwb76/HwX0L26joK4uGaWcBoUsA8ziCh30LMM5mlkHRmJKoQ+aZyxusoOwIes5eXxG2kaEAxhR0YsnmmHY1wEuC+LS8AAAA==",
+  "color": "rgb(136,72,40)"
+ },
+ "progetti/villa-molza/plastico-41": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: vista d'angolo della facciata principale",
+  "src": "villa-molza-plastico-41.jpg",
+  "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwBACdASoYABIAPu1sq1EppaOiqAqpMB2JYgCdMtDBqCQcKIXi/fnt2MnzqHNu0iAA/ql43gRlByHR3st9j2PDQ50UFoPW5eTo9u9oCftcEWvZsKsW5c9PnndTHp/VZPFnAbrH3Un3XunziNg1GvTSDdWr4WpSuKl8zLfqFbgLNnwX/YkGIuAA",
+  "color": "rgb(168,72,40)"
+ },
+ "progetti/villa-molza/plastico-42": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: vista d'angolo del modello ricomposto",
+  "src": "villa-molza-plastico-42.jpg",
+  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAACQBQCdASoYABIAPu1sqVGppaOiqAqpMB2JYgCdMuN/UBH/4QPwUSowc0FhWhWM5+tqluAIAAD+70idMGwKGXvS5fjkET26LByby4ZwACs5Rv7NGygJ9JR/77T+jaWYmIU1opFuOsIo7JI7nCeN52qma+5fy7v31pBdgIggWEu2KKVF/UhBmfd7trL+KrSJQAA=",
+  "color": "rgb(120,56,40)"
+ },
+ "progetti/villa-molza/plastico-43": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il fronte con lo scalone e i candelabri",
+  "src": "villa-molza-plastico-43.jpg",
+  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBQCdASoYABIAPu1sq1EppaOiqAqpMB2JQBWGcdgm+KkkaHqZjmPsZuByQrz0dp2zAAD+zYnCBYzTk9dwOhcJK4eWtK7vi6J0S2unwelKYxSWCGyVOV9en6qO52kuZZoyRfq8/TbnqfPSXUzeRWamXW+c80k2vChiGa9H1hpEtK+dYAA=",
+  "color": "rgb(120,56,40)"
+ },
+ "progetti/villa-molza/plastico-44": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Plastico storico in legno di Villa Molza: il fronte con lo scalone e i candelabri",
+  "src": "villa-molza-plastico-44.jpg",
+  "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADwBACdASoYABIAPu1wsFKppiSiqAgBMB2JYgCxHsdBeY/GNe2O3geUQr7pxpx2s8gA/qmDMUg3aBbzfdNndgNkjVINHBiHmSivx38hSf5XZCnfqMflOO7EA/qoDsiYglpD7LToqHa0lmojRD0cHJE5KYOAesTYY4D1eBUgieqCsMXR/CO024XkhYAAAA==",
+  "color": "rgb(152,72,40)"
+ },
+ "progetti/villa-molza/viale-01": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il viale d'ingresso con i pilastri rossi e il filare di pioppi",
+  "src": "villa-molza-viale-01.jpg",
+  "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBQCdASoYABIAPu1qqU8ppiOiMBgIATAdiUAY3oI+3Uh6zK6X5mR9aT+VQC2cIpDzwAD+m2qrLUsKvHjCm2iX22t+R+zKwEMM+aibjq1JGK1R7B4yB3BtYZqgoeit2RZ9PF4Fg5SIfvxOCMR8B0LQlull47Vccm6nmZ1h69NXhu5720qgAA==",
+  "color": "rgb(200,200,200)"
+ },
+ "progetti/villa-molza/viale-02": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): i pilastri rossi del cancello sul viale d'ingresso",
+  "src": "villa-molza-viale-02.jpg",
+  "lqip": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAAAwBQCdASoYACAAPu1qrlCppaQiqAqpMB2JQBadBp4X+KpZvGaG9wECkMaF8PFk1tUBAAD+6oNEDyhOI1OeLoMZYAmpdr6pOSsCPcJF0ElQytjrbYvRHgx8vYEqfwdvGswvL3Kkhc2shmeGhrZBQ+N3SeBRlN346pTxy9/0eb449RejEtqIWmFIh18/SYzHA5jM4tz+Rf0/1ApiX0DQ3GRz3XUgenFgqOn3COHmlk8KZmeXS3X2XTCWqaLv0IZIkkgVNBk8JSNzaWSUuAAAAA==",
+  "color": "rgb(200,232,248)"
+ },
+ "progetti/villa-molza/viale-03": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): un pilastro rosso del cancello d'ingresso",
+  "src": "villa-molza-viale-03.jpg",
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADwBACdASoYABIAPu1qqU8ppiOiMBgIATAdiWMAuwAQ9SX0wyLocfGwBs8RbvlCJwAA/uqLB11nnGvf/Aq0gGI3IALmQiBqWPfpfbIQfksI1au0X/K58B6qHRXVKiU3M/s5t94Zkpjpv6cvWz6kX24YqQA1ZK9Uf+DfDFrSbTgAAA==",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/viale-04": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il fosso lungo il viale d'ingresso durante i lavori",
+  "src": "villa-molza-viale-04.jpg",
+  "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAAAwBQCdASoYACAAPu1mqU4ppaOiMAgBMB2JQBOmW0hsD3eDWfcG1qeoF3ceQZ6wpjkZAAD+0vzTnBlAcBZV83yg7UQDX4YaIIn2DEBhqsLF7WkposbW/68Yy4LycBvgqBtOlf2agZtucx9qpLZa2Vv1hHgv6AEDxoTsN2gciVwHDhRUfJFf+ECCXgNPPsmmBGxyuUOFxSDKzOkSyAVpokB5E8lYuKgjpzcnuu3RYcWDXgAA",
+  "color": "rgb(200,232,248)"
+ },
+ "progetti/villa-molza/viale-05": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il fosso lungo il viale d'ingresso durante i lavori",
+  "src": "villa-molza-viale-05.jpg",
+  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADwBACdASoYACAAPu1qrVCppaQiqAqpMB2JQBYdhp4WWXhd4vhamgI3co7dLFxoSQAA/vN5BuEmYVkqLrgPOolTPn5xkCfqAijTAb2Z3Elds7EpiHmPzoVCpArrJMYgTe44k9s6yux4gFwCkBhfXX/aQUybPNn6huitMLpwtziwsK0DZnEqMfBWy093bEl+rHdsJoR6ed5TfIZraHY5kfXanFOGFgAAAAA=",
+  "color": "rgb(248,248,248)"
+ },
+ "progetti/villa-molza/viale-06": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): lo scavo per la tombinatura del fosso lungo il viale",
+  "src": "villa-molza-viale-06.jpg",
+  "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABQBACdASoYABIAPu1orVCppaQiqAqpMB2JYwCxHxgAtW4+StTyTxx4lkIAAJ5/FMSQIsm/bIto91xNlDtLbG2SfSU6slG3R1nqyf78BTy+t5RPR0aUOA3mQnVxQAs3wTrp9eeDCScdeCYrm8ew/0AAAAA=",
+  "color": "rgb(120,152,88)"
  },
  "progetti/villetta-classe-a-medolla/render-01": {
   "w": 1100,
