@@ -40,9 +40,9 @@ import { metodo } from "../data/site";
   <div>
     <ol class="deck-stage" aria-roledescription="carosello" aria-label="Le quattro fasi del metodo">
       {metodo.map((m, i) => (
-        <li id={`fase-${m.n}`} class="deck-card" data-card={i} aria-roledescription="fase" aria-label={`Fase ${i + 1} di ${metodo.length}: ${m.title}`}>
+        <li id={`fase-${m.n}`} class="deck-card gray-hover" data-card={i} aria-roledescription="fase" aria-label={`Fase ${i + 1} di ${metodo.length}: ${m.title}`}>
           <div class="relative aspect-[16/10] overflow-hidden bg-ink">
-            <Img id={m.img} sizes="(min-width:1024px) 22rem, (min-width:640px) 45vw, 90vw" class="size-full object-cover" />
+            <Img id={m.img} sizes="(min-width:1024px) 22rem, (min-width:640px) 45vw, 90vw" class="gray-img size-full object-cover" />
           </div>
           <div class="flex flex-1 flex-col p-5 md:p-6">
             <div class="flex items-center gap-3">
