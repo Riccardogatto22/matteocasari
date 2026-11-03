@@ -30,7 +30,7 @@ const sistemi = [
           <div class="mt-9 grid gap-4 md:grid-cols-2">
             {sistemi.map((s) => (
               <a href={`#${s.id}`} class="group relative isolate flex min-h-[16rem] items-end overflow-hidden rounded-2xl p-6">
-                <Img id={s.img} eager sizes="(min-width:768px) 46vw, 100vw" class="zoom-img absolute inset-0 -z-20 size-full object-cover" />
+                <Img id={s.img} eager sizes="(min-width:768px) 46vw, 100vw" class="gray-img zoom-img absolute inset-0 -z-20 size-full object-cover" />
                 <span class="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/50 to-transparent" aria-hidden="true"></span>
                 <span><span class="block text-2xl font-bold tracking-[-0.02em]">{s.name}</span><span class="mt-1 block max-w-md text-white/80">{s.claim}</span></span>
               </a>

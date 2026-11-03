@@ -22,8 +22,8 @@ const h1 = md(title).replace(/\*(.+?)\*/g, "<em>$1</em>");
             {text && <p class="text-lead mt-6 max-w-2xl text-white/80" set:html={md(text)} />}
             <slot />
           </div>
-          <div class:list={["img-r", contain ? "bg-white p-3 md:p-4" : "bg-ink-3"]}>
-            <Img id={image} eager sizes="(min-width:1024px) 42vw, 100vw" position={position} class:list={["w-full", contain ? "max-h-[26rem] object-contain" : "aspect-[4/3] object-cover"]} />
+          <div class:list={["img-r", contain ? "bg-white p-3 md:p-4" : "group bg-ink-3"]}>
+            <Img id={image} eager sizes="(min-width:1024px) 42vw, 100vw" position={position} class:list={["w-full", contain ? "max-h-[26rem] object-contain" : "gray-img aspect-[4/3] object-cover"]} />
           </div>
         </div>
       </div>
@@ -32,8 +32,8 @@ const h1 = md(title).replace(/\*(.+?)\*/g, "<em>$1</em>");
 ) : (
   <section class="bg-white pt-[5.5rem]">
     <div class="container-site pt-3 md:pt-5">
-      <div class:list={["on-dark relative isolate flex items-end overflow-hidden rounded-[1.5rem] bg-ink text-white md:rounded-[2rem]", tall ? "min-h-[80svh]" : "min-h-[58svh] md:min-h-[66svh]"]}>
-        <Img id={image} eager sizes="(min-width:1440px) 1440px, 100vw" position={position} class="hero-img absolute inset-0 -z-10 size-full object-cover" />
+      <div class:list={["group on-dark relative isolate flex items-end overflow-hidden rounded-[1.5rem] bg-ink text-white md:rounded-[2rem]", tall ? "min-h-[80svh]" : "min-h-[58svh] md:min-h-[66svh]"]}>
+        <Img id={image} eager sizes="(min-width:1440px) 1440px, 100vw" position={position} class="hero-img gray-img absolute inset-0 -z-10 size-full object-cover" />
         <div class="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/55 to-ink/25" aria-hidden="true"></div>
         <div class="absolute inset-x-0 top-0 -z-10 h-40 bg-gradient-to-b from-ink/60 to-transparent" aria-hidden="true"></div>
         <div class="relative w-full px-6 pb-12 pt-20 md:px-14 md:pb-16 md:pt-24">

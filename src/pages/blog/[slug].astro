@@ -44,8 +44,8 @@ const article = {
     </header>
     <div class="container-site grid gap-10 pb-12 md:pb-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,44rem)_minmax(0,1fr)]">
       <figure class="lg:col-start-1 lg:row-start-1">
-        <button type="button" data-lightbox={d.cover} class="block w-full overflow-hidden rounded-2xl bg-sand ring-1 ring-line lg:sticky lg:top-28" aria-label="Ingrandisci l’immagine">
-          <Img id={d.cover} eager sizes="(min-width:1024px) 22vw, 100vw" class="w-full" />
+        <button type="button" data-lightbox={d.cover} class="group block w-full overflow-hidden rounded-2xl bg-sand ring-1 ring-line lg:sticky lg:top-28" aria-label="Ingrandisci l’immagine">
+          <Img id={d.cover} eager sizes="(min-width:1024px) 22vw, 100vw" class="gray-img w-full" />
         </button>
       </figure>
       <div class="prose-mc lg:col-start-2 lg:row-start-1"><Content /></div>
@@ -64,7 +64,7 @@ const article = {
       <div class="mt-6 grid gap-6 md:grid-cols-3">
         {others.map((x) => (
           <a href={`/blog/${x.id}/`} class="group flex gap-4">
-            <div class="aspect-square w-24 shrink-0 overflow-hidden rounded-xl bg-sand"><Img id={x.data.cover} sizes="6rem" class="size-full object-cover object-top" /></div>
+            <div class="aspect-square w-24 shrink-0 overflow-hidden rounded-xl bg-sand"><Img id={x.data.cover} sizes="6rem" class="gray-img size-full object-cover object-top" /></div>
             <h2 class="text-[1.15rem] leading-snug group-hover:text-stone">{x.data.title}</h2>
           </a>
         ))}

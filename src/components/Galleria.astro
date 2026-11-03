@@ -17,7 +17,7 @@ const ar = (id: string) => Math.min(Math.max(media(id).ratio, 0.6), 2.4).toFixed
 <div class="jgal">
   {primo.map((id) => (
     <button type="button" data-lightbox={id} style={`--ar:${ar(id)}`} class="group block overflow-hidden rounded-lg bg-sand" aria-label="Ingrandisci l’immagine">
-      <Img id={id} sizes="(min-width:1024px) 34vw, (min-width:768px) 45vw, 60vw" class="zoom-img size-full object-cover" />
+      <Img id={id} sizes="(min-width:1024px) 34vw, (min-width:768px) 45vw, 60vw" class="gray-img zoom-img size-full object-cover" />
     </button>
   ))}
 </div>
@@ -30,7 +30,7 @@ const ar = (id: string) => Math.min(Math.max(media(id).ratio, 0.6), 2.4).toFixed
     <div class="jgal mt-2.5 md:mt-3">
       {altre.map((id) => (
         <button type="button" data-lightbox={id} style={`--ar:${ar(id)}`} class="group block overflow-hidden rounded-lg bg-sand" aria-label="Ingrandisci l’immagine">
-          <Img id={id} sizes="(min-width:1024px) 34vw, (min-width:768px) 45vw, 60vw" class="zoom-img size-full object-cover" />
+          <Img id={id} sizes="(min-width:1024px) 34vw, (min-width:768px) 45vw, 60vw" class="gray-img zoom-img size-full object-cover" />
         </button>
       ))}
     </div>

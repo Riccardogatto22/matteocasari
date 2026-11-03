@@ -7,7 +7,7 @@ const { id, thumb, title, class: cls } = Astro.props;
 
 <figure class:list={["group", cls]}>
   <button type="button" data-yt={id} class="relative block aspect-video w-full overflow-hidden rounded-2xl bg-ink" aria-label={`Riproduci il video: ${title}`}>
-    <Img id={thumb} sizes="(min-width:768px) 33vw, 100vw" class="zoom-img size-full object-cover" alt="" />
+    <Img id={thumb} sizes="(min-width:768px) 33vw, 100vw" class="gray-img zoom-img size-full object-cover" alt="" />
     <span class="absolute inset-0 bg-ink/25 transition-colors group-hover:bg-ink/10" aria-hidden="true"></span>
     <span class="absolute left-1/2 top-1/2 grid size-16 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white text-ink shadow-xl transition-transform group-hover:scale-110" aria-hidden="true">
       <svg class="ml-1 size-6" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>

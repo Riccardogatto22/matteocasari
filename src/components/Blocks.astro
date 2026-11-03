@@ -37,10 +37,10 @@ const tone = (d: boolean) => ({
     <section class:list={["py-10 md:py-14", t.section]}>
       <div class="container-site">
         <div class:list={["grid items-center gap-10 lg:grid-cols-2 lg:gap-16", b.reverse && "lg:[&>figure]:order-2"]}>
-          <figure class="reveal relative">
+          <figure class="group reveal relative">
             <div class:list={["img-r", b.contain ? t.frame : ["aspect-[4/3]", t.media]]}>
               <button type="button" data-lightbox={b.img} class="block size-full" aria-label="Ingrandisci l’immagine">
-                <Img id={b.img} sizes="(min-width:1024px) 45vw, 100vw" class:list={["size-full", b.contain ? "max-h-[32rem] object-contain" : "object-cover"]} />
+                <Img id={b.img} sizes="(min-width:1024px) 45vw, 100vw" class:list={["size-full", b.contain ? "max-h-[32rem] object-contain" : "gray-img object-cover"]} />
               </button>
             </div>
           </figure>
@@ -84,8 +84,8 @@ const tone = (d: boolean) => ({
             <h2 class="text-h2">{b.title}</h2>
             {b.intro?.map((p) => <p class:list={["mt-4 leading-relaxed", t.muted, t.strong]} set:html={md(p)} />)}
             {b.img && (
-              <button type="button" data-lightbox={b.img} class:list={["mt-8 block w-full img-r", b.contain ? t.frame : ["aspect-[16/10]", t.media]]} aria-label="Ingrandisci l’immagine">
-                <Img id={b.img} sizes="(min-width:1024px) 40vw, 100vw" class:list={["size-full", b.contain ? "max-h-[26rem] object-contain" : "object-cover"]} />
+              <button type="button" data-lightbox={b.img} class:list={["group mt-8 block w-full img-r", b.contain ? t.frame : ["aspect-[16/10]", t.media]]} aria-label="Ingrandisci l’immagine">
+                <Img id={b.img} sizes="(min-width:1024px) 40vw, 100vw" class:list={["size-full", b.contain ? "max-h-[26rem] object-contain" : "gray-img object-cover"]} />
               </button>
             )}
           </div>
@@ -137,7 +137,7 @@ const tone = (d: boolean) => ({
         <div class:list={["mt-8 grid gap-3 md:gap-4", b.layout === "triptych" ? "grid-cols-2 md:grid-cols-3" : b.layout === "grid" ? "grid-cols-2 lg:grid-cols-4" : "md:grid-cols-2"]} data-lightbox-group>
           {b.images.map((id) => (
             <button type="button" class:list={["reveal group relative block img-r", b.contain ? t.frame : t.media]} data-lightbox={id} aria-label="Ingrandisci l’immagine">
-              <Img id={id} sizes={b.layout === "pair" ? "(min-width:768px) 47vw, 100vw" : "(min-width:768px) 31vw, 50vw"} class:list={["zoom-img w-full", b.contain ? "object-contain" : "aspect-[4/3] object-cover"]} />
+              <Img id={id} sizes={b.layout === "pair" ? "(min-width:768px) 47vw, 100vw" : "(min-width:768px) 31vw, 50vw"} class:list={["zoom-img w-full", b.contain ? "object-contain" : "gray-img aspect-[4/3] object-cover"]} />
               <span class="absolute bottom-3 right-3 grid size-9 place-items-center rounded-full bg-white/90 text-ink opacity-0 transition-opacity group-hover:opacity-100" aria-hidden="true">+</span>
             </button>
           ))}

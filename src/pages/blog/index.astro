@@ -69,7 +69,7 @@ const blog = { "@type": "Blog", "@id": abs("/blog/#blog"), name: "Blog di Matteo
                     eager={i === 0}
                     sizes="(min-width:1024px) 32rem, 100vw"
                     position={p.data.cover === "chi-sono/ritratto" ? "50% 6%" : "50% 0%"}
-                    class:list={["zoom-img size-full", contain ? "object-contain p-6" : "object-cover"]}
+                    class:list={["zoom-img size-full", contain ? "object-contain p-6" : "gray-img object-cover"]}
                   />
                   <span class:list={["absolute left-0 top-0 rounded-br-xl px-3 py-1.5 font-heading text-base", toneText[i % 4]]}>{String(i + 1).padStart(2, "0")}</span>
                 </div>
