@@ -485,6 +485,7 @@ export const progetti: Progetto[] = [
     ],
     gallery: serie("progetti/villa-molza/foto"),
     gruppi: [
+      { titolo: "La villa oggi", testo: "La dimora restaurata nelle immagini di villamolza.it: la facciata illuminata, il giardino con la fontana, il viale alberato e la sala con la piscina interrata.", ids: serie("progetti/villa-molza/oggi") },
       { titolo: "Il progetto", testo: "La facciata cinquecentesca e i render del restauro.", ids: serie("progetti/villa-molza/foto") },
       { titolo: "Esterni, scalone e vasche", testo: "Il prospetto rosso, lo scalone in mattoni, le vasche, il muro di cinta, i cippi e i frammenti di colonne in pietra del giardino.", ids: serie("progetti/villa-molza/esterni") },
       { titolo: "Interni e cantine", testo: "Le sale e le cantine in mattoni a vista restaurate per il catering, i bagni in vetro e le demolizioni prima dei lavori.", ids: serie("progetti/villa-molza/interni") },

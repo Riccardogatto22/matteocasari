@@ -6374,6 +6374,66 @@
   "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAAAwBQCdASoYACAAPu1sq1EppaOiqAqpMB2JZwDJEGllm+/qvIB45NmuEsf2Y/HAeknUAAD+8b/RI/9XPBt3oIJr9X8epPUak+9cxsNMTrpU8wbGh6DP8Ao0vYoSzSFfTmV1gtceT7MmDSbA1bDNBNwbHXNSQrq5ruRaPFgr717DoqeWbii1EFXy9psXB36DfHgewdsUNzhtVc5BE5WX2tMHgAA=",
   "color": "rgb(24,24,24)"
  },
+ "progetti/villa-molza/oggi-01": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   1920
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): la facciata cinquecentesca restaurata, illuminata di sera, in fondo al viale d'ingresso",
+  "src": "villa-molza-oggi-01.jpg",
+  "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdGuzAUSqIH9KQfNdM1gIAAP6/MZzmDipqvRjErle8OKCaJeyGktg4IV0DaKOhd0FBSvOZAttvn2acArZOm73/5DuW8G2Wx38OmH0m3tkYXnPHZf8vUw3VOBiAN+p9VdVoMRFizD2hajfIb+AIIAA=",
+  "color": "rgb(8,8,8)"
+ },
+ "progetti/villa-molza/oggi-02": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   1920
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il fianco della villa restaurata con la fontana e il giardino",
+  "src": "villa-molza-oggi-02.jpg",
+  "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACsOUAKlFYw3TL+MMfZAVsEAAD+Jpqe8GfWHg63Oz85ipY66I31q14r8+UxYJZGzr7dtuDWE6Q3IPtEpHWXdgu1UrdeSjSyUSFi3f3cLbZ1lqzb7fJT6S/b9F5OmMOadGLiW+hij5AK6vSbYmhSm50vaZLRGtzF2fOiWIZQmmHQCGm14AAA",
+  "color": "rgb(24,24,24)"
+ },
+ "progetti/villa-molza/oggi-03": {
+  "w": 1920,
+  "h": 1282,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   1920
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): il viale alberato d'ingresso in autunno",
+  "src": "villa-molza-oggi-03.jpg",
+  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADwAwCdASoYABAAPu1kqU2ppaOiMAgBMB2JQBOgAr6lzb6S0w0WMGgAAP7Z7e7eEymwDqWAD0PqvlIm76Zb88BJ0pm5jZR6gNPS5DgFmba+AwNDsK1pIj7Ntcb4JYAeq8xNCYTE/O+gSQw5WicHp/UVybKV4MMInnt8pQQSC+H/iUw48bAPQGCy11iCFHBAAAA=",
+  "color": "rgb(184,168,152)"
+ },
+ "progetti/villa-molza/oggi-04": {
+  "w": 6016,
+  "h": 4016,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000
+  ],
+  "alt": "Villa Molza a Gorghetto di Bomporto (MO): la sala del piano inferiore con la piscina interrata recuperata dal restauro",
+  "src": "villa-molza-oggi-04.jpg",
+  "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAwBACdASoYABAAPu1iqk2ppaQiMAgBMB2JZACdAYw6ygx4QWmaF2edGWAA/uzX41xQxkljoI9kdW24k0uXBNAZUK99g3hgDkv9d+BO1xN3gICAj8h9RFvTUMcN53ZVuCFoJjpmCphYGpKG5hRtwVhTLGAiX4FlQTqacXq2mPJmeoVGlPz2VB6EPVulMXVCpiJI9ETAAAA=",
+  "color": "rgb(40,24,8)"
+ },
  "progetti/villa-molza/plastico-01": {
   "w": 1600,
   "h": 1200,
@@ -6383,7 +6443,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: vista dall'alto della base con il foro centrale",
+  "alt": "Plastico in legno di Villa Molza: vista dall'alto della base con il foro centrale",
   "src": "villa-molza-plastico-01.jpg",
   "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwBACdASoYABIAPu1irFAppSQisBgIATAdiWUAsOwPS0zuBAO2T1N1nY/+AE5BpkAA/tzvzS4dATdOhWRYdTuQUmWqOeRsGbtydbom7DkUX7aerZfXCQwWK7qYFaDLhEcb6cCCSCZq81HCqELOoCXfFkoibpndaNodTswA",
   "color": "rgb(152,120,104)"
@@ -6397,7 +6457,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il torrino d'altana appoggiato sul piano della copertura",
+  "alt": "Plastico in legno di Villa Molza: il torrino d'altana appoggiato sul piano della copertura",
   "src": "villa-molza-plastico-02.jpg",
   "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADQBACdASoYABIAPu1kqk+ppSOiMBgIATAdiWUAQ/8An98QiGU0JX0cyJX82IvNAAD+6PHanriSuFz6j+BLD1nszTW41bxU/1ebarVXmS4V1tAinr2dVkpE+i90U7QO03zOzvkiVmmJ/0bqxXJ9if55wiEfVcYaIP45w/T6ZDwXX5jmzK76MbVegAAAAA==",
   "color": "rgb(8,8,8)"
@@ -6411,7 +6471,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il torrino d'altana con la finestra ad arco",
+  "alt": "Plastico in legno di Villa Molza: il torrino d'altana con la finestra ad arco",
   "src": "villa-molza-plastico-03.jpg",
   "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBQCdASoYABIAPu1irVAppSQmsBgIATAdiWMAtOgOksbBYdb26/YZekKGwMTtHrn4AAD+8rTOCGIF4W+oSLjzbaGl2Gu14sp/TyfZ1CV4/JfD8AVrcD3lHEs7N6zmE/bMPitId/bEN1c/vmUa0025npL7imkE7OnAtjvPrJTaybwUT8gAAA==",
   "color": "rgb(40,24,24)"
@@ -6425,7 +6485,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il torrino d'altana sulla falda del tetto",
+  "alt": "Plastico in legno di Villa Molza: il torrino d'altana sulla falda del tetto",
   "src": "villa-molza-plastico-04.jpg",
   "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACwBACdASoYABIAPu1qrVEppaQiqAqpMB2JQBg5ghy++nPktlJ5SkguCNbdmEcAAP70IrLk3IXkla5j2uCBjlBnXEBhS6LQ7NlCsamNqXQ8LWbEc/9bKwwT6ygUKuDi0ixxsCbmTZnjz9BoxptVO49oKqAAAA==",
   "color": "rgb(8,8,8)"
@@ -6439,7 +6499,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il fronte con l'orologio e le specchiature dipinte",
+  "alt": "Plastico in legno di Villa Molza: il fronte con l'orologio e le specchiature dipinte",
   "src": "villa-molza-plastico-05.jpg",
   "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAQBQCdASoYABIAPu1grFAppSQisBgIATAdiWcAtOgQqCXy/aiVWk2reFRiMzCc2sAAAP7wy6Xc+9BOWRkbIfuMwwlZPcuGEYXnYxX2t4Z4CKNhjlfBe2OBZhZJI8AkfFXe1/82genqfpMQ2lcDBSgCl9r7Bl9vrkfhB+gn3WggAA==",
   "color": "rgb(8,8,8)"
@@ -6453,7 +6513,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: la facciata laterale con le specchiature rosse",
+  "alt": "Plastico in legno di Villa Molza: la facciata laterale con le specchiature rosse",
   "src": "villa-molza-plastico-06.jpg",
   "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwBACdASoYABIAPu1qr1CppaQiqAqpMB2JQBYj6rg1PiIgSiX+Fqs7heQ675IdcAAA/tpxtgxWBuVyIWSj/aD4RNxwMfQSPtDhIubQfn7RB9nFGVwKQLSfQh8aifgVQaUHfFb1V89JS5teYgcIwec4RsPoC1bU+j9wAAAA",
   "color": "rgb(56,40,40)"
@@ -6467,7 +6527,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il frontone mistilineo con l'oculo",
+  "alt": "Plastico in legno di Villa Molza: il frontone mistilineo con l'oculo",
   "src": "villa-molza-plastico-07.jpg",
   "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBQCdASoYABIAPu1irVAppSQisBgIATAdiWMAvzgPYGZ6uSG2Nq3gDDkmWA5g4W0AAP7zDbArBWHeTIeDJJQiw9JWre78e3LzQz7JOuCB7swv0nHp0M8lDqzawMfdm8cWNpGLcGkjKBTz1zRYI32pJCV+n012UlZtngdaNk0sAAAA",
   "color": "rgb(8,8,8)"
@@ -6481,7 +6541,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: la facciata laterale smontata dal modello",
+  "alt": "Plastico in legno di Villa Molza: la facciata laterale smontata dal modello",
   "src": "villa-molza-plastico-08.jpg",
   "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACQBACdASoYABIAPu1kq0+ppSOiMBgIATAdiUATpnHYNT4ifAIqyBeMqFW5WwAA/vQn6PwBvH2tDRPso2NCfsK9sKKWeakmZCOPecUOU3+bgvTODGyVVjp5KmPBZR2BVjBlX8pazfcD6LRLAJzAN9p7d8vCeCPY4CjrX1ArMtxjESL3QAA=",
   "color": "rgb(8,8,8)"
@@ -6495,7 +6555,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il fondo della base visto dall'alto",
+  "alt": "Plastico in legno di Villa Molza: il fondo della base visto dall'alto",
   "src": "villa-molza-plastico-09.jpg",
   "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACQBACdASoYABIAPu1mqU+ppaOiMBgIATAdiWUAxNgQ7UNszGgZJDfLIur6oEgA/vQp7AROPomkjmW6Kv9QM+BG+GApHeT0zt+4FLpnUFhCbW7IJngfUDWsY6/38P2LZt1SYvEWmREiv0uMTvCw6rRJlUdKbzCwQAA=",
   "color": "rgb(8,8,8)"
@@ -6509,7 +6569,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il torrino d'altana e la falda del tetto",
+  "alt": "Plastico in legno di Villa Molza: il torrino d'altana e la falda del tetto",
   "src": "villa-molza-plastico-10.jpg",
   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAQBQCdASoYABIAPu1ur1IppiQiqAgBMB2JQBhQAiO7bhZEU3AdZPrVCIk34W18gDxYAP7w0NsbmfH62JkbHZE/Ey2XDO8Sw162zA37/VyiNkEGWq2oGQx80aa72yFGlp2SozQu01a0uIM6F78Vzpl8/5zQ4H8iZPdqhgQmw2v64Gb8wB4Cpk4V1lAzbAAA",
   "color": "rgb(8,8,8)"
@@ -6523,7 +6583,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: un fronte smontato durante il rilievo",
+  "alt": "Plastico in legno di Villa Molza: un fronte smontato durante il rilievo",
   "src": "villa-molza-plastico-11.jpg",
   "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBQCdASoYABIAPu1gp02ppSMiMAgBMB2JQBZ0JABgAI9CABWwEqC31owp4DJgsrKAAP7wy1hKMqetbHJR24kKCEhJijhIVvbvbJnIeRQiA55QNnsy6GTvLtzEtQfNX4z/8RiFi3P4W+EP6HMSWhaKYEx1RXScuCdaWZAAAAA=",
   "color": "rgb(8,8,8)"
@@ -6537,7 +6597,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: un fronte smontato appoggiato al tavolo",
+  "alt": "Plastico in legno di Villa Molza: un fronte smontato appoggiato al tavolo",
   "src": "villa-molza-plastico-12.jpg",
   "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAACwBACdASoYABIAPu1sqlGppaOiqAqpMB2JQBjegewkZGrJlnOeNjA6Ymnr4zrAAPnrmWJkmW3MWOGDUxdT8jNO/RgiIk/rz6KgL/1jimt7FvfdOx9k1X0PTzcMjIwTORwke85RWV4c3vX7CZGWxG+BFvyASFMjsgk8BqwgDYIGZ7JmQEl+KSC817MTvaPu/nlLmImHRnsgAAAA",
   "color": "rgb(24,24,24)"
@@ -6551,7 +6611,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il tetto con il torrino sollevato a mano",
+  "alt": "Plastico in legno di Villa Molza: il tetto con il torrino sollevato a mano",
   "src": "villa-molza-plastico-13.jpg",
   "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAQBQCdASoYABIAPu1krE4ppaSiKA1RMB2JQBgBoMDMwD0O7fvSRxPHjXpKu413m+gwAP7yol85egW3MI/WNKjAu7TgeU4Sfr4zzuelSEa+coCb5lYba1v1Oj74Uwc3+xSUixeHuAQxqHyWFSgAXe7W4YwBTqL/LTmOtdXddV8AAA==",
   "color": "rgb(8,8,8)"
@@ -6564,7 +6624,7 @@
    800,
    1200
   ],
-  "alt": "Plastico storico in legno di Villa Molza: la base del modello vista dall'alto",
+  "alt": "Plastico in legno di Villa Molza: la base del modello vista dall'alto",
   "src": "villa-molza-plastico-14.jpg",
   "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAAAwBQCdASoYACAAPu1qqk8ppiOiMBgIATAdiWUAtOmM5Vg/tb8hX7wKmJY4h1+QOpWGAAD7xDSKMkMacbuxxJiuSU1t9fpUvsl8WTZ6/+awQebL8VGFdfk8An3ae1xWS3bPaD7foNThHgKwtGtknHWtyBZNA9ZN5bGtSbEy2XQ+k+7irKW6AWeYXk4dYfTlXKm/g7GHRt1cO67uxUm+Tsm/eTdttON2vtQhUC/qFl0LwtERDb9WOq9hPuW8b67JioAAAA==",
   "color": "rgb(8,8,8)"
@@ -6578,7 +6638,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: la struttura interna del tetto",
+  "alt": "Plastico in legno di Villa Molza: la struttura interna del tetto",
   "src": "villa-molza-plastico-15.jpg",
   "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABQBQCdASoYABIAPu1eqE6ppKOiMBgMATAdiUATpmHQLfVcs6Q4uwn0A1WuYKUwyEQM7cAA/uhskBBqSq6809Z4WCo0I93FDPUBytxq3h3NV6ehTT3yEth7W7R763heBb9xLNve9Zh6bbFrjZOB+SsCglTAof7KWMgdeB5WGJae2VzAgPvyKnDbHP0isJH4Jw1NMFb4A7VayAOp1edebjdibRALjheM38IJkQAAAAA=",
   "color": "rgb(248,248,248)"
@@ -6592,7 +6652,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il corpo scala laterale in legno dipinto",
+  "alt": "Plastico in legno di Villa Molza: il corpo scala laterale in legno dipinto",
   "src": "villa-molza-plastico-16.jpg",
   "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAQBQCdASoYABIAPu1or1CppaQiqAqpMB2JYgC7AA697hPUeW/IPnFosR7m9pIKjPvgAP6sRO6UJGQjqos+QRTWCs8WwyMTXMR3hTnTINaEi0mekEypFE5EhIPi7O4O+IBlr7ZZVh9f0vvikcnQonR2zv01z+FOFXyOCmYmIKuPPJ49B/x+d0qdLKu+uHDzaf+iWO73smxM3r+3ivRZ0fz5lHSB5I/88czsfl/4ohmBLiT1gPhHYogFvzlgUAAA",
   "color": "rgb(8,8,8)"
@@ -6606,7 +6666,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: la facciata e il corpo scala laterale",
+  "alt": "Plastico in legno di Villa Molza: la facciata e il corpo scala laterale",
   "src": "villa-molza-plastico-17.jpg",
   "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAACwBACdASoYABIAPu1qrFEppaQiqAqpMB2JQAAEs1h48BbSZMt6M+uRL0WQ0SyAAP2TJQlx8+IDkP/l/gcs69oo6q6nKcU+PZxrEfJUcObK4GAWwTzj/2EvgNBiVr7fA4Ez/8E8Et2G0xA3wX4ewS8XKypXABNeiJJE93NqvXs0vQvjpa6i/pOkd14ev6HPP2h1m2ZBYPDzy+zYh2DuZFwGJBNKQqQ+9hu6qa8UN59HDNQAAAA=",
   "color": "rgb(8,8,8)"
@@ -6620,7 +6680,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il tetto sollevato per mostrare l'interno",
+  "alt": "Plastico in legno di Villa Molza: il tetto sollevato per mostrare l'interno",
   "src": "villa-molza-plastico-18.jpg",
   "lqip": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAABQBQCdASoYABIAPu1ur1IppiQiqAgBMB2JQAq6F4CMIC/wGgoR0qPiZ8kNLDf3GMMTeQAA++xuapif9RQ8J56ZCVrAYUrvXFbufjQKNG3RXjdI9KvIhKx802asVpqDkpINTZaKWN5jK/9618VqtM4W+Nv9yozIP52AUqHuRULuv6BKMvWVyBY5WbchJMjEVdYx8zsRX1hhbgArmKmNCydxorx08P/XyWdZgMdqYSLaEP2+5PNnW/46JrwPSnRA9KSQHUpWVXamtRDVBvAAAA==",
   "color": "rgb(8,8,8)"
@@ -6634,7 +6694,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: l'interno della base con il foro centrale",
+  "alt": "Plastico in legno di Villa Molza: l'interno della base con il foro centrale",
   "src": "villa-molza-plastico-19.jpg",
   "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQBACdASoYABIAPu1urlIppiQiqAgBMB2JZQC/OA8uSaC8OsoOry/bXOlUv1Q0CAD9UhyMwHyphhD4Jx4dvPrGoZNDCJi8oqZA24pSZk1X4M7ge7EfnodaOitQ9U0QUFCH4S5IQdP69x14E7WkxxXRTklscjy5+6WMGvvB2ntTaFAnqc0h3PpxnN0EJxw/aKdPe9FYOQhsSBLUg4ekWxAOHx8+qZAAAAA=",
   "color": "rgb(184,168,152)"
@@ -6648,7 +6708,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il sottotetto interno illuminato",
+  "alt": "Plastico in legno di Villa Molza: il sottotetto interno illuminato",
   "src": "villa-molza-plastico-20.jpg",
   "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAQBQCdASoYABIAPu1srVEppiQiqAqpMB2JQBYj7OeVBKIG0JcOUp6X2QQat+p3RMYAAP7r2lLCJ5WKGGKn8RnXEBRzpgbOa7zQHmV+Uj9XJZ6u2g/HclOEEV8p/f8ohJ3/R6X+4iArXq8K0I8vB9A974kQOQcacJa/ig/U2ViW8qskV13RMdX0DH7ornhbVIdyQAihwIPYAA==",
   "color": "rgb(248,248,248)"
@@ -6661,7 +6721,7 @@
    800,
    1200
   ],
-  "alt": "Plastico storico in legno di Villa Molza: la base vista dall'alto sul tavolo intarsiato",
+  "alt": "Plastico in legno di Villa Molza: la base vista dall'alto sul tavolo intarsiato",
   "src": "villa-molza-plastico-21.jpg",
   "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAACQBQCdASoYACAAPu1kqE2ppaOiMAgBMB2JZQCw8AgR+1vYPLuXzXai+OOe6P60Jc/huLAcAAD+RAndf9P0aj6YCS3kuMsbrczuw5yE4bRyfmX53E4vfX5Ip2YsBwNEK71/aYtAjnvDPCThR3uKXwrlUyeTTOsRpKM33QRRchW3VG8G9csPRa0cYh5vTMw42oI4igV8tDlQtOLctVlHL+5SMQ37rpGJDKlw8BO1zswzdX5EYUeKKWI4e7itgAcyWauEsugMqkHrD+r6HQC3HcHTODAAAA==",
   "color": "rgb(152,136,120)"
@@ -6675,7 +6735,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: l'interno del salone con la balaustra",
+  "alt": "Plastico in legno di Villa Molza: l'interno del salone con la balaustra",
   "src": "villa-molza-plastico-22.jpg",
   "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACwBACdASoYABIAPuVep02pJSOiMAwBIByJZwAAW+sglItAqjP/u5D4PgxE2ZQAAP7vPk0lD3leWzO76gG7J92pbjcmqUfID3C29xqK5PHtSTPTUGce2PnEfRDft1r2Xomk/QPty+4mdOkUsTkzhS54h+8i7CKM6s9JRwAA",
   "color": "rgb(24,24,24)"
@@ -6689,7 +6749,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il piano intarsiato del tavolo su cui poggia",
+  "alt": "Plastico in legno di Villa Molza: il piano intarsiato del tavolo su cui poggia",
   "src": "villa-molza-plastico-23.jpg",
   "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAABQBQCdASoYABIAPu1ur1IppiQiqAgBMB2JZQC7BbLR+IUDrj0A7QL0ScDMgtcoRORecgAA/uNLLvXd87qkxuz6DsBKsIccktWiCU5Jv9lAMRoyM8tJpZUFkPPLA4qyKdDFvNJ4027NcHkJFFPaa4AhgyS60tYhNxZMMe9ip8Q1bUJjFfuRwI0N9U4tTlH4MQx0nEuQWKLIZst9TcpIHzSDJtpkNg49dGnO0g48IvBIe0wjehEs5+CEg8Jk2BLExIbKuEwezsRjWAAA",
   "color": "rgb(24,24,24)"
@@ -6702,7 +6762,7 @@
    800,
    1200
   ],
-  "alt": "Plastico storico in legno di Villa Molza: l'interno del modello visto dall'alto",
+  "alt": "Plastico in legno di Villa Molza: l'interno del modello visto dall'alto",
   "src": "villa-molza-plastico-24.jpg",
   "lqip": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAACQBQCdASoYACAAPu1qrFEppaQiqAqpMB2JZwDNwdwBeIGWYf5ivTVvnCFGVM7AqLt1njYoAAD++cfOczGtOdFnqBHSpI8mFsVqFFqrqztRMImO4R8rTnRg/D+gxvpN2+x6VQs/OZUNVjnB0bUN6PwSlq+ZtjCgoHP8AUvETlyzaXpAG+aTG3sahQmnsxsqPqPLWzdxKOTPNUfj4IRVn5HEhFHDUC964dGLhD54QTnf70yXxS4tBJqQjGVc3J78iK65lIqWk6w6LtKpHUUTHEtcoAA=",
   "color": "rgb(8,8,8)"
@@ -6716,7 +6776,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il salone interno in penombra",
+  "alt": "Plastico in legno di Villa Molza: il salone interno in penombra",
   "src": "villa-molza-plastico-25.jpg",
   "lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAwCdASoYABIAPu1kqU2ppaQiMAgBMB2JaQAAW+svWkp0ex72gAD+9BpsKdpUv7mK+oTvb28DBeXw5XNNvugAAAA=",
   "color": "rgb(8,8,8)"
@@ -6729,7 +6789,7 @@
    800,
    1200
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il salone interno con la balaustra circolare",
+  "alt": "Plastico in legno di Villa Molza: il salone interno con la balaustra circolare",
   "src": "villa-molza-plastico-26.jpg",
   "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABQBQCdASoYACAAPu1oqk8ppiOiKA1RMB2JZQCo9BF4CtJGf6Xtsr5S777taUvEjUaNhMAA/uvjL2CkpzziqKOg1Q4KNT1OvVglqXX2J1DRv9E9Nwmtd9mWipBLth6tawNZ/rEPwGp011ZXU1YERYBO6PyCqn+zKqpWu7p2mT9ABGl2EcJVnnDYZSMDGAAAAAA=",
   "color": "rgb(40,24,24)"
@@ -6742,7 +6802,7 @@
    800,
    1200
   ],
-  "alt": "Plastico storico in legno di Villa Molza: uno scorcio interno attraverso una porta",
+  "alt": "Plastico in legno di Villa Molza: uno scorcio interno attraverso una porta",
   "src": "villa-molza-plastico-27.jpg",
   "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAACwBQCdASoYACAAPu1mrVAppSQisBgIATAdiWUAtuNfwRPPFrG81LSu3Qh/hSs02cTFR2T/rrgA/vzalCu17/dy0goC1BztmjkGISUqWJduI5vBlEMGUZXOBGZjsetRtgWta9yA0Pz4yhtxlI07w/3av4YoIA4kqSCSFQhfAHDeSW9REWmUJIr5x7Gz74nk+6/SY+MYaN4RnjQ3/+mUJ45dsbpJyim5W5lMGSzzTmbemtimSBRZYIQgQ4E1PBnz4G/vrvsitpYaUAAA",
   "color": "rgb(248,248,248)"
@@ -6756,7 +6816,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il salone interno con la balaustra circolare",
+  "alt": "Plastico in legno di Villa Molza: il salone interno con la balaustra circolare",
   "src": "villa-molza-plastico-28.jpg",
   "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBQCdASoYABIAPu1irFAppSQisBgIATAdiWUAnQAQqgbBE18qeuQGNSjoTWTJoZrgAP7bGaYARSN8WkFuRPu7kHipxJcy0XzDoz1NAzUpq1kwsq/HkmNknlY0aNKfbqlHkRZPT1lofTwIBSYAAA==",
   "color": "rgb(72,56,40)"
@@ -6770,7 +6830,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il modello ricomposto con il torrino d'altana",
+  "alt": "Plastico in legno di Villa Molza: il modello ricomposto con il torrino d'altana",
   "src": "villa-molza-plastico-29.jpg",
   "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAACwBACdASoYABIAPu1ur1IppiQiqAgBMB2JQBTigjDeCOPmNv+Cq1S3VyHPiwswAP5O//I4fqvoD9pxKUmGV7SrKsIoCKLQB5ovvW7HsAS+XTTf8GBAj6kSGq5xy3GDtvKIUCZAIpRHxM9n3SxClhGatF6uAyj8Ml17qbfiMGj40HayxHQAAA==",
   "color": "rgb(88,40,24)"
@@ -6784,7 +6844,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il fronte con il frontone mistilineo nello studio",
+  "alt": "Plastico in legno di Villa Molza: il fronte con il frontone mistilineo nello studio",
   "src": "villa-molza-plastico-30.jpg",
   "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBACdASoYABIAPu1qr1CppaQiqAqpMB2JYwCdABEkfQhv5DkX/GUcFUoAAP7jXipEwAmbENkltmeyh64+XWLh//q5eEaxzgsSfk9T2ccWsqhs+IiohIyHuCfvwe1+647uc9bltnor10CUsHcTlOFJt7Jkc0w+00s18KF+Tuo2LIN7q4VRlggJYXlO6q6gkYAAAA==",
   "color": "rgb(40,24,24)"
@@ -6798,7 +6858,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: la facciata laterale e il corpo scala",
+  "alt": "Plastico in legno di Villa Molza: la facciata laterale e il corpo scala",
   "src": "villa-molza-plastico-31.jpg",
   "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwBQCdASoYABIAPu1qrVCppaQiqAqpMB2JYwC7M2QBsrTaBD6YRVzvBsfIg0U4fB3aUAD+7ohfLC00eefyIQ61WGehgLiPOxPZO5h8R79vYu7Xs2uizy9xwvWZPkpgMhlehlu6QWQ/Rari0sVAiOzHfGsW6GN8/B7mgAAA",
   "color": "rgb(56,24,24)"
@@ -6812,7 +6872,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il fronte con l'orologio",
+  "alt": "Plastico in legno di Villa Molza: il fronte con l'orologio",
   "src": "villa-molza-plastico-32.jpg",
   "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwBACdASoYABIAPu1orVCppaQiqAqpMB2JQBOmZfg1QGGIb0IYE7OBR5Vmu/+hXjQA/u6ITJwgxHCSybvCjbzruN/51n9LarPzSk3/LlsyvG2UW1zvA27q7hEwFy6NN6/WlPHgezBsYWq3IwgAH9uvwS3utJPzmuwR/r/CQXeUAxCxv17JoAAA",
   "color": "rgb(56,24,24)"
@@ -6826,7 +6886,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il fronte mistilineo e la facciata laterale",
+  "alt": "Plastico in legno di Villa Molza: il fronte mistilineo e la facciata laterale",
   "src": "villa-molza-plastico-33.jpg",
   "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACQBACdASoYABIAPu1qrFEppaQiqAqpMB2JYwAALa51axyYBVCNyexcGwhUVgAA/u6IX9gOgvL0oHdJa3Sl/jfLAxnLor/jWefykawTY8hf2vfH+60WB+lToKzRn/ElR+CSe04mMeIRZGtqzX5pLfD1cPlJX0HxkaGoFU9wAAA=",
   "color": "rgb(56,24,24)"
@@ -6840,7 +6900,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: la facciata principale con lo scalone",
+  "alt": "Plastico in legno di Villa Molza: la facciata principale con lo scalone",
   "src": "villa-molza-plastico-34.jpg",
   "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBQCdASoYABIAPu1iq1AppSOisBgIATAdiWQAnQAQ8Ccah0F/0G+cOA25K4lWscSMAAD+zUpkVEtDsTWQVAS+XmbXzcJKgKUm5nbx9XanIjDW64D/c+VOnty4bEHoJk3FURM2SM8fhtXG7RqFt0KRxGaZ3IYR0bYNnwTqqim7KUTuUaU4fwRvYD1TCU+2sT/i0QAA",
   "color": "rgb(120,56,40)"
@@ -6854,7 +6914,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: la facciata principale ricomposta",
+  "alt": "Plastico in legno di Villa Molza: la facciata principale ricomposta",
   "src": "villa-molza-plastico-35.jpg",
   "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACQBQCdASoYABIAPu1oqU8ppiOiMBgIATAdiWIAuzOTPAgVI4AfCA7Miuvckn/KbQXn441IQAD+oh6l5Xs4Kw9taQi9+r86ypmdui47h2fWG6DSmq6osV8GJGkdBOeqRVS6qWi+49AOeKpeJAyIHYu4V9G3vAdvxuyuliUgOk2xGktqoloBMeAAAAA=",
   "color": "rgb(136,72,40)"
@@ -6868,7 +6928,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: la facciata principale sul tavolo d'epoca",
+  "alt": "Plastico in legno di Villa Molza: la facciata principale sul tavolo d'epoca",
   "src": "villa-molza-plastico-36.jpg",
   "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACwBACdASoYABIAPu1qrlCppaQqqAqpUB2JYgCzgBDblVb4t/dYizRgUMy3a/GAAP7aEPURq654NydevZaS/7RwFa3/+R7957Ta9LgqxmJii7bPbiANRi0LupH/mGHeWLcYoEUwqI5g8tCZkCNdH6SzysHbbC5MbK/t/IkEApwAAA==",
   "color": "rgb(24,24,24)"
@@ -6882,7 +6942,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: la facciata laterale con il torrino",
+  "alt": "Plastico in legno di Villa Molza: la facciata laterale con il torrino",
   "src": "villa-molza-plastico-37.jpg",
   "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAADwBACdASoYABIAPu1qrlCppaQiqAqpMB2JQBXDgZCK1/c65JqHlatX5LyQgU/YWAAA/rbCjFx/StJ5lbfjKYR7mPmtSNU1Q4AJTGOYxckg1MHq8vjLpzrsNtM3jI0Bne5nd/apW+SJHW2CovBLgLWw3v6s+b/Fbi0GzERtHb0aeh5eFESKPsARKfHozR04tw/dOhKqzYw/5KdTNQAAAA==",
   "color": "rgb(248,248,248)"
@@ -6896,7 +6956,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: la facciata principale con il frontone",
+  "alt": "Plastico in legno di Villa Molza: la facciata principale con il frontone",
   "src": "villa-molza-plastico-38.jpg",
   "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABQBQCdASoYABIAPu1qrVCppaQiqAqpMB2JQBUe5YAbdwTqJfWw9is9adz0Stmdn8YKooAA/uVuIkuRORBdBo9kAlCtQj+jF+gvUAb+VyFvgBjSaVvdcG1ZBeTN7evDLTh+X4xoonRPGXrLcbd8myATteoXR8D328Aw6B8JF2KMe4K9uuuTVWgdoId7976sLXXdhg6CLKAxWvs3e9qga4b0hSrwRuIzN/ORRxCEAAA=",
   "color": "rgb(248,248,248)"
@@ -6910,7 +6970,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: la facciata principale e il torrino d'altana",
+  "alt": "Plastico in legno di Villa Molza: la facciata principale e il torrino d'altana",
   "src": "villa-molza-plastico-39.jpg",
   "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABwBQCdASoYABIAPu1sq1EppaOiqAqpMB2JZgCo9BE+BrEfL/yuJGcHqnHj+se/s9iN47gAAP7NccWbKcAR+WH39v3XYE1NVlckXL8znQSZqtI3UQvZ796m1VSVckXWx+XV9uIEHw9p+ToJ7YNufbeCihOw6aZxbLtszf8F+NcII1X0apN8MPud+aIAAA==",
   "color": "rgb(120,56,40)"
@@ -6924,7 +6984,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: la facciata principale nella sala rossa",
+  "alt": "Plastico in legno di Villa Molza: la facciata principale nella sala rossa",
   "src": "villa-molza-plastico-40.jpg",
   "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAwBQCdASoYABIAPu1orlCppaQiqAqpMB2JYgCdM6HBiua0u8I6bPq2GexDjzin0XezcAD+u/HD9yHdelfonRkUdmfvASkHwb76/HwX0L26joK4uGaWcBoUsA8ziCh30LMM5mlkHRmJKoQ+aZyxusoOwIes5eXxG2kaEAxhR0YsnmmHY1wEuC+LS8AAAA==",
   "color": "rgb(136,72,40)"
@@ -6938,7 +6998,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: vista d'angolo della facciata principale",
+  "alt": "Plastico in legno di Villa Molza: vista d'angolo della facciata principale",
   "src": "villa-molza-plastico-41.jpg",
   "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwBACdASoYABIAPu1sq1EppaOiqAqpMB2JYgCdMtDBqCQcKIXi/fnt2MnzqHNu0iAA/ql43gRlByHR3st9j2PDQ50UFoPW5eTo9u9oCftcEWvZsKsW5c9PnndTHp/VZPFnAbrH3Un3XunziNg1GvTSDdWr4WpSuKl8zLfqFbgLNnwX/YkGIuAA",
   "color": "rgb(168,72,40)"
@@ -6952,7 +7012,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: vista d'angolo del modello ricomposto",
+  "alt": "Plastico in legno di Villa Molza: vista d'angolo del modello ricomposto",
   "src": "villa-molza-plastico-42.jpg",
   "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAACQBQCdASoYABIAPu1sqVGppaOiqAqpMB2JYgCdMuN/UBH/4QPwUSowc0FhWhWM5+tqluAIAAD+70idMGwKGXvS5fjkET26LByby4ZwACs5Rv7NGygJ9JR/77T+jaWYmIU1opFuOsIo7JI7nCeN52qma+5fy7v31pBdgIggWEu2KKVF/UhBmfd7trL+KrSJQAA=",
   "color": "rgb(120,56,40)"
@@ -6966,7 +7026,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il fronte con lo scalone e i candelabri",
+  "alt": "Plastico in legno di Villa Molza: il fronte con lo scalone e i candelabri",
   "src": "villa-molza-plastico-43.jpg",
   "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBQCdASoYABIAPu1sq1EppaOiqAqpMB2JQBWGcdgm+KkkaHqZjmPsZuByQrz0dp2zAAD+zYnCBYzTk9dwOhcJK4eWtK7vi6J0S2unwelKYxSWCGyVOV9en6qO52kuZZoyRfq8/TbnqfPSXUzeRWamXW+c80k2vChiGa9H1hpEtK+dYAA=",
   "color": "rgb(120,56,40)"
@@ -6980,7 +7040,7 @@
    1200,
    1600
   ],
-  "alt": "Plastico storico in legno di Villa Molza: il fronte con lo scalone e i candelabri",
+  "alt": "Plastico in legno di Villa Molza: il fronte con lo scalone e i candelabri",
   "src": "villa-molza-plastico-44.jpg",
   "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADwBACdASoYABIAPu1wsFKppiSiqAgBMB2JYgCxHsdBeY/GNe2O3geUQr7pxpx2s8gA/qmDMUg3aBbzfdNndgNkjVINHBiHmSivx38hSf5XZCnfqMflOO7EA/qoDsiYglpD7LToqHa0lmojRD0cHJE5KYOAesTYY4D1eBUgieqCsMXR/CO024XkhYAAAA==",
   "color": "rgb(152,72,40)"
