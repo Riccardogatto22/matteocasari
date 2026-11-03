@@ -196,6 +196,10 @@
   .zoom-img { @apply transition-transform duration-[1.2s] ease-[var(--ease-out-soft)]; }
   .gray-img { filter: grayscale(1); transition: filter 0.7s var(--ease-out-soft), transform 0.7s var(--ease-out-soft); }
   .group:hover .gray-img, .gray-hover:hover .gray-img, .group:focus-within .gray-img { filter: grayscale(0); transform: scale(1.05); }
+  /* Eccezione richiesta: le infografiche a quadranti dei bonus (rischio sismico, sismabonus) seguono il B/N come le foto, pur restando object-contain */
+  img[src*="/bonus/rischio-sismico-"], img[src*="/bonus/sismabonus-"] { filter: grayscale(1); transition: filter 0.7s var(--ease-out-soft); }
+  .group:hover img[src*="/bonus/rischio-sismico-"], .gray-hover:hover img[src*="/bonus/rischio-sismico-"], .group:focus-within img[src*="/bonus/rischio-sismico-"],
+  .group:hover img[src*="/bonus/sismabonus-"], .gray-hover:hover img[src*="/bonus/sismabonus-"], .group:focus-within img[src*="/bonus/sismabonus-"] { filter: grayscale(0); }
   .group:hover img.zoom-img { transform: scale(1.04); }
 
   /* ── Galleria a righe giustificate: larghezza ∝ proporzioni, ogni riga piena ── */

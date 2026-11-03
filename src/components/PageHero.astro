@@ -22,7 +22,7 @@ const h1 = md(title).replace(/\*(.+?)\*/g, "<em>$1</em>");
             {text && <p class="text-lead mt-6 max-w-2xl text-white/80" set:html={md(text)} />}
             <slot />
           </div>
-          <div class:list={["img-r", contain ? "bg-white p-3 md:p-4" : "group bg-ink-3"]}>
+          <div class:list={["group img-r", contain ? "bg-white p-3 md:p-4" : "bg-ink-3"]}>
             <Img id={image} eager sizes="(min-width:1024px) 42vw, 100vw" position={position} class:list={["w-full", contain ? "max-h-[26rem] object-contain" : "gray-img aspect-[4/3] object-cover"]} />
           </div>
         </div>
