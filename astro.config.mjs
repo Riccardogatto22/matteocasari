@@ -6,7 +6,7 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   // dominio definitivo da confermare: cambiarlo anche in src/data/site.ts
-  site: "https://matteocasariarchitetto.netlify.app",
+  site: "https://matteocasari.netlify.app",
   trailingSlash: "always",
   integrations: [
     react(),
