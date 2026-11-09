@@ -13,7 +13,7 @@ export const site = {
   address: { street: "Via La Marchesa, 25", postalCode: "41037", city: "Mirandola", province: "MO", region: "Emilia-Romagna" },
   geo: { lat: 44.896249, lng: 11.0546847 },
   since: 2005,
-  studioSince: 2007,
+  studioSince: 2008,
   facebook: "https://www.facebook.com/matteocasariarchitetto/",
   facebookPersonal: "https://www.facebook.com/matteo.casari",
   cv: "https://matteocasariarchitetto.weebly.com/uploads/1/0/1/5/10152267/cv_matteo_casari_2026.pdf",
@@ -46,9 +46,10 @@ export const incarichi = [
 
 // Biografia: testo della pagina "Chi sono" (refusi corretti), divisa in paragrafi
 export const bio = [
-  "Mi chiamo **Matteo Casari** e sono un architetto. La mia storia professionale affonda le radici nel cuore della **bassa modenese**: sono nato a **Mirandola** nel 1978. Dopo il diploma tecnico all’I.T.G. G. Guarini di Modena mi sono laureato in **Architettura all’Università degli Studi di Firenze** nel 2004, con una tesi discussa con il Professor Vannucchi e la votazione di 104/110. Nello stesso anno ho superato l’esame di stato e mi sono iscritto all’**Ordine degli Architetti della Provincia di Modena**.",
-  "I primi anni di carriera, tra il 2004 e il 2006, sono stati caratterizzati da preziose collaborazioni con diversi professionisti del territorio; parallelamente ho seguito da vicino i lavori di diverse lottizzazioni, acquisendo esperienza diretta nella gestione di progetti urbanistici. Tra il 2005 e il 2011 ho partecipato a vari **concorsi di architettura**, un’occasione per confrontarmi con idee progettuali diverse e ampliare i miei orizzonti.",
-  "Nel **2007** ho aperto il mio studio di architettura. La prima sede era a **San Felice sul Panaro**, un comune duramente colpito dal sisma del 2012; oggi lo studio si trova a **Mirandola**, la mia città natale, a testimonianza del legame con il territorio.",
+  "Mi chiamo **Matteo Casari** e sono un architetto. La mia storia professionale affonda le radici nel cuore della **bassa modenese**: sono nato a **Mirandola** nel 1978. Alle superiori ho studiato da **geometra**, all’I.T.G. G. Guarini di Modena, e l’architettura è stata la continuazione naturale di quell’interesse per l’edilizia e il disegno tecnico. Mi sono laureato in **Architettura all’Università degli Studi di Firenze** nel 2004, con una tesi discussa con il Professor Vannucchi e la votazione di 104/110. Nello stesso anno ho superato l’esame di stato e mi sono iscritto all’**Ordine degli Architetti della Provincia di Modena**.",
+  "I primi anni di carriera, tra il 2004 e il 2006, sono stati caratterizzati da preziose collaborazioni con diversi professionisti e studi di progettazione del territorio, tra Mirandola e San Felice sul Panaro; parallelamente ho seguito da vicino i lavori di diverse lottizzazioni, acquisendo esperienza diretta nella gestione di progetti urbanistici. Tra il 2005 e il 2011 ho partecipato a vari **concorsi di architettura**, un’occasione per confrontarmi con idee progettuali diverse e ampliare i miei orizzonti.",
+  "Nel **2008** ho aperto il mio studio di architettura. La prima sede era a **San Felice sul Panaro**, un comune poi duramente colpito dal sisma del 2012; dal **2015** lo studio si trova a **Mirandola**, la mia città natale, a testimonianza del legame con il territorio.",
+  "Mi piace seguire un progetto **a 360 gradi**: dall’impostazione urbanistica al dettaglio costruttivo, fino al **giardino** intorno all’edificio. Il lavoro parte dallo sviluppo progettuale e continua in cantiere con la **direzione dei lavori**. Ho studiato anche l’**acustica ambientale** e sono tecnico competente in acustica, perché il comfort acustico, spesso trascurato, è ciò che fa sentire davvero a proprio agio in casa. E vivendo nella bassa modenese, che ricorda ancora i terremoti del 20 e 29 maggio 2012, la sicurezza sismica viene prima di tutto: applicazione rigorosa delle norme tecniche e valutazione della vulnerabilità degli edifici.",
   "Nel **2025** sono stato eletto **consigliere dell’Ordine degli Architetti della Provincia di Modena** e sono componente della **Commissione per la Qualità Architettonica e il Paesaggio (CQAP)** del Comune di San Prospero: incarichi che mi permettono di contribuire alla vita della categoria e alle scelte che plasmano lo sviluppo del territorio.",
   "Collaboro costantemente con studi di progettazione e imprese edili: credo fermamente nel valore del lavoro di squadra e nello scambio di competenze per raggiungere risultati di eccellenza.",
 ];

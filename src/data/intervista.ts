@@ -1,0 +1,95 @@
+// Intervista all'Arch. Matteo Casari nel programma "Story Time": cinque estratti video forniti dallo studio
+// (ordine cronologico del racconto). Trascrizione delle risposte di Matteo, ripulita solo da intercalari e
+// dagli interventi dell'intervistatore. I video sono in public/video/ (ritagliati e compressi), le anteprime
+// nel manifest delle immagini (chi-sono/storytime-N).
+export type EstrattoIntervista = {
+  n: string;
+  tema: string;
+  titolo: string;
+  file: string;
+  poster: string;
+  durata: string; // etichetta leggibile
+  iso: string; // durata ISO 8601 per lo schema VideoObject
+  citazione: string;
+  trascrizione: string[];
+};
+
+export const programma = "Story Time";
+
+export const intervista: EstrattoIntervista[] = [
+  {
+    n: "01",
+    tema: "Chi sono",
+    titolo: "Da geometra ad architetto",
+    file: "/video/storytime-1.mp4",
+    poster: "chi-sono/storytime-1",
+    durata: "1:06",
+    iso: "PT1M6S",
+    citazione: "Alle superiori ho studiato da geometra: l’architettura è la continuazione di un interesse per l’edilizia e il disegno tecnico.",
+    trascrizione: [
+      "Innanzitutto alle superiori ho studiato come geometra, per cui diciamo che è la continuazione di un inizio, di un interesse per l’edilizia, il disegno tecnico e tutto.",
+      "Mi sono laureato nel 2004 a Firenze, con 104 su 110, e nello stesso anno ho fatto l’esame di Stato e di conseguenza mi sono iscritto all’albo degli architetti di Modena.",
+      "Da lì all’inizio ho lavorato per degli studi di progettazione della zona intorno a Mirandola e a San Felice sul Panaro, e poi nel 2008 ho aperto uno studio a San Felice sul Panaro.",
+      "Poi ho avuto delle vicissitudini varie, pertanto nel 2015 mi sono trasferito a Mirandola: lì ho spostato la sede dello studio, che è tuttora a Mirandola.",
+    ],
+  },
+  {
+    n: "02",
+    tema: "Il mio metodo",
+    titolo: "Il progetto a 360 gradi",
+    file: "/video/storytime-2.mp4",
+    poster: "chi-sono/storytime-2",
+    durata: "0:40",
+    iso: "PT40S",
+    citazione: "Mi piace sviluppare un progetto a 360 gradi: dall’urbanistica al dettaglio costruttivo, fino al giardino intorno all’edificio.",
+    trascrizione: [
+      "Mi piace sviluppare un progetto a 360 gradi, partendo da un discorso urbanistico fino ad arrivare al dettaglio delle costruzioni, allo studio del particolare, anche al garden design, cioè il giardino intorno all’edificio: mi piace costruirlo e progettarlo.",
+      "Il mio approccio all’architettura parte dallo sviluppo progettuale e continua anche in cantiere con la direzione dei lavori.",
+    ],
+  },
+  {
+    n: "03",
+    tema: "Comfort in casa",
+    titolo: "Perché l’acustica conta",
+    file: "/video/storytime-3.mp4",
+    poster: "chi-sono/storytime-3",
+    durata: "0:36",
+    iso: "PT36S",
+    citazione: "Quando torni a casa hai voglia di sentirti a tuo agio, di non sentire troppo i rumori dei vicini e del traffico.",
+    trascrizione: [
+      "Ho studiato l’acustica ambientale, per cui sono anche tecnico competente in acustica, perché ritengo che l’acustica sia un aspetto da tenere ben presente: il comfort acustico in un edificio è molto importante.",
+      "Quando torni a casa hai voglia di sentirti a tuo agio, di non sentire troppo i rumori dei vicini, del vicinato, del traffico.",
+      "Di solito è una cosa che viene curata meno; a me invece piace tenerla molto presente.",
+    ],
+  },
+  {
+    n: "04",
+    tema: "Bassa modenese",
+    titolo: "Sisma: la prima regola",
+    file: "/video/storytime-4.mp4",
+    poster: "chi-sono/storytime-4",
+    durata: "0:57",
+    iso: "PT57S",
+    citazione: "La prima cosa da fare è applicare rigorosamente le norme tecniche per le costruzioni; poi bisogna valutare la vulnerabilità dell’edificio.",
+    trascrizione: [
+      "Come territorio di Mirandola, ma anche della bassa modenese, ci ricordiamo ancora di quello che è successo nel 2012, dei terremoti del 20 e del 29 maggio: è un aspetto che è ancora nella nostra sensibilità.",
+      "Quando ti approcci al discorso sismico, in prima battuta bisogna applicare rigorosamente le norme tecniche per le costruzioni, perché rispettarle ci aiuta a salvarci, a migliorare l’edificio e a impedire che i crolli ti arrivino addosso.",
+      "Per cui la prima cosa da fare è l’applicazione rigorosa delle norme. Dopodiché bisogna valutare la vulnerabilità dell’edificio.",
+    ],
+  },
+  {
+    n: "05",
+    tema: "Sisma Bonus, Ecobonus",
+    titolo: "Cosa ci hanno lasciato i bonus",
+    file: "/video/storytime-5.mp4",
+    poster: "chi-sono/storytime-5",
+    durata: "1:01",
+    iso: "PT1M1S",
+    citazione: "I bonus hanno permesso a tante persone di fare lavori che altrimenti non si sarebbero potute permettere, e hanno migliorato il patrimonio edilizio.",
+    trascrizione: [
+      "Di sicuro i bonus hanno aiutato le persone a potersi permettere determinati interventi che senza non avrebbero potuto fare, perché diventavano sconvenienti a livello economico. Per cui sono stati molto utili per migliorare il patrimonio edilizio italiano, guardandolo a livello globale.",
+      "Il Superbonus ormai è decaduto e purtroppo ce ne dobbiamo fare una ragione, però ce ne sono ancora tanti.",
+      "C’è anche il 50%, che tendiamo a dimenticare: in realtà è qualcosa che è più o meno sempre esistito, anche se le percentuali variano.",
+    ],
+  },
+];

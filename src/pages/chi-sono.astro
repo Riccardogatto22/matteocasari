@@ -7,29 +7,45 @@ import { bio, qualifiche, incarichi, site } from "../data/site";
 import { faqGenerali } from "../data/faq";
 import { faqPage, PERSON, abs } from "../lib/schema";
 import { md } from "../lib/md";
+import { media } from "../lib/media";
+import { intervista, programma } from "../data/intervista";
 
 const crumbs = [{ name: "Chi sono", path: "/chi-sono/" }];
 const tappe = [
-  ["1978", "Nasce a Mirandola (MO)"],
+  ["1978", "Nasce a Mirandola (MO); alle superiori studia da geometra"],
   ["2004", "Laurea in Architettura all’Università di Firenze, esame di stato e iscrizione all’Ordine di Modena"],
   ["2005–2011", "Concorsi di architettura a Firenze, Calderara di Reno e Torino"],
-  ["2007", "Apre lo studio a San Felice sul Panaro"],
-  ["2008", "Attestato di coordinatore della sicurezza nei cantieri"],
+  ["2008", "Apre lo studio a San Felice sul Panaro e ottiene l’attestato di coordinatore della sicurezza"],
   ["2012", "Il sisma dell’Emilia: inizia il lavoro sulla ricostruzione"],
+  ["2015", "Lo studio si trasferisce a Mirandola, dove ha sede ancora oggi"],
   ["2016", "Direttore di cantiere per un’impresa edile della bassa modenese"],
   ["2025", "Consigliere dell’Ordine degli Architetti di Modena e componente CQAP a San Prospero"],
 ];
 const about = { "@type": "ProfilePage", "@id": abs("/chi-sono/#profilo"), mainEntity: { "@id": PERSON } };
+// estratti dell'intervista a Story Time: VideoObject con trascrizione (utile a motori di ricerca e assistenti AI)
+const videoSchema = intervista.map((x) => ({
+  "@type": "VideoObject",
+  "@id": abs(`/chi-sono/#video-${x.n}`),
+  name: `${x.titolo}: l’Arch. Matteo Casari a ${programma}`,
+  description: x.citazione,
+  thumbnailUrl: abs(media(x.poster).large),
+  contentUrl: abs(x.file),
+  uploadDate: "2026-11-09",
+  duration: x.iso,
+  inLanguage: "it",
+  actor: { "@id": PERSON },
+  transcript: x.trascrizione.join(" "),
+}));
 ---
 
 <Base
   title="Chi sono: Arch. Matteo Casari, architetto a Mirandola"
-  description="Matteo Casari, architetto nato a Mirandola nel 1978: laurea a Firenze, studio dal 2007, tecnico competente in acustica, coordinatore della sicurezza, garden designer, CTU e consigliere dell'Ordine degli Architetti di Modena."
+  description="Matteo Casari, architetto nato a Mirandola nel 1978: da geometra ad architetto, laurea a Firenze, studio dal 2008, tecnico competente in acustica, coordinatore della sicurezza, garden designer, CTU e consigliere dell'Ordine degli Architetti di Modena."
   image="chi-sono/ritratto"
   overlay
   crumbs={crumbs}
   pageType="AboutPage"
-  schema={[about, faqPage("/chi-sono/", faqGenerali)]}
+  schema={[about, ...videoSchema, faqPage("/chi-sono/", faqGenerali)]}
 >
   <PageHero image="chi-sono/ritratto" split contain={false} position="50% 6%" eyebrow="Chi sono" title="Matteo Casari, *architetto*" text="Studio di architettura in Mirandola: una storia professionale che affonda le radici nel cuore della bassa modenese." crumbs={crumbs}>
     <div class="mt-7 flex flex-wrap gap-3">
@@ -72,6 +88,54 @@ const about = { "@type": "ProfilePage", "@id": abs("/chi-sono/#profilo"), mainEn
     </ol>
   </section>
 
+
+  <!-- Intervista a Story Time: cinque estratti video in ordine cronologico, anteprime in bianco e nero, video caricato solo al clic -->
+  <section id="intervista" class="on-dark scroll-mt-24 bg-ink py-12 text-white md:py-16" aria-labelledby="intervista-title">
+    <div class="container-site">
+      <div class="grid gap-6 lg:grid-cols-[1.2fr_1fr] lg:items-end lg:gap-16">
+        <div>
+          <p class="eyebrow mb-3">L’intervista</p>
+          <h2 id="intervista-title" class="text-h2">La mia storia a <em>{programma}</em></h2>
+        </div>
+        <p class="reveal leading-relaxed text-white/70">Cinque estratti dell’intervista al programma {programma}: il percorso da geometra ad architetto, il metodo di lavoro e i temi che seguo ogni giorno, dall’acustica alla sicurezza sismica, fino ai bonus edilizi.</p>
+      </div>
+      <ul class="story-list mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-4 lg:grid lg:grid-cols-5 lg:gap-5 lg:overflow-visible lg:pb-0" data-no-reveal>
+        {intervista.map((x) => (
+          <li class="flex w-[72vw] max-w-[17rem] shrink-0 snap-start flex-col sm:w-[15rem] lg:w-auto lg:max-w-none">
+            <div class="group relative aspect-[2/3] overflow-hidden rounded-xl bg-night">
+              <button type="button" data-clip={x.file} data-title={x.titolo} class="absolute inset-0 block size-full" aria-label={`Guarda il video: ${x.titolo} (${x.durata})`}>
+                <Img id={x.poster} sizes="(min-width:1024px) 18vw, (min-width:640px) 15rem, 72vw" class="gray-img size-full object-cover" />
+                <span class="absolute inset-0 bg-ink/20 transition-colors duration-500 group-hover:bg-ink/5" aria-hidden="true"></span>
+                <span class="absolute left-1/2 top-1/2 grid size-14 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white text-ink shadow-xl transition-transform group-hover:scale-110" aria-hidden="true">
+                  <svg class="ml-1 size-5" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
+                </span>
+                <span class="absolute bottom-3 right-3 rounded-full bg-ink/75 px-2.5 py-1 font-mono text-[0.65rem] tracking-[0.1em] text-white" aria-hidden="true">{x.durata}</span>
+              </button>
+            </div>
+            <p class="mt-4 flex items-baseline gap-2 font-mono text-[0.7rem] font-semibold uppercase tracking-[0.14em]"><span class="text-accent-bright">{x.n}</span><span class="text-white/55">{x.tema}</span></p>
+            <h3 class="mt-1.5 text-[1.12rem] font-semibold leading-snug tracking-[-0.01em]">{x.titolo}</h3>
+            <blockquote class="mt-2 text-[0.93rem] leading-relaxed text-white/70">“{x.citazione}”</blockquote>
+          </li>
+        ))}
+      </ul>
+      <details class="group/tr mt-8 border-t border-white/15 pt-6">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-6 [&::-webkit-details-marker]:hidden">
+          <span class="text-h3">Leggi la trascrizione</span>
+          <span class="grid size-10 shrink-0 place-items-center rounded-full border border-white/30 text-xl transition-transform group-open/tr:rotate-45" aria-hidden="true">+</span>
+        </summary>
+        <div class="mt-6 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+          {intervista.map((x) => (
+            <div>
+              <h3 class="flex items-baseline gap-2 text-[1.05rem] font-semibold"><span class="font-mono text-[0.75rem] text-accent-bright">{x.n}</span>{x.titolo}</h3>
+              {x.trascrizione.map((t) => <p class="mt-2 text-[0.95rem] leading-relaxed text-white/75">{t}</p>)}
+            </div>
+          ))}
+          <p class="text-sm leading-relaxed text-white/50">Trascrizione delle risposte dell’Arch. Matteo Casari, ripulita solo da intercalari e dagli interventi dell’intervistatore.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
   <!-- Scheda sintetica dell'entità: dati verificabili in testo visibile (per motori di ricerca e assistenti AI) -->
   <section class="bg-sand-light py-10 md:py-14" aria-labelledby="scheda-title">
     <div class="container-site">
@@ -80,8 +144,8 @@ const about = { "@type": "ProfilePage", "@id": abs("/chi-sono/#profilo"), mainEn
       <dl class="mt-8 grid gap-px overflow-hidden rounded-2xl bg-line ring-1 ring-line sm:grid-cols-2 lg:grid-cols-3">
         {[
           ["Professione", "Architetto, iscritto dal 2004 all’Ordine degli Architetti PPC della Provincia di Modena con il n. 678"],
-          ["Studio", `${site.address.street}, ${site.address.postalCode} ${site.address.city} (${site.address.province}). Aperto nel 2007 a San Felice sul Panaro, oggi a Mirandola`],
-          ["Formazione", "Diploma tecnico all’I.T.G. Guarini di Modena; laurea in Architettura all’Università di Firenze (2004)"],
+          ["Studio", `${site.address.street}, ${site.address.postalCode} ${site.address.city} (${site.address.province}). Aperto nel 2008 a San Felice sul Panaro, dal 2015 a Mirandola`],
+          ["Formazione", "Diploma di geometra all’I.T.G. Guarini di Modena; laurea in Architettura all’Università di Firenze (2004, 104/110)"],
           ["Abilitazioni", "Tecnico competente in acustica (dal 2008), certificatore energetico (dal 2016), coordinatore della sicurezza nei cantieri, CTU presso il Tribunale di Modena, garden designer"],
           ["Incarichi", "Consigliere dell’Ordine degli Architetti di Modena (dal 2025), componente della CQAP del Comune di San Prospero"],
           ["Zona", "Mirandola, San Felice sul Panaro, Medolla, Cavezzo, San Possidonio, Concordia sulla Secchia, Finale Emilia, Camposanto e provincia di Modena"],
@@ -136,3 +200,21 @@ const about = { "@type": "ProfilePage", "@id": abs("/chi-sono/#profilo"), mainEn
 
   <Faq items={faqGenerali} title="Domande frequenti sullo studio" />
 </Base>
+
+<script>
+  // Video dell'intervista: al clic l'anteprima lascia il posto al lettore (il file si scarica solo ora); un solo video alla volta
+  document.addEventListener("click", (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>("[data-clip]");
+    if (!b) return;
+    const v = document.createElement("video");
+    v.src = b.dataset.clip!;
+    v.controls = true;
+    v.playsInline = true;
+    v.autoplay = true;
+    v.className = "absolute inset-0 size-full bg-black object-cover";
+    v.setAttribute("aria-label", `Video: ${b.dataset.title}`);
+    v.addEventListener("play", () => document.querySelectorAll<HTMLVideoElement>(".story-list video").forEach((o) => o !== v && o.pause()));
+    b.replaceWith(v);
+    v.play().catch(() => {});
+  });
+</script>

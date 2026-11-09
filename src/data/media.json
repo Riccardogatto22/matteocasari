@@ -190,6 +190,71 @@
   "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAADQBQCdASoYABgAPu1oqk+ppiOiMBgIATAdiWgAnTKDNtAgt7sgAJ+cAbysxILMskdIxjhtARuAAP7jTZevjofWQcM7thKY6QE6oyt8MsuXZ9ycZv0glJSoADwHa2EBzg/CmXs52L8nUJ4MSbWpVOeGbKCLw9cWXlapTPRn8/QZxkRt8cfbjLwLENA7SmOvOld0qHZbAUmqV3HSy/J9wJReof60911YA/RPqdsnfLys1+tpXu2duxKRUKvGQpN798mBXdttRxuuAA==",
   "color": "rgb(136,72,24)"
  },
+ "chi-sono/storytime-1": {
+  "w": 1080,
+  "h": 1620,
+  "widths": [
+   480,
+   800,
+   1080
+  ],
+  "alt": "L'Arch. Matteo Casari intervistato a Story Time: Da geometra ad architetto",
+  "src": "chi-sono-storytime-1.jpg",
+  "lqip": "data:image/webp;base64,UklGRiABAABXRUJQVlA4IBQBAABwBwCdASoYACQAPu1krU+ppSQiKrgMATAdiWYAp0d1eiyjG6ARhvufkr3E+6SCkiPv1SOk9DSwzz4OGVpvqMXuOfBlwAD++ce4ZOiUXmKKzzaGIPO/ev08yCG0e8DF76osV/PWSqGOvuNNzUCIZOfrqyalyYN9qzSQZSLjB6lUMEQTbf1+t052R8W7C4X602iaUg6Gy5JncmsDW86Bxx7Ke3TPbIfnJyeMdwy3jFSQog3uA1c2McV31DvBNdURJPyoA7QKWTwY+OcCA57qSbg3ruM46n48FkOHOjY57TSNpQkBZ5xq923IhaP7dhNSRw0Hun2p8q9DBIUkBvL2cGAn5Cvsde6JVFCPmFXbZcef3X0AAAA=",
+  "color": "rgb(8,8,8)"
+ },
+ "chi-sono/storytime-2": {
+  "w": 1080,
+  "h": 1620,
+  "widths": [
+   480,
+   800,
+   1080
+  ],
+  "alt": "L'Arch. Matteo Casari intervistato a Story Time: Il progetto a 360 gradi",
+  "src": "chi-sono-storytime-2.jpg",
+  "lqip": "data:image/webp;base64,UklGRiIBAABXRUJQVlA4IBYBAACQBwCdASoYACQAPu1irU+ppSQiKrgMATAdiWYAsR+NL+iX82xRfBdpLuyLq0KOu5dfn/1+itnrsdFpCD5bLcnGG2ojz+AA/vnHvIydJX152jDcqp0PdJp39asAvohqs3reSsY9hF6dTELbxSHkQo9O9V9dVsYlj5Xma/gjKUZo1PmVKL4gihQT8UV6BhDS+NpwcFojoEaqFKnYPwXthh57QhNbX17dU9ozCMihDhzcpf6e//rDZq9W8RIojw/ejbTCkm8gZo0AWwL8MZ1jBnld7doSW4GKlEi82gY2bCfUCi9U7QLnlozCPWjVzWmvaGEJ+ZnkPlzkWZyS2FdPufAFCCMD5LDANGr5/rzZw4+0bAcSK7AAAA==",
+  "color": "rgb(8,8,8)"
+ },
+ "chi-sono/storytime-3": {
+  "w": 1080,
+  "h": 1620,
+  "widths": [
+   480,
+   800,
+   1080
+  ],
+  "alt": "L'Arch. Matteo Casari intervistato a Story Time: Perché l'acustica conta",
+  "src": "chi-sono-storytime-3.jpg",
+  "lqip": "data:image/webp;base64,UklGRhgBAABXRUJQVlA4IAwBAADwBgCdASoYACQAPu1iqU6ppSOiNVQIATAdiWYArj1DxR9UkwgXFJaBr6iwRi02/r/yOy5qifiZqEntn0Qv7jyAAP74VP6/lV+vfhgi0k9mDTBkiT5h4D446s+Vtrmzys6dlE+fERpIT8CG0zaGqWV5EQVBu4lnBsvJm6HGNQ/gg7iGrLZPm6xsXomWUb0bIi6VWBhR4ZE1h/fW3WaUAWfif9Lr5wYadCNJKmUqkBthY9u+Tk3HMGyoL/E78ywjUx/bGyf7xyGL1sj2IkJEfsWlHWE7gZXSbgt827H8ppurJDnUcAjdRHete9IkNBTehxH37AkZ0zJSCi3JlQoKNa4tXcwy40xYEvUgQnAA",
+  "color": "rgb(8,8,8)"
+ },
+ "chi-sono/storytime-4": {
+  "w": 1080,
+  "h": 1620,
+  "widths": [
+   480,
+   800,
+   1080
+  ],
+  "alt": "L'Arch. Matteo Casari intervistato a Story Time: Sisma: la prima regola",
+  "src": "chi-sono-storytime-4.jpg",
+  "lqip": "data:image/webp;base64,UklGRhoBAABXRUJQVlA4IA4BAADwBgCdASoYACQAPu1iqU6ppSOiNVQIATAdiWYAsR72xaUyeETaS8W7hbzdsmCvnv5JePLOa6oD2mHTnI3tHmoAAP74UheGZ5vMIxzd0SzrxucMCDFmw6KWPsHBV11QdZPZV3L+ApbL/CqoAZMwVJ5CZFQPSkw2YS8b1riZsMh36nmIX/5/RZ6gn1XrHzaeJXud6QI09+NAc/8Dr/kdfxP+tg3gStevg1CdeTA/T/m2WZjIxLPZr88hQiIrW8zwap+/NoTsbPrmIojPCt14XTat2P4DBGksijb1shRrI0C5CYyJvhEjM6D15tyeBMgRra1K+lx0OYFEXQlnhMciZn5qwBw0VU9w/2s1ireQAAA=",
+  "color": "rgb(8,8,8)"
+ },
+ "chi-sono/storytime-5": {
+  "w": 1080,
+  "h": 1620,
+  "widths": [
+   480,
+   800,
+   1080
+  ],
+  "alt": "L'Arch. Matteo Casari intervistato a Story Time: Cosa ci hanno lasciato i bonus",
+  "src": "chi-sono-storytime-5.jpg",
+  "lqip": "data:image/webp;base64,UklGRhoBAABXRUJQVlA4IA4BAADQBwCdASoYACQAPu1grk8ppSSiMBVaqTAdiWYArk+Dv3yO89UBTVqRqpFVSkS+Tn2aSK2ObWRx5G41/HMHKZUlDZ2u7brMAAD++FIXsJveJumONOwfiPfjtVJErdbFSJ5Mv7AX4QcadhfmLZPprmPYiuT4mH5pcCuLg/XwDLVDRZmMXVS2JZ7jDnA/Yorzy4+rThPgUX9qKPUO3LAmsl57QhAa9h7NtZcan0BEH9wIuSXCPfVON/8ChxqqGSK1zWHgpqJvElzBiISGyapuKTK+NdV4oaSJ9B5LH2W/HYlscR6DY9VxoTzlaKBiS3wOIeyHtDV1lAtBNjQJYNQJt81Pu0eKATCWcWVGjwaAAAA=",
+  "color": "rgb(8,8,8)"
+ },
  "chi-sono/tavola-1": {
   "w": 1100,
   "h": 777,

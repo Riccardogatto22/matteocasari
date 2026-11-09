@@ -13,7 +13,7 @@ Mi chiamo **Matteo Casari**, sono un architetto, tecnico abilitato in acustica a
 
 ## Primi impieghi e come sono arrivato alla Politica e poi all’Architettura, o viceversa
 
-L’Architettura è stata la mia prima e costante vocazione professionale. Subito dopo la laurea, nel 2004, ho iniziato a collaborare con studi del territorio fino ad aprire il mio studio nel 2007. La Politica è arrivata in parallelo come un’importante estensione del mio impegno civico e territoriale: a San Felice sul Panaro sono stato Consigliere Comunale dal 2009 al 2019 e, dal 2009 al 2012, ho ricoperto l’incarico di Assessore alla Cultura. Questa esperienza mi ha permesso di unire la mia visione di progettista con l’amministrazione del bene comune. Attualmente l’impegno istituzionale continua come **Consigliere dell’Ordine degli Architetti di Modena** (da maggio 2025) e nella **Commissione CQAP del Comune di San Prospero**.
+L’Architettura è stata la mia prima e costante vocazione professionale. Subito dopo la laurea, nel 2004, ho iniziato a collaborare con studi del territorio fino ad aprire il mio studio nel 2008. La Politica è arrivata in parallelo come un’importante estensione del mio impegno civico e territoriale: a San Felice sul Panaro sono stato Consigliere Comunale dal 2009 al 2019 e, dal 2009 al 2012, ho ricoperto l’incarico di Assessore alla Cultura. Questa esperienza mi ha permesso di unire la mia visione di progettista con l’amministrazione del bene comune. Attualmente l’impegno istituzionale continua come **Consigliere dell’Ordine degli Architetti di Modena** (da maggio 2025) e nella **Commissione CQAP del Comune di San Prospero**.
 
 ## Come è nata l’idea del libro e qual è il messaggio che vuole mandare ai lettori
 

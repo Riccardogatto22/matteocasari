@@ -81,7 +81,7 @@ export const guide: Guida[] = [
         h2: "Perché conta conoscere la bassa modenese",
         paras: [
           "Mirandola, San Felice sul Panaro, Medolla, Cavezzo, San Possidonio, Concordia e Finale Emilia hanno vissuto il terremoto del 2012. Molti edifici hanno pratiche di ricostruzione, interventi strutturali e documenti che vanno letti insieme prima di progettare. Conoscere questa storia evita sorprese al momento della pratica o del rogito.",
-          "L’Arch. Matteo Casari è nato a Mirandola nel 1978, è iscritto all’Ordine di Modena dal 2004 e ha aperto lo studio nel 2007 a San Felice sul Panaro. Dal 2016 è direttore di cantiere nei cantieri della ricostruzione post-sisma della bassa modenese e dal 2025 è consigliere dell’Ordine degli Architetti di Modena.",
+          "L’Arch. Matteo Casari è nato a Mirandola nel 1978, è iscritto all’Ordine di Modena dal 2004 e ha aperto lo studio nel 2008 a San Felice sul Panaro, dal 2015 a Mirandola. Dal 2016 è direttore di cantiere nei cantieri della ricostruzione post-sisma della bassa modenese e dal 2025 è consigliere dell’Ordine degli Architetti di Modena.",
         ],
       },
       {

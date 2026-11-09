@@ -7,7 +7,7 @@ export const faqGenerali = [
   },
   {
     q: "Dove si trova lo studio?",
-    a: "In Via La Marchesa 25, 41037 Mirandola (MO). Lo studio è nato nel 2007 a San Felice sul Panaro e lavora in tutta la bassa modenese e in provincia di Modena; tra gli incarichi ci sono anche progetti a Bologna, Firenze, Torino, Ancona e Napoli.",
+    a: "In Via La Marchesa 25, 41037 Mirandola (MO). Lo studio è nato nel 2008 a San Felice sul Panaro, dal 2015 ha sede a Mirandola e lavora in tutta la bassa modenese e in provincia di Modena; tra gli incarichi ci sono anche progetti a Bologna, Firenze, Torino, Ancona e Napoli.",
   },
   {
     q: "Quali sono le qualifiche dell’Arch. Matteo Casari?",
