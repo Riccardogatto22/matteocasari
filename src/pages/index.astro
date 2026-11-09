@@ -18,7 +18,9 @@ import { getCollection } from "astro:content";
 
 const faqHome = [0, 2, 3].map((i) => faqGenerali[i]);
 const inEvidenza = progetti.filter((p) => p.home).slice(0, 3);
-const posts = (await getCollection("blog")).sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
+// blog in home: un mix, come chiesto dal cliente: i due video-articoli più recenti e l'ultimo articolo su Skypass
+const tutti = (await getCollection("blog")).sort((a, b) => +b.data.date - +a.data.date);
+const posts = [...tutti.filter((p) => p.data.video).slice(0, 2), ...tutti.filter((p) => p.data.category === "Skypass").slice(0, 1)];
 const fmt = (d: Date) => d.toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" });
 const altriServizi = servizi.slice(3).map((s, i) => ({ img: s.card, title: s.nav, category: String(i + 4).padStart(2, "0"), href: `/${s.slug}/`, contain: s.cardContain }));
 ---
@@ -136,14 +138,17 @@ const altriServizi = servizi.slice(3).map((s, i) => ({ img: s.card, title: s.nav
       <div class="flex flex-wrap items-end justify-between gap-6">
         <div class="reveal max-w-2xl">
           <p class="eyebrow mb-4">Blog</p>
-          <h2 id="blog-title" class="text-h2">Interviste e <em>Skypass,</em> il primo romanzo</h2>
+          <h2 id="blog-title" class="text-h2">Approfondimenti e <em>Skypass,</em> il primo romanzo</h2>
         </div>
         <a href="/blog/" class="link-arrow reveal">Tutti gli articoli <span aria-hidden="true">→</span></a>
       </div>
       <div class="mt-10 grid gap-x-6 gap-y-10 md:grid-cols-3">
         {posts.map((p) => (
           <a href={`/blog/${p.id}/`} class="reveal group block">
-            <div class="img-r aspect-[3/2] bg-sand"><Img id={p.data.cover} sizes="(min-width:768px) 31vw, 92vw" class="gray-img size-full object-cover object-top" /></div>
+            <div class="img-r relative aspect-[16/10] bg-sand">
+              <Img id={p.data.cover} sizes="(min-width:768px) 31vw, 92vw" class:list={["gray-img size-full object-cover", p.data.video ? "object-left-top" : "object-top"]} />
+              {p.data.video && <span class="absolute bottom-3 right-3 flex items-center gap-1.5 rounded-full bg-ink/80 px-2.5 py-1 font-mono text-[0.62rem] tracking-[0.1em] text-white"><svg class="size-2.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>Video {p.data.video.durata}</span>}
+            </div>
             <div class="meta-row mt-4 items-start">
               <h3 class="text-[1.1rem] font-semibold leading-snug tracking-[-0.02em] transition-colors group-hover:text-stone">{p.data.title}</h3>
               <span class="mono shrink-0">{p.data.category}</span>

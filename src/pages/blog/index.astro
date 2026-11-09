@@ -16,15 +16,15 @@ const blog = { "@type": "Blog", "@id": abs("/blog/#blog"), name: "Blog di Matteo
 ---
 
 <Base footerCta={false} frames={false}
-  title="Blog: interviste e Skypass | Arch. Matteo Casari"
-  description="Il blog dell'architetto Matteo Casari: interviste su architettura, sisma, acustica ed energia nella bassa modenese e notizie su Skypass, il suo primo romanzo."
+  title="Blog: sisma, acustica, energia e Skypass | Arch. Casari"
+  description="Il blog dell'architetto Matteo Casari: video-articoli su Sisma Bonus, ricostruzione, acustica, APE e sistemi costruttivi nella bassa modenese, interviste e notizie su Skypass, il suo primo romanzo."
   image="blog/sulpanaro"
   overlay
   crumbs={crumbs}
   pageType="CollectionPage"
   schema={[blog]}
 >
-  <PageHero image="blog/skypass" split contain={false} eyebrow="Blog" title="Interviste, idee e *Skypass*" text="Architettura, sicurezza sismica, acustica ed energia raccontate dall’Arch. Matteo Casari, e le notizie sul suo romanzo d’esordio." crumbs={crumbs} />
+  <PageHero image="blog/skypass" split contain={false} eyebrow="Blog" title="Approfondimenti, interviste e *Skypass*" text="Sisma Bonus, ricostruzione, acustica, energia e sistemi costruttivi spiegati in brevi video dall’Arch. Matteo Casari, le interviste e le notizie sul suo romanzo d’esordio." crumbs={crumbs} />
 
   <!-- Sticky Content Switch: a sinistra il titolo resta fermo, a destra scorrono le copertine;
        quando una copertina arriva al centro dello schermo il testo a sinistra cambia con lei. -->
@@ -44,7 +44,7 @@ const blog = { "@type": "Blog", "@id": abs("/blog/#blog"), name: "Blog di Matteo
             <div class="sw-stack mt-8">
               {posts.map((p, i) => (
                 <div class:list={["sw-panel", i === 0 && "is-active"]} data-panel={i}>
-                  <p class="eyebrow mb-4">{p.data.category} · {fmt(p.data.date)}</p>
+                  <p class="eyebrow mb-4 flex flex-wrap items-center gap-x-3"><span>{p.data.category}</span><span>{fmt(p.data.date)}</span>{p.data.video && <span>Video {p.data.video.durata}</span>}</p>
                   <p class="text-h1 font-heading">{p.data.title}</p>
                   <p class="mt-5 max-w-xl text-lead text-ink/70">{p.data.description}</p>
                 </div>
@@ -59,26 +59,32 @@ const blog = { "@type": "Blog", "@id": abs("/blog/#blog"), name: "Blog di Matteo
         {posts.map((p, i) => {
           const m = media(p.data.cover);
           // copertine molto larghe o molto alte (locandine, copertine del libro) intere; le foto a riempire
-          const contain = p.data.cover !== "chi-sono/ritratto" && (m.w / m.h > 1.8 || m.h / m.w > 1.2);
+          const video = p.data.video;
+          const contain = !video && p.data.cover !== "chi-sono/ritratto" && (m.w / m.h > 1.8 || m.h / m.w > 1.2);
           return (
             <li class="sw-item lg:ml-auto lg:max-w-[32rem]" data-item={i}>
               <a href={`/blog/${p.id}/`} class="group block">
-                <div class:list={["relative aspect-square img-r", contain ? "bg-sand-light ring-1 ring-line" : "bg-sand"]}>
+                <div class:list={["relative img-r", video ? "aspect-[16/10]" : "aspect-square", contain ? "bg-sand-light ring-1 ring-line" : "bg-sand"]}>
                   <Img
                     id={p.data.cover}
                     eager={i === 0}
                     sizes="(min-width:1024px) 32rem, 100vw"
-                    position={p.data.cover === "chi-sono/ritratto" ? "50% 6%" : "50% 0%"}
+                    position={p.data.cover === "chi-sono/ritratto" ? "50% 6%" : video ? "0% 0%" : "50% 0%"}
                     class:list={["zoom-img size-full", contain ? "object-contain p-6" : "gray-img object-cover"]}
                   />
                   <span class:list={["absolute left-0 top-0 rounded-br-xl px-3 py-1.5 font-heading text-base", toneText[i % 4]]}>{String(i + 1).padStart(2, "0")}</span>
+                  {video && (
+                    <span class="absolute bottom-3 right-3 flex items-center gap-1.5 rounded-full bg-ink/80 px-3 py-1 font-mono text-[0.68rem] tracking-[0.1em] text-white">
+                      <svg class="size-3" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>Video {video.durata}
+                    </span>
+                  )}
                 </div>
                 <div class="mt-4 lg:sr-only">
-                  <p class="text-[0.7rem] font-bold uppercase tracking-[0.14em] text-ink">{p.data.category} · <time datetime={p.data.date.toISOString()}>{fmt(p.data.date)}</time></p>
+                  <p class="flex flex-wrap gap-x-3 text-[0.7rem] font-bold uppercase tracking-[0.14em] text-ink"><span>{p.data.category}</span><time datetime={p.data.date.toISOString()}>{fmt(p.data.date)}</time></p>
                   <h3 class="mt-1.5 text-h3 transition-colors group-hover:text-stone">{p.data.title}</h3>
                   <p class="mt-2 text-[0.95rem] leading-relaxed text-ink/65">{p.data.description}</p>
                 </div>
-                <span class="link-arrow mt-4">Leggi l’articolo <span aria-hidden="true">→</span></span>
+                <span class="link-arrow mt-4">{video ? "Guarda e leggi" : "Leggi l’articolo"} <span aria-hidden="true">→</span></span>
               </a>
             </li>
           );

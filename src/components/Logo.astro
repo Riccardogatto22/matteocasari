@@ -3,9 +3,12 @@
 // in cui vivono i colori del marchio. Accanto, il wordmark in Montserrat che eredita il colore
 // dell'header (nero sulle sezioni chiare, bianco su quelle scure).
 import { getImage } from "astro:assets";
-import logo from "../assets/brand/logo@2x.webp";
-interface Props { class?: string; compact?: boolean }
-const { class: cls, compact = false } = Astro.props;
+import logoColore from "../assets/brand/logo@2x.webp";
+import logoBn from "../assets/brand/logo-bn@2x.webp";
+// bw: versione in bianco e nero (intestazione), approvata dal cliente; il footer usa quella a colori
+interface Props { class?: string; compact?: boolean; bw?: boolean }
+const { class: cls, compact = false, bw = false } = Astro.props;
+const logo = bw ? logoBn : logoColore;
 const img = await getImage({ src: logo, width: 120, format: "webp" });
 const img2 = await getImage({ src: logo, width: 240, format: "webp" });
 ---

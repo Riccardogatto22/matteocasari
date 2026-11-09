@@ -47,6 +47,20 @@
   "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAwBQCdASoYABIAPu1oq08ppiOiMBgIATAdiWUAtO2ywM6ukffROl6ci5lVSVyokmFgAAD+78SBiZEIA/VJQI78HHz7uNxPO3lYxHzUNtZDAF0KG3CcvBwitZb3xFbMQjKUNlpsxzD2KquCPnkFkzUFuk4xnTRgAAA=",
   "color": "rgb(248,248,248)"
  },
+ "blog/ape-quando-serve": {
+  "w": 1380,
+  "h": 862,
+  "widths": [
+   480,
+   800,
+   1200,
+   1380
+  ],
+  "alt": "APE: quando serve e quanto dura, video dell'Arch. Matteo Casari",
+  "src": "blog-video-ape-quando-serve.jpg",
+  "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoYAA8APu1kq04ppaQiMAgBMB2JQBjehDw7nnOwGduYvlkWQAD+6+sqodiYFIfpbDCGUigQ2JVluA2loYwXF1ZLm1SDciuGbXuEGqG92llxRl11A5Zo1JrHOfWgAA==",
+  "color": "rgb(40,40,40)"
+ },
  "blog/appunti-sanfeliciani": {
   "w": 827,
   "h": 1170,
@@ -60,6 +74,48 @@
   "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAAAQBQCdASoYACIAPu1gq02ppaQiMBqqqTAdiWMAyrQWbX6JO09svorSMcwcrirLCa0oAP7wOdVntizLGExsXtmLO3nMdlsoW/haPoftscir6hLt/mSF1OTndCU+Co4c8gEkroDYgZXRaz+Npz0CBij6TVFgTjLmOd+tJ/4rlk4eYbK0Tg1QzndDNVYq505miizYuxuTIaHS8N1tZJiS+ji3L5rGsPzxI/e1dN5vKpWryi8juJm+128okdv410yMNnwAAA==",
   "color": "rgb(248,248,248)"
  },
+ "blog/bar-dehors-eventi": {
+  "w": 1380,
+  "h": 862,
+  "widths": [
+   480,
+   800,
+   1200,
+   1380
+  ],
+  "alt": "Bar, dehors ed eventi: quando serve la valutazione di impatto acustico, video dell'Arch. Matteo Casari",
+  "src": "blog-video-bar-dehors-eventi.jpg",
+  "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABQBACdASoYAA8APu1kqU2ppaOiMAgBMB2JZwBTAAeiVLUC9ixBwdvfwi2AAP7w0DYgEYunSJ/2vhpzpPGV/40AK1sPYdlsKmLJfMgR6OnvhQx7VJYOagGzcgSIpHzaf8zgJlFwAAA=",
+  "color": "rgb(24,24,24)"
+ },
+ "blog/blocchi-cassero-legno-cemento": {
+  "w": 1380,
+  "h": 862,
+  "widths": [
+   480,
+   800,
+   1200,
+   1380
+  ],
+  "alt": "Blocchi cassero in legno-cemento: come funziona il sistema Isotex, video dell'Arch. Matteo Casari",
+  "src": "blog-video-blocchi-cassero-legno-cemento.jpg",
+  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoYAA8APu1iqU2ppaOiMAgBMB2JZwAAW9OgF4Ma66zAlKgA/u7VgPptznsxmKrHO0cljg4RxqQEcBhzjPbq1Jku9YxGBR950tVdZPudUvTZjpZgII07eEk5311PgAAA",
+  "color": "rgb(24,24,24)"
+ },
+ "blog/light-steel-frame-o-muratura": {
+  "w": 1380,
+  "h": 862,
+  "widths": [
+   480,
+   800,
+   1200,
+   1380
+  ],
+  "alt": "Light Steel Frame o muratura? Un confronto onesto, video dell'Arch. Matteo Casari",
+  "src": "blog-video-light-steel-frame-o-muratura.jpg",
+  "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoYAA8APu1kqk4ppaQiMAgBMB2JaQAAW/D21f5czKMinoAA/u6Ob9nfVr1VnyIMT1CSLTuxwrlzpSsrE6k/NFRrwv20WVgMhppGKcM1Z25XyibahAA=",
+  "color": "rgb(24,24,24)"
+ },
  "blog/premio-calvino": {
   "w": 464,
   "h": 203,
@@ -70,6 +126,48 @@
   "src": "immagine-2026-08-03-155744_orig.jpg",
   "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABQAwCdASoYAAoALrV2u12jqampiYC0SzgABc64Yj8O7T3OAAD++LBSlPGzhL7mWNDUTNDhq30kyr0bS3Cp052wj1s20RThrlVUjN0JsAA=",
   "color": "rgb(248,248,248)"
+ },
+ "blog/requisiti-acustici-passivi": {
+  "w": 1380,
+  "h": 862,
+  "widths": [
+   480,
+   800,
+   1200,
+   1380
+  ],
+  "alt": "Requisiti acustici passivi: perché il rumore del vicino è un problema di progetto, video dell'Arch. Matteo Casari",
+  "src": "blog-video-requisiti-acustici-passivi.jpg",
+  "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoYAA8APu1orU6ppiSiMAgBMB2JZwDImCHXUEZcwB46vvAAAP7ughIQiTts7BP+rFxCSD8S845pBDeIQiZLEBiZ7eHUqKTvCP+EYLwAAAA=",
+  "color": "rgb(40,40,40)"
+ },
+ "blog/ricostruzione-post-sisma-2012": {
+  "w": 1380,
+  "h": 862,
+  "widths": [
+   480,
+   800,
+   1200,
+   1380
+  ],
+  "alt": "Ricostruzione post-sisma 2012: a che punto siamo, video dell'Arch. Matteo Casari",
+  "src": "blog-video-ricostruzione-post-sisma-2012.jpg",
+  "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABwAwCdASoYAA8APu1iqU2ppaOiMAgBMB2JZwAAW7W0gXhFzRQA/vDLHCJBfVPfsH91tTplfZb8AGeKySXy0IHmNbZ9R2vi97sp/hePErbhku8mE3PSzAAA",
+  "color": "rgb(24,24,24)"
+ },
+ "blog/sisma-bonus-2026": {
+  "w": 1380,
+  "h": 862,
+  "widths": [
+   480,
+   800,
+   1200,
+   1380
+  ],
+  "alt": "Sisma Bonus 2026: cosa resta e cosa cambia dal 2027, video dell'Arch. Matteo Casari",
+  "src": "blog-video-sisma-bonus-2026.jpg",
+  "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABwAwCdASoYAA8ALrV2u12jqampiYC0SygABc8AGFrYD3We/VQA/vaMozWREtNqFi2EKsLJgoaMd60IyN/BPXMx5XTpQp4e3XZNyW3PXE8FpMJqvGFnzyQAAAA=",
+  "color": "rgb(24,24,24)"
  },
  "blog/skypass": {
   "w": 494,

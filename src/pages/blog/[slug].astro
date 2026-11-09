@@ -4,6 +4,7 @@ import { getCollection, render } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import Img from "../../components/Img.astro";
 import { abs, imageObject, PERSON } from "../../lib/schema";
+import { media } from "../../lib/media";
 
 export async function getStaticPaths() {
   const posts = await getCollection("blog");
@@ -16,6 +17,9 @@ const path = Astro.url.pathname;
 const fmt = (x: Date) => x.toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" });
 const crumbs = [{ name: "Blog", path: "/blog/" }, { name: d.title.split(/[:–]/)[0].trim(), path }];
 const others = (await getCollection("blog")).filter((x) => x.id !== post.id).sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
+const v = d.video;
+// testo dell'articolo senza markdown: trascrizione del video-articolo per lo schema VideoObject
+const testo = (post.body ?? "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/^\|?\s*-{3}.*$/gm, "").replace(/[#*|>]/g, " ").replace(/\s+/g, " ").trim();
 const article = {
   "@type": "BlogPosting",
   "@id": `${abs(path)}#articolo`,
@@ -30,6 +34,21 @@ const article = {
   publisher: { "@id": abs("/#studio") },
   mainEntityOfPage: { "@id": `${abs(path)}#webpage` },
   isPartOf: { "@id": abs("/blog/#blog") },
+  ...(v
+    ? {
+        video: {
+          "@type": "VideoObject",
+          name: d.title,
+          description: d.description,
+          thumbnailUrl: abs(media(d.cover).large),
+          contentUrl: abs(v.file),
+          uploadDate: d.date.toISOString(),
+          duration: v.iso,
+          inLanguage: "it",
+          transcript: testo,
+        },
+      }
+    : {}),
 };
 ---
 
@@ -39,9 +58,44 @@ const article = {
       <p class="eyebrow mb-4">{d.category}</p>
       <h1 class="text-h1 max-w-4xl">{d.title}</h1>
       <p class="mt-5 text-sm text-stone">
-        Di <a href="/chi-sono/" class="underline underline-offset-2 hover:text-stone">Arch. Matteo Casari</a> · <time datetime={d.date.toISOString()}>{fmt(d.date)}</time>
+        <span>Di <a href="/chi-sono/" class="underline underline-offset-2 hover:text-stone">Arch. Matteo Casari</a></span><span class="mx-3 inline-block h-3 w-px translate-y-px bg-line" aria-hidden="true"></span><time datetime={d.date.toISOString()}>{fmt(d.date)}</time>{v && <><span class="mx-3 inline-block h-3 w-px translate-y-px bg-line" aria-hidden="true"></span><span>Video {v.durata}</span></>}
       </p>
     </header>
+    {v ? (
+      <>
+        <!-- video-articolo: anteprima in bianco e nero, il video si scarica solo al clic -->
+        <div class="container-site">
+          <div class="group relative aspect-video overflow-hidden rounded-2xl bg-ink">
+            <button type="button" data-clip={v.file} data-title={d.title} class="absolute inset-0 block size-full" aria-label={`Guarda il video: ${d.title} (${v.durata})`}>
+              <Img id={d.cover} eager sizes="(min-width:1280px) 75rem, 100vw" class="gray-img size-full object-cover object-left-top" />
+              <span class="absolute inset-0 bg-ink/15 transition-colors duration-500 group-hover:bg-ink/0" aria-hidden="true"></span>
+              <span class="absolute left-1/2 top-1/2 grid size-16 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white text-ink shadow-xl transition-transform group-hover:scale-110 md:size-20" aria-hidden="true">
+                <svg class="ml-1 size-6 md:size-7" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
+              </span>
+              <span class="absolute bottom-4 right-4 rounded-full bg-ink/75 px-3 py-1 font-mono text-xs tracking-[0.1em] text-white" aria-hidden="true">{v.durata}</span>
+            </button>
+          </div>
+        </div>
+        <div class="container-site grid gap-10 py-10 md:py-14 lg:grid-cols-[minmax(0,44rem)_minmax(0,1fr)] lg:gap-20">
+          <div class="prose-mc"><Content /></div>
+          <aside class="space-y-8 self-start lg:sticky lg:top-28">
+            {d.correlati && (
+              <nav aria-label="Approfondisci">
+                <p class="eyebrow mb-3">Approfondisci</p>
+                <ul class="divide-y divide-line border-y border-line">
+                  {d.correlati.map((c) => <li><a href={c.href} class="flex items-start justify-between gap-4 py-3.5 text-[0.95rem] font-semibold leading-snug hover:text-stone">{c.t}<span class="shrink-0 text-accento-deep" aria-hidden="true">→</span></a></li>)}
+                </ul>
+              </nav>
+            )}
+            <div class="on-dark rounded-2xl bg-ink p-6 text-white">
+              <p class="eyebrow mb-2">Ti serve un parere sul tuo caso?</p>
+              <p class="text-sm leading-relaxed text-white/75">Lo studio di Mirandola segue progetti, cantieri, acustica e pratiche in tutta la bassa modenese.</p>
+              <a href="/contatti/#richiesta" class="btn btn-primary mt-5 w-full">Scrivi allo studio</a>
+            </div>
+          </aside>
+        </div>
+      </>
+    ) : (
     <div class="container-site grid gap-10 pb-12 md:pb-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,44rem)_minmax(0,1fr)]">
       <figure class="lg:col-start-1 lg:row-start-1">
         <button type="button" data-lightbox={d.cover} class="group block w-full overflow-hidden rounded-2xl bg-sand ring-1 ring-line lg:sticky lg:top-28" aria-label="Ingrandisci l’immagine">
@@ -57,6 +111,7 @@ const article = {
         </div>
       </aside>
     </div>
+    )}
   </article>
   <section class="bg-sand-light py-10 md:py-12">
     <div class="container-site">
@@ -72,3 +127,20 @@ const article = {
     </div>
   </section>
 </Base>
+
+<script>
+  // video-articolo: al clic l'anteprima lascia il posto al lettore
+  document.addEventListener("click", (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>("[data-clip]");
+    if (!b) return;
+    const video = document.createElement("video");
+    video.src = b.dataset.clip!;
+    video.controls = true;
+    video.playsInline = true;
+    video.autoplay = true;
+    video.className = "absolute inset-0 size-full bg-black object-contain";
+    video.setAttribute("aria-label", `Video: ${b.dataset.title}`);
+    b.replaceWith(video);
+    video.play().catch(() => {});
+  });
+</script>

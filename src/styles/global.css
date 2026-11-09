@@ -171,6 +171,8 @@
   .prose-mc ul { @apply space-y-2 pl-0; }
   .prose-mc ul > li { @apply relative pl-6; }
   .prose-mc ul > li::before { content: ""; @apply absolute left-0 top-[0.72em] h-px w-3.5 bg-ink; }
+  .prose-mc ol:not(.not-prose) { @apply list-decimal space-y-2 pl-6; }
+  .prose-mc ol:not(.not-prose) > li::marker { @apply font-semibold text-accento-deep; }
   .prose-mc hr { @apply my-10 border-line; }
   .prose-mc table { @apply w-full border-collapse text-sm; }
   .prose-mc th, .prose-mc td { @apply border-b border-line px-3 py-2 text-left; }

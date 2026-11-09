@@ -11,6 +11,10 @@ const blog = defineCollection({
     updated: z.coerce.date(),
     cover: z.string(),
     category: z.string().default("Blog"),
+    // video-articolo: file in public/video/, durata leggibile e ISO 8601 (per lo schema VideoObject)
+    video: z.object({ file: z.string(), durata: z.string(), iso: z.string() }).optional(),
+    // collegamenti a servizi, guide e progetti dello studio, mostrati a fianco dell'articolo
+    correlati: z.array(z.object({ t: z.string(), href: z.string() })).optional(),
   }),
 });
 
