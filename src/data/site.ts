@@ -20,6 +20,9 @@ export const site = {
   areaServed: ["Mirandola", "San Felice sul Panaro", "Medolla", "Cavezzo", "San Possidonio", "Concordia sulla Secchia", "Finale Emilia", "Camposanto", "San Prospero", "Modena", "Provincia di Modena", "Emilia-Romagna"],
 };
 
+// link WhatsApp con un messaggio di partenza già scritto (barra contatti su mobile e intestazione su desktop)
+export const whatsappUrl = `${site.whatsapp}?text=${encodeURIComponent("Buongiorno Arch. Casari, vi scrivo dal sito: vorrei un'informazione.")}`;
+
 export const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${site.address.street}, ${site.address.postalCode} ${site.address.city} ${site.address.province}`)}`;
 
 // Qualifiche elencate nella pagina "Chi sono" del sito originale
