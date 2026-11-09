@@ -2,7 +2,7 @@
 import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
 import { site, bio, qualifiche, incarichi, metodo } from "../data/site";
-import { intervista, programma } from "../data/intervista";
+import { intervista, intervistaCompleta, programma, emittente } from "../data/intervista";
 import { servizi, type Block } from "../data/servizi";
 import { lsf, isotex } from "../data/sistemi";
 import { progetti, iniziative } from "../data/progetti";
@@ -31,7 +31,7 @@ export const GET: APIRoute = async () => {
   const out = [
     `# ${site.name}\n\n${site.description}\n\nSito: ${site.url} · Telefono: ${site.phone.label} · Email: ${site.email} · Facebook: ${site.facebook}\nIndirizzo: ${site.address.street}, ${site.address.postalCode} ${site.address.city} (${site.address.province}). P. IVA ${site.piva}.`,
     `## Chi sono – Arch. Matteo Casari\n${bio.map(plain).join("\n\n")}\n\nQualifiche:\n${qualifiche.map((q) => `- ${q}`).join("\n")}\n\nIncarichi:\n${incarichi.map((q) => `- ${q}`).join("\n")}`,
-    `## Intervista a ${programma} (${u("/chi-sono/#intervista")})\nCinque estratti video in cui l'Arch. Matteo Casari racconta il suo percorso e il suo modo di lavorare.\n\n${intervista.map((x) => `### ${x.n}. ${x.tema}: ${x.titolo} (video ${x.durata}, ${u(x.file)})\n${x.trascrizione.join("\n")}`).join("\n\n")}`,
+    `## Intervista a ${programma}, ${emittente} (${u("/chi-sono/#intervista")})\nIntervista di circa dieci minuti all'Arch. Matteo Casari; cinque estratti video sono pubblicati nella pagina Chi sono (${intervista.map((x) => u(x.file)).join(", ")}).\n\n${intervistaCompleta.map((x) => `### ${x.q}\n${x.a.join("\n")}`).join("\n\n")}`,
     `## Metodo di lavoro\n${metodo.map((m) => `${m.n}. ${m.title}: ${m.text}`).join("\n")}`,
     ...servizi.map((s) => `## ${s.name} (${u(`/${s.slug}/`)})\n${plain(s.lead)}\n\n${s.blocks.map(blockText).filter(Boolean).join("\n\n")}\n\n### Domande frequenti\n${s.faq.map((f) => `- ${f.q} ${f.a}`).join("\n")}`),
     `## Sistemi costruttivi: Light Steel Frame (${u("/sistemi-costruttivi/#lsf")})\n${lsf.map(blockText).filter(Boolean).join("\n\n")}`,

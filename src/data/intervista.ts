@@ -1,4 +1,4 @@
-// Intervista all'Arch. Matteo Casari nel programma "Story Time": cinque estratti video forniti dallo studio
+// Intervista all'Arch. Matteo Casari nel programma "Story Time" (Radio Canale Italia): cinque estratti video forniti dallo studio
 // (ordine cronologico del racconto). Trascrizione delle risposte di Matteo, ripulita solo da intercalari e
 // dagli interventi dell'intervistatore. I video sono in public/video/ (ritagliati e compressi), le anteprime
 // nel manifest delle immagini (chi-sono/storytime-N).
@@ -15,6 +15,7 @@ export type EstrattoIntervista = {
 };
 
 export const programma = "Story Time";
+export const emittente = "Radio Canale Italia";
 
 export const intervista: EstrattoIntervista[] = [
   {
@@ -90,6 +91,51 @@ export const intervista: EstrattoIntervista[] = [
       "Di sicuro i bonus hanno aiutato le persone a potersi permettere determinati interventi che senza non avrebbero potuto fare, perché diventavano sconvenienti a livello economico. Per cui sono stati molto utili per migliorare il patrimonio edilizio italiano, guardandolo a livello globale.",
       "Il Superbonus ormai è decaduto e purtroppo ce ne dobbiamo fare una ragione, però ce ne sono ancora tanti.",
       "C’è anche il 50%, che tendiamo a dimenticare: in realtà è qualcosa che è più o meno sempre esistito, anche se le percentuali variano.",
+    ],
+  },
+];
+
+// Intervista completa (circa 10 minuti, video fornito dallo studio) in forma di domande e risposte:
+// domande del conduttore riassunte, risposte di Matteo ripulite da intercalari e leggermente sintetizzate.
+// Omessa di proposito l'affermazione "l'acustica attualmente non è obbligatoria": i requisiti acustici
+// passivi degli edifici sono obbligatori per legge (DPCM 5/12/1997), quindi sarebbe stata imprecisa.
+export const intervistaCompleta: { q: string; a: string[] }[] = [
+  {
+    q: "La scelta di architettura è stata un percorso che hai sempre voluto?",
+    a: [
+      "Alle superiori ho studiato come geometra, per cui è la continuazione di un inizio, di un interesse per l’edilizia e il disegno tecnico.",
+      "Mi sono laureato nel 2004 a Firenze con 104 su 110; nello stesso anno ho fatto l’esame di Stato e mi sono iscritto all’albo degli architetti di Modena.",
+      "All’inizio ho lavorato per degli studi di progettazione della zona, intorno a Mirandola e a San Felice sul Panaro, e nel 2008 ho aperto uno studio a San Felice sul Panaro. Poi, dopo vicissitudini varie, nel 2015 mi sono trasferito a Mirandola, dove ho spostato la sede dello studio, che è tuttora lì.",
+    ],
+  },
+  {
+    q: "C’è sempre più attenzione a ridurre l’impatto ambientale: qual è la tua filosofia e quali sono le sfide principali?",
+    a: [
+      "Mi piace sviluppare un progetto a 360 gradi, partendo da un discorso urbanistico fino ad arrivare al dettaglio delle costruzioni, allo studio del particolare, anche al garden design, cioè il giardino intorno all’edificio. Il mio approccio all’architettura parte dallo sviluppo progettuale e continua in cantiere con la direzione dei lavori, quindi con l’approccio materiale dell’edilizia.",
+      "Sono anche coordinatore della sicurezza, per cui seguo tutte le fasi lavorative del cantiere anche per quanto riguarda la sicurezza: considerando tutto quello che succede nei cantieri, è molto importante che tutto avvenga nella massima sicurezza.",
+      "In più ho studiato l’acustica ambientale e sono tecnico competente in acustica, perché il comfort acustico in un edificio è molto importante: quando torni a casa hai voglia di sentirti a tuo agio, di non sentire troppo i rumori dei vicini e del traffico. Di solito è una cosa curata meno; a me invece piace tenerla molto presente.",
+    ],
+  },
+  {
+    q: "Conosciamo meglio le certificazioni energetiche, ma ci sono anche quelle acustiche: perché sono importanti e come si fanno?",
+    a: [
+      "Sono importantissime entrambe. La certificazione energetica è il curriculum energetico di un edificio: sai com’è fatto, che infissi ci sono, se c’è il cappotto o no, che caldaia e che impianto ha, se c’è il fotovoltaico. Da lì bisogna partire per capire come diminuirne l’impatto energetico: prima analizzi quello che trovi, poi studi come migliorarlo, e così dai il tuo contributo al miglioramento di quell’edificio.",
+      "Poi c’è l’aspetto acustico: molti Comuni chiedono di studiare i requisiti acustici passivi dell’edificio, e questo spinge a migliorarlo anche dal punto di vista acustico, sia nei solai, riducendo il calpestio e tutta una serie di rumori, sia nei muri perimetrali, riducendo il disturbo del traffico e di tutto quello che arriva dall’esterno.",
+    ],
+  },
+  {
+    q: "La bassa modenese è un territorio sismicamente attivo: come si garantisce la sicurezza sismica degli edifici?",
+    a: [
+      "Come territorio di Mirandola e della bassa modenese ci ricordiamo ancora di quello che è successo nel 2012, dei terremoti del 20 e del 29 maggio: è un aspetto ancora nella nostra sensibilità.",
+      "Quando ti approcci al discorso sismico, in prima battuta bisogna applicare rigorosamente le norme tecniche per le costruzioni: rispettarle ci aiuta a salvarci, a migliorare l’edificio e a impedire che i crolli ti arrivino addosso.",
+      "Dopodiché bisogna valutare la vulnerabilità dell’edificio. Nel nuovo devi costruire con le nuove norme tecniche, con cemento e molto ferro: da quando la nostra zona è salita di classe sismica, nelle strutture la presenza del ferro è davvero importante. Se invece devi ristrutturare un edificio esistente c’è tutta una serie di valutazioni da fare: prima si analizza la vulnerabilità, poi si studia come migliorarlo, magari con la ricostruzione di parti o con l’uso di reti e betoncino. Ci sono sistemi diversi per correre ai ripari negli edifici esistenti.",
+    ],
+  },
+  {
+    q: "Sisma Bonus, Ecobonus: questi incentivi hanno contribuito alla riqualificazione, sia per la sicurezza sia per la sostenibilità?",
+    a: [
+      "Assolutamente. Di sicuro hanno aiutato le persone a potersi permettere interventi che senza i bonus non avrebbero potuto fare, perché diventavano sconvenienti a livello economico. Sono stati molto utili per migliorare il patrimonio edilizio italiano, guardandolo a livello globale.",
+      "Il Superbonus ormai è decaduto e purtroppo ce ne dobbiamo fare una ragione, però ce ne sono ancora tanti. C’è anche il 50%, che tendiamo a dimenticare: in realtà è qualcosa che è più o meno sempre esistito, anche se le percentuali variano un po’ troppo velocemente e troppo spesso.",
     ],
   },
 ];

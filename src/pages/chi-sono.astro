@@ -8,7 +8,7 @@ import { faqGenerali } from "../data/faq";
 import { faqPage, PERSON, abs } from "../lib/schema";
 import { md } from "../lib/md";
 import { media } from "../lib/media";
-import { intervista, programma } from "../data/intervista";
+import { intervista, intervistaCompleta, programma, emittente } from "../data/intervista";
 
 const crumbs = [{ name: "Chi sono", path: "/chi-sono/" }];
 const tappe = [
@@ -34,6 +34,7 @@ const videoSchema = intervista.map((x) => ({
   duration: x.iso,
   inLanguage: "it",
   actor: { "@id": PERSON },
+  isPartOf: { "@type": "CreativeWorkSeries", name: `${programma} (${emittente})` },
   transcript: x.trascrizione.join(" "),
 }));
 ---
@@ -97,7 +98,7 @@ const videoSchema = intervista.map((x) => ({
           <p class="eyebrow mb-3">L’intervista</p>
           <h2 id="intervista-title" class="text-h2">La mia storia a <em>{programma}</em></h2>
         </div>
-        <p class="reveal leading-relaxed text-white/70">Cinque estratti dell’intervista al programma {programma}: il percorso da geometra ad architetto, il metodo di lavoro e i temi che seguo ogni giorno, dall’acustica alla sicurezza sismica, fino ai bonus edilizi.</p>
+        <p class="reveal leading-relaxed text-white/70">Cinque estratti dell’intervista a {programma}, il programma di {emittente}: il percorso da geometra ad architetto, il metodo di lavoro e i temi che seguo ogni giorno, dall’acustica alla sicurezza sismica, fino ai bonus edilizi.</p>
       </div>
       <ul class="story-list mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-4 lg:grid lg:grid-cols-5 lg:gap-5 lg:overflow-visible lg:pb-0" data-no-reveal>
         {intervista.map((x) => (
@@ -120,17 +121,17 @@ const videoSchema = intervista.map((x) => ({
       </ul>
       <details class="group/tr mt-8 border-t border-white/15 pt-6">
         <summary class="flex cursor-pointer list-none items-center justify-between gap-6 [&::-webkit-details-marker]:hidden">
-          <span class="text-h3">Leggi la trascrizione</span>
+          <span class="text-h3">Leggi l’intervista completa</span>
           <span class="grid size-10 shrink-0 place-items-center rounded-full border border-white/30 text-xl transition-transform group-open/tr:rotate-45" aria-hidden="true">+</span>
         </summary>
-        <div class="mt-6 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {intervista.map((x) => (
+        <div class="mt-6 grid gap-x-16 gap-y-10 lg:grid-cols-2">
+          {intervistaCompleta.map((x, k) => (
             <div>
-              <h3 class="flex items-baseline gap-2 text-[1.05rem] font-semibold"><span class="font-mono text-[0.75rem] text-accent-bright">{x.n}</span>{x.titolo}</h3>
-              {x.trascrizione.map((t) => <p class="mt-2 text-[0.95rem] leading-relaxed text-white/75">{t}</p>)}
+              <h3 class="flex gap-3 text-[1.05rem] font-semibold leading-snug"><span class="pt-0.5 font-mono text-[0.75rem] text-accent-bright">{String(k + 1).padStart(2, "0")}</span><span>{x.q}</span></h3>
+              {x.a.map((t) => <p class="mt-3 text-[0.95rem] leading-relaxed text-white/75">{t}</p>)}
             </div>
           ))}
-          <p class="text-sm leading-relaxed text-white/50">Trascrizione delle risposte dell’Arch. Matteo Casari, ripulita solo da intercalari e dagli interventi dell’intervistatore.</p>
+          <p class="text-sm leading-relaxed text-white/50 lg:self-end">Intervista di circa dieci minuti a {programma}, su {emittente}. Domande del conduttore riassunte; risposte dell’Arch. Matteo Casari ripulite da intercalari e leggermente sintetizzate.</p>
         </div>
       </details>
     </div>
