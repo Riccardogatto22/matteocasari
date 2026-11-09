@@ -1,14 +1,36 @@
 ---
 import Base from "../../layouts/Base.astro";
 import PageHero from "../../components/PageHero.astro";
-import ProjectCard from "../../components/ProjectCard.astro";
-import { progetti, categorie, iniziative, coloreCategoria } from "../../data/progetti";
+import ProjectStack from "../../components/ui/project-stack";
+import { progetti, categorie, iniziative } from "../../data/progetti";
+import { media } from "../../lib/media";
 import { abs } from "../../lib/schema";
+import { getImage } from "astro:assets";
+import logoEmblema from "../../assets/brand/logo-bn@2x.webp";
+
+// Emblema del logo (bianco e nero) per il bottone "torna al primo progetto".
+const logoImg = await getImage({ src: logoEmblema, width: 128, format: "webp" });
 
 const crumbs = [{ name: "Progetti", path: "/progetti/" }];
 const list = { "@type": "ItemList", name: "Progetti dello studio Matteo Casari Architetto", itemListElement: progetti.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: abs(`/progetti/${p.slug}/`), name: `${p.name} – ${p.city}` })) };
 const count = (c: string) => progetti.filter((p) => p.categoria === c).length;
 const foto = progetti.reduce((n, p) => n + p.gallery.length, 0);
+
+// Barra filtri (Tutti + le 7 categorie) + pila di card filtrabile al posto della griglia.
+const cats = [{ label: "Tutti", value: "", count: progetti.length }, ...categorie.map((c) => ({ label: c, value: c, count: count(c) }))];
+// Prima i progetti in evidenza (home), poi gli altri, così la pila "Tutti" apre con i migliori.
+const stackCards = [...progetti.filter((p) => p.home), ...progetti.filter((p) => !p.home)].map((p) => ({
+  cat: p.categoria,
+  title: p.name,
+  kicker: `${p.city}, ${p.year}`,
+  description: p.intro,
+  image: media(p.cover).large ?? media(p.cover).src,
+  alt: `${p.name} — ${p.city}`,
+  tags: [p.categoria, p.tipologia].filter(Boolean) as string[],
+  cta: "Scopri il progetto",
+  href: `/progetti/${p.slug}/`,
+  accent: "#c21c41",
+}));
 ---
 
 <Base footerCta={false}
@@ -20,25 +42,11 @@ const foto = progetti.reduce((n, p) => n + p.gallery.length, 0);
   pageType="CollectionPage"
   schema={[list]}
 >
-  <PageHero image="progetti/rotonda-mirandola/render-01" eyebrow="Progetti" title="Vent’anni di lavoro *nella bassa modenese*" text={`${progetti.length} progetti e ${foto} immagini originali: restauri e opere pubbliche, architettura e urbanistica, studi, manifestazioni, acustica, cantieri e concorsi.`} crumbs={crumbs} />
+  <PageHero image="progetti/rotonda-mirandola/render-01" eyebrow="Progetti" title="Vent’anni di lavoro *nella bassa modenese*" text={`${progetti.length} progetti e ${foto} immagini originali: restauri e opere pubbliche, architettura e urbanistica, studi, manifestazioni, acustica, cantieri e concorsi.`} crumbs={crumbs} fullMobile />
 
-  <!-- Filtri + griglia nello stesso contenitore: la fascia dei filtri resta agganciata sotto la navbar finché si scorre la griglia -->
-  <div class="pt-6 md:pt-8">
-    <div class="filter-band sticky top-[4.5rem] z-30">
-      <div class="container-site">
-        <div class="filter-bar overflow-x-auto py-3" role="toolbar" aria-label="Filtra per categoria">
-          <div class="flex gap-2 whitespace-nowrap lg:flex-wrap">
-            <button type="button" data-filter="" aria-pressed="true" class="filter-btn">Tutti <span>{progetti.length}</span></button>
-            {categorie.map((c) => <button type="button" data-filter={c} aria-pressed="false" class="filter-btn"><i class:list={["inline-block size-2 rounded-[1px]", coloreCategoria(c)]} aria-hidden="true"></i>{c} <span>{count(c)}</span></button>)}
-          </div>
-        </div>
-      </div>
-    </div>
-    <section class="container-site pb-10 pt-6 md:pb-14 md:pt-8">
-      <div id="griglia" class="grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-        {progetti.map((p) => <ProjectCard p={p} headingLevel="h2" />)}
-      </div>
-    </section>
+  <!-- Barra filtri (sotto la hero) + pila di card filtrabile per categoria -->
+  <div style="--color-background:#ffffff;--color-foreground:#0a0a0a;--color-muted-foreground:#4b4b4b;--color-border:#e6e4e0">
+    <ProjectStack client:visible categories={cats} cards={stackCards} logoSrc={logoImg.src} />
   </div>
 
   <section class="bg-sand-light py-10 md:py-12" aria-labelledby="iniziative-title">
@@ -56,45 +64,3 @@ const foto = progetti.reduce((n, p) => n + p.gallery.length, 0);
     </div>
   </section>
 </Base>
-
-<style>
-  @reference "../../styles/global.css";
-  /* barra filtri: resta dentro la cornice della sezione; su mobile scorre in orizzontale senza barra di scorrimento,
-     con una sfumatura a destra che indica che ci sono altre categorie */
-  /* fascia dei filtri: stesso vetro sfocato della navbar "scorsa", a tutta larghezza, così le due barre si leggono come una sola */
-  .filter-band {
-    background-color: rgb(255 255 255 / 0.86);
-    -webkit-backdrop-filter: blur(16px) saturate(1.4);
-    backdrop-filter: blur(16px) saturate(1.4);
-    box-shadow: 0 1px 0 rgb(10 10 10 / 0.07);
-  }
-  .filter-bar { scrollbar-width: none; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
-  .filter-bar::-webkit-scrollbar { display: none; }
-  @media (max-width: 1023px) {
-    .filter-bar { mask-image: linear-gradient(90deg, #000 85%, transparent); -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); }
-  }
-  .filter-btn { @apply rounded-full border border-line px-4 py-2 text-xs font-bold uppercase tracking-[0.1em] transition-colors; }
-  .filter-btn span { @apply ml-1 opacity-50; }
-  .filter-btn i { @apply mr-2; }
-  .filter-btn:hover { @apply border-ink; }
-  .filter-btn[aria-pressed="true"] { @apply border-ink bg-ink text-white; }
-</style>
-
-<script>
-  const grid = document.getElementById("griglia")!;
-  const btns = document.querySelectorAll<HTMLButtonElement>("[data-filter]");
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const apply = (c: string) => {
-    btns.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.filter === c)));
-    grid.querySelectorAll<HTMLElement>("[data-cat]").forEach((el) => { el.hidden = !!c && el.dataset.cat !== c; if (!el.hidden) el.classList.add("is-in"); });
-    history.replaceState(null, "", c ? `#${encodeURIComponent(c)}` : location.pathname);
-  };
-  btns.forEach((b) => b.addEventListener("click", () => {
-    apply(b.dataset.filter!);
-    // su mobile la barra scorre in orizzontale: centra la categoria scelta (solo la barra, non la pagina)
-    const bar = b.closest<HTMLElement>(".filter-bar");
-    if (bar && bar.scrollWidth > bar.clientWidth) bar.scrollTo({ left: b.offsetLeft - (bar.clientWidth - b.offsetWidth) / 2, behavior: reduce ? "auto" : "smooth" });
-  }));
-  const h = decodeURIComponent(location.hash.slice(1));
-  if (h) apply(h);
-</script>

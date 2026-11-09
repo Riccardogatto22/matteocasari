@@ -2,9 +2,8 @@
 import Base from "../layouts/Base.astro";
 import Img from "../components/Img.astro";
 import HeroHome from "../components/HeroHome.astro";
-import ServiceCard from "../components/ServiceCard.astro";
 import { ProjectCard3D } from "../components/ui/3d-card";
-import Marquee from "../components/Marquee.astro";
+import ArcCardCarousel from "../components/ui/arc-card-carousel";
 import { media } from "../lib/media";
 import Faq from "../components/Faq.astro";
 import MetodoDeck from "../components/MetodoDeck.astro";
@@ -22,7 +21,18 @@ const inEvidenza = progetti.filter((p) => p.home).slice(0, 3);
 const tutti = (await getCollection("blog")).sort((a, b) => +b.data.date - +a.data.date);
 const posts = [...tutti.filter((p) => p.data.video).slice(0, 2), ...tutti.filter((p) => p.data.category === "Skypass").slice(0, 1)];
 const fmt = (d: Date) => d.toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" });
-const altriServizi = servizi.slice(3).map((s, i) => ({ img: s.card, title: s.nav, category: String(i + 4).padStart(2, "0"), href: `/${s.slug}/`, contain: s.cardContain }));
+// Carosello ad arco dei servizi (max 8 immagini): solo foto dello studio, in B/N come il resto della home,
+// a colori quella in primo piano. Titolo e dettaglio compaiono accanto alla card distesa.
+const serviziCarosello = [
+  { img: "progettazione/cantiere-tramonto", title: "Progettazione e direzione lavori", meta: "Pratiche edilizie, cantiere e collaudo" },
+  { img: "interni/sala-da-pranzo", title: "Architettura d’interni", meta: "Arredi su misura, servizio chiavi in mano" },
+  { img: "progetti/villette-bassa-modenese/render-08", title: "Rendering architettonici", meta: "Immagini fotorealistiche e modellazione 3D" },
+  { img: "acustica/fonometro", title: "Acustica", meta: "Impatto, clima e requisiti passivi" },
+  { img: "sicurezza/casco", title: "Sicurezza nei cantieri", meta: "Coordinamento in progettazione ed esecuzione" },
+  { img: "giardini/percorso", title: "Giardini e garden design", meta: "Dal concept alla direzione lavori" },
+  { img: "valutazioni/edifici", title: "Valutazioni immobiliari", meta: "Stime di mercato e conformità" },
+  { img: "eventi/piazza-concerto", title: "Pubblico spettacolo ed eventi", meta: "Piani di sicurezza per il pubblico" },
+].map((s) => ({ src: media(s.img).src, alt: `${s.title} — Arch. Matteo Casari`, title: s.title, meta: s.meta }));
 ---
 
 <Base
@@ -43,14 +53,16 @@ const altriServizi = servizi.slice(3).map((s, i) => ({ img: s.card, title: s.nav
       </div>
       <p class="reveal leading-relaxed text-stone">Lo studio opera in ambiti diversi ma collegati: chi progetta conosce anche l’acustica, l’energia, la sicurezza del cantiere e le pratiche per i bonus. Per il cliente significa un solo interlocutore.</p>
     </div>
-    <div class="mt-10 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-      {servizi.slice(0, 3).map((s, i) => <ServiceCard s={s} index={i} />)}
-    </div>
   </section>
 
-  <!-- Altri servizi: strip in movimento -->
-  <Marquee items={altriServizi} name="Altri servizi dello studio" />
-  <div class="container-site pb-12 md:pb-16">
+  <!-- Servizi: carosello ad arco (max 8 foto che scorrono con lo scroll) -->
+  <div
+    class="acc-wrap"
+    style="--color-background:#ffffff;--color-foreground:#0a0a0a;--color-primary:#c21c41;--color-muted-foreground:#4b4b4b;--color-border:#e6e4e0"
+  >
+    <ArcCardCarousel client:visible items={serviziCarosello} scrollPerCard={0.5} loop={false} ariaLabel="I servizi dello studio" />
+  </div>
+  <div class="container-site py-12 md:py-16">
     <MoreButton href="/servizi/" count={servizi.length - 3} question="Acustica, Sisma Bonus, APE, sicurezza, giardini…" label="Vedi tutti i servizi" />
   </div>
 
@@ -144,10 +156,14 @@ const altriServizi = servizi.slice(3).map((s, i) => ({ img: s.card, title: s.nav
         <a href="/blog/" class="link-arrow reveal">Tutti gli articoli <span aria-hidden="true">→</span></a>
       </div>
       <div class="mt-10 grid gap-x-6 gap-y-10 md:grid-cols-3">
-        {posts.map((p) => (
+        {posts.map((p) => {
+          // Copertine molto larghe (es. il logo del Premio Calvino) mostrate intere, non ritagliate ai lati.
+          const m = media(p.data.cover);
+          const contain = !p.data.video && m.w / m.h > 1.8;
+          return (
           <a href={`/blog/${p.id}/`} class="reveal group block">
-            <div class="img-r relative aspect-[16/10] bg-sand">
-              <Img id={p.data.cover} sizes="(min-width:768px) 31vw, 92vw" class:list={["gray-img size-full object-cover", p.data.video ? "object-left-top" : "object-top"]} />
+            <div class:list={["img-r relative aspect-[16/10]", contain ? "bg-sand-light ring-1 ring-line" : "bg-sand"]}>
+              <Img id={p.data.cover} sizes="(min-width:768px) 31vw, 92vw" class:list={["gray-img size-full", contain ? "object-contain p-6" : "object-cover", p.data.video ? "object-left-top" : contain ? "" : "object-top"]} />
               {p.data.video && <span class="absolute bottom-3 right-3 flex items-center gap-1.5 rounded-full bg-ink/80 px-2.5 py-1 font-mono text-[0.62rem] tracking-[0.1em] text-white"><svg class="size-2.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>Video {p.data.video.durata}</span>}
             </div>
             <div class="meta-row mt-4 items-start">
@@ -156,7 +172,8 @@ const altriServizi = servizi.slice(3).map((s, i) => ({ img: s.card, title: s.nav
             </div>
             <p class="mt-1.5 text-sm text-stone"><time datetime={p.data.date.toISOString()}>{fmt(p.data.date)}</time></p>
           </a>
-        ))}
+          );
+        })}
       </div>
     </div>
   </section>
