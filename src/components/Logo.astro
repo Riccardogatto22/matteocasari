@@ -11,12 +11,11 @@ const img2 = await getImage({ src: logo, width: 240, format: "webp" });
 ---
 
 <span class:list={["logo-mark inline-flex items-center gap-2.5", cls]}>
-  <img src={img.src} srcset={`${img.src} 1x, ${img2.src} 2x`} width="56" height="56" alt="" class="size-[2.6em] shrink-0 rounded-[4px] bg-white" />
+  <img src={img.src} srcset={`${img.src} 1x, ${img2.src} 2x`} width="56" height="56" alt="Matteo Casari Architetto, Mirandola" class="size-[2.6em] shrink-0 rounded-[4px] bg-white" />
   {!compact && (
     <span class="flex flex-col leading-[1.02]" aria-hidden="true">
       <span class="font-wordmark text-[1.08em] tracking-[-0.02em]">Matteo Casari</span>
       <span class="font-mono text-[0.58em] font-medium uppercase tracking-[0.2em] opacity-60">Architetto · Mirandola</span>
     </span>
   )}
-  <span class="sr-only">Matteo Casari Architetto, Mirandola</span>
 </span>

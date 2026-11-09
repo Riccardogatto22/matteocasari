@@ -22,20 +22,20 @@ const { image = "home/architettura", old = "home/architettura" } = Astro.props;
     </div>
 
     <!-- capsula con il wordmark diviso -->
-    <div class="hq-pill pointer-events-none absolute inset-x-4 top-[15svh] h-[44svh] sm:inset-x-8 lg:inset-x-10 lg:top-[16svh] lg:h-[36svh]" aria-hidden="true">
+    <div class="hq-pill pointer-events-none absolute inset-x-4 top-[12svh] h-[40svh] sm:inset-x-8 md:top-[15svh] md:h-[44svh] lg:inset-x-10 lg:top-[16svh] lg:h-[36svh]" aria-hidden="true">
       <span class="hq-frame absolute inset-0 rounded-[999px] border border-white/30"></span>
       <span class="hq-word hq-l font-wordmark absolute left-0 top-1/2 w-[42%] -translate-y-1/2 text-center text-mega">Matteo</span>
       <span class="hq-word hq-r font-wordmark absolute right-0 top-1/2 w-[42%] -translate-y-1/2 text-center text-mega">Casari</span>
     </div>
 
     <!-- testo in basso a sinistra -->
-    <div class="hq-text container-site absolute inset-x-0 bottom-0 pb-8 md:pb-12">
+    <div class="hq-text container-site absolute inset-x-0 bottom-0 pb-[calc(6.25rem+env(safe-area-inset-bottom))] md:pb-12">
       <div class="flex items-end justify-between gap-8">
         <div class="max-w-xl">
           <h1 id="hero-title" class="text-[clamp(1.9rem,2vw+1.1rem,3rem)] font-bold leading-[1.04] tracking-[-0.035em]">
-            <span class="sr-only">Matteo Casari, studio di architettura a Mirandola: </span>Studio di architettura<br /> a Mirandola
+            <span class="sr-only">Matteo Casari, </span>Studio di architettura<br /> a Mirandola
           </h1>
-          <p class="mt-4 max-w-md text-sm leading-relaxed text-white/70">Progettazione e direzione lavori, interni, acustica, energia e sicurezza nei cantieri, dal primo sopralluogo al collaudo, nella bassa modenese.</p>
+          <p class="hq-lead mt-4 max-w-md text-sm leading-relaxed text-white/70">Progettazione e direzione lavori, interni, acustica, energia e sicurezza nei cantieri, dal primo sopralluogo al collaudo, nella bassa modenese.</p>
           <div class="mt-7 flex gap-1.5">
             <a href="/progetti/" class="btn btn-primary min-w-[13rem] sm:min-w-[16rem]">Guarda i progetti</a>
             <a href="/chi-sono/" class="btn-arrow" aria-label="Scopri lo studio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
@@ -64,6 +64,8 @@ const { image = "home/architettura", old = "home/architettura" } = Astro.props;
     .hq-r { left: 50%; right: auto; top: auto; bottom: 11%; translate: none; }
     .hq-dot { display: none; }
   }
+  /* telefoni bassi: titolo, pulsante e barra contatti nella prima schermata senza sovrapporsi alla capsula */
+  @media (max-width: 767px) and (max-height: 740px) { .hq-lead { display: none; } }
   :global(html:not(.js)) .hq, .hq.is-static { height: auto; }
   :global(html:not(.js)) .hq-stage, .hq.is-static .hq-stage { position: relative; }
   :global(html:not(.js)) .hq-old, .hq.is-static .hq-old { opacity: 0; }

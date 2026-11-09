@@ -8,6 +8,7 @@ export const site = {
     "Lo studio di architettura dell'Arch. Matteo Casari a Mirandola (MO) opera in progettazione urbanistica e architettonica, architettura del paesaggio, interni e design, acustica ambientale ed edilizia, direzione lavori e sicurezza in cantiere, certificazione energetica e valutazioni immobiliari.",
   email: "matteocasariarchitetto@gmail.com",
   phone: { label: "+39 328 022 5705", tel: "+393280225705" },
+  whatsapp: "https://wa.me/393280225705", // stesso cellulare dello studio
   piva: "02966800365",
   address: { street: "Via La Marchesa, 25", postalCode: "41037", city: "Mirandola", province: "MO", region: "Emilia-Romagna" },
   geo: { lat: 44.896249, lng: 11.0546847 },

@@ -1,21 +1,23 @@
 ---
 // Marquee orizzontale infinito (scorrimento lineare, in pausa all'hover del contenitore).
 // Card verticali 5/7 con raggi asimmetrici alternati, immagini in grigio che diventano a colori all'hover.
+// Nell'HTML ogni servizio compare una sola volta: la copia che serve al giro continuo viene creata via script,
+// nascosta agli screen reader (aria-hidden, inert) e senza testi alternativi. Senza JS o con "riduci movimento"
+// resta una striscia scorrevole a mano. Le card sono sempre visibili: niente animazione di comparsa.
 import Img from "./Img.astro";
 
 export interface MarqueeItem { img: string; title: string; category: string; href: string; contain?: boolean }
 interface Props { items: MarqueeItem[]; dur?: number; name?: string }
 const { items, dur = 46, name = "Servizi dello studio" } = Astro.props;
 const radii = ["card-a", "card-b", "card-c", "card-d"];
-const loop = [...items, ...items];
 ---
 
-<section class="py-6 md:py-10" aria-label={name}>
-  <div class="marquee" style={`--marquee-dur:${dur}s`}>
+<section class="py-6 md:py-10" aria-label={name} data-no-reveal>
+  <div class="marquee" data-marquee style={`--marquee-dur:${dur}s`}>
     <ul class="marquee__track" role="list">
-      {loop.map((it, i) => (
-        <li class="w-[15rem] flex-none sm:w-[17rem]" aria-hidden={i >= items.length ? "true" : undefined}>
-          <a href={it.href} class="group block" tabindex={i >= items.length ? -1 : undefined}>
+      {items.map((it, i) => (
+        <li class="w-[15rem] flex-none sm:w-[17rem]">
+          <a href={it.href} class="group block">
             <div class:list={["img-r relative aspect-[5/7] overflow-hidden bg-sand", radii[i % radii.length]]}>
               <Img id={it.img} sizes="17rem" class:list={["gray-img size-full", it.contain ? "bg-white object-contain p-4" : "object-cover"]} />
               <span class="pointer-events-none absolute inset-0 bg-ink/0 transition-colors duration-500 group-hover:bg-ink/10"></span>
@@ -30,3 +32,21 @@ const loop = [...items, ...items];
     </ul>
   </div>
 </section>
+
+<script>
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.querySelectorAll<HTMLElement>("[data-marquee]").forEach((m) => {
+      const track = m.querySelector("ul");
+      if (!track || m.classList.contains("is-loop")) return;
+      [...track.children].forEach((li) => {
+        const copy = li.cloneNode(true) as HTMLElement;
+        copy.setAttribute("aria-hidden", "true");
+        copy.setAttribute("inert", "");
+        copy.querySelectorAll("img").forEach((img) => img.setAttribute("alt", ""));
+        copy.querySelectorAll("a").forEach((a) => a.setAttribute("tabindex", "-1"));
+        track.append(copy);
+      });
+      m.classList.add("is-loop");
+    });
+  }
+</script>

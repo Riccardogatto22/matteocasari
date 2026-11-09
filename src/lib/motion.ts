@@ -16,13 +16,13 @@ if (main && !reduce) {
     el.classList.add("reveal");
   });
 
-  // 2. ritardo a cascata tra fratelli (max 5 passi)
+  // 2. ritardo a cascata tra fratelli (breve: max 3 passi da 50 ms)
   const groups = new Map<Element, HTMLElement[]>();
   main.querySelectorAll<HTMLElement>(".reveal").forEach((el) => {
     const p = el.parentElement!;
     groups.set(p, [...(groups.get(p) ?? []), el]);
   });
-  groups.forEach((list) => list.forEach((el, i) => el.style.setProperty("--d", `${Math.min(i, 5) * 90}ms`)));
+  groups.forEach((list) => list.forEach((el, i) => el.style.setProperty("--d", `${Math.min(i, 3) * 50}ms`)));
 
   // 3. titoli parola per parola
   main.querySelectorAll<HTMLElement>("h1, h2").forEach((h) => {
@@ -51,7 +51,7 @@ const targets = document.querySelectorAll<HTMLElement>(".reveal, .split");
 if ("IntersectionObserver" in window) {
   const io = new IntersectionObserver(
     (entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } }),
-    { rootMargin: "0px 0px -10% 0px", threshold: 0.12 },
+    { rootMargin: "0px 0px -4% 0px", threshold: 0.05 },
   );
   targets.forEach((el) => io.observe(el));
 } else targets.forEach((el) => el.classList.add("is-in"));

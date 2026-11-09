@@ -180,12 +180,13 @@
   .prose-dark ul > li::before { @apply bg-white; }
 
   /* ── Reveal allo scroll (solo con JS) ── */
-  .js .reveal { opacity: 0; transform: translateY(42px); transition: opacity 1s var(--ease-out-soft), transform 1s var(--ease-out-soft); transition-delay: var(--d, 0ms); }
+  /* animazioni brevi: il testo è leggibile in pochi decimi di secondo anche scorrendo veloce */
+  .js .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.5s ease-out, transform 0.6s var(--ease-out-soft); transition-delay: var(--d, 0ms); }
   .js .reveal.is-in, .reveal-all .reveal { opacity: 1; transform: none; }
-  .js .reveal img { transform: scale(1.06); transition: transform 1.6s var(--ease-out-soft); transition-delay: var(--d, 0ms); }
+  .js .reveal img { transform: scale(1.03); transition: transform 0.9s var(--ease-out-soft); transition-delay: var(--d, 0ms); }
   .js .reveal.is-in img, .reveal-all .reveal img { transform: none; }
-  /* titoli parola per parola: salgono da sotto con un filo di blur */
-  .js .split .w { display: inline-block; opacity: 0; transform: translateY(1.05em); transition: opacity 0.9s var(--ease-out-soft), transform 0.9s var(--ease-out-soft); transition-delay: calc(var(--d, 0ms) + var(--i) * 48ms); }
+  /* titoli parola per parola: salgono da sotto, rapidi */
+  .js .split .w { display: inline-block; opacity: 0; transform: translateY(0.5em); transition: opacity 0.45s ease-out, transform 0.5s var(--ease-out-soft); transition-delay: calc(var(--d, 0ms) + var(--i) * 22ms); }
   .js .split.is-in .w, .reveal-all .split .w { opacity: 1; transform: none; }
   @media (prefers-reduced-motion: reduce) {
     .js .reveal, .js .reveal img, .js .split .w { opacity: 1; transform: none; transition: none; }
@@ -215,11 +216,21 @@
   .on-dark .cornice { border-color: rgb(255 255 255 / 0.12); }
 
   /* ── Marquee orizzontale infinito (pausa su hover) ── */
-  .marquee { display: flex; width: 100%; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
-  .marquee__track { display: flex; flex-shrink: 0; gap: 1.5rem; padding-right: 1.5rem; min-width: max-content; animation: marquee var(--marquee-dur, 42s) linear infinite; will-change: transform; }
-  .marquee:hover .marquee__track { animation-play-state: paused; }
+  /* senza JS o con "riduci movimento": striscia scorrevole a mano; con JS (.is-loop) giro continuo sulla copia creata dallo script */
+  .marquee { display: flex; width: 100%; overflow-x: auto; scrollbar-width: thin; }
+  .marquee__track { display: flex; flex-shrink: 0; gap: 1.5rem; padding-right: 1.5rem; min-width: max-content; }
+  .marquee.is-loop { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+  .marquee.is-loop .marquee__track { animation: marquee var(--marquee-dur, 42s) linear infinite; will-change: transform; }
+  .marquee.is-loop:hover .marquee__track { animation-play-state: paused; }
   @keyframes marquee { to { transform: translateX(-50%); } }
-  @media (prefers-reduced-motion: reduce) { .marquee__track { animation: none; } .marquee { mask-image: none; -webkit-mask-image: none; overflow-x: auto; } }
+
+  /* ── Contatti rapidi fissi su mobile (Chiama / WhatsApp) ── */
+  .callbar { position: fixed; inset-inline: 0; bottom: 0; z-index: 50; display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; padding: 0.625rem 1rem calc(0.625rem + env(safe-area-inset-bottom)); background: rgb(255 255 255 / 0.94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-top: 1px solid var(--color-line); }
+  .callbar__btn { display: flex; height: 3rem; align-items: center; justify-content: center; gap: 0.5rem; border-radius: 999px; border: 1px solid var(--color-ink); background: #fff; color: var(--color-ink); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+  .callbar__btn svg { width: 1.05rem; height: 1.05rem; }
+  .callbar__btn--dark { background: var(--color-ink); color: #fff; }
+  @media (max-width: 767.98px) { body { padding-bottom: calc(4.25rem + env(safe-area-inset-bottom)); } }
+  @media (min-width: 768px) { .callbar { display: none; } }
 
   /* Raggi asimmetrici per le card del marquee (rompe la monotonia della griglia) */
   .card-a { border-radius: 0; border-top-left-radius: 5rem; }
