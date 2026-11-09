@@ -16,9 +16,11 @@
 <script>
   const dlg = document.getElementById("lightbox") as HTMLDialogElement | null;
   // versione più grande = ultima voce dello srcset della miniatura
+  // se il browser ha scelto l'AVIF per la miniatura, anche l'ingrandimento usa l'AVIF più grande
   const info = (el: HTMLElement) => {
     const im = el.querySelector("img");
-    const big = im?.getAttribute("srcset")?.split(",").map((x) => x.trim().split(" ")[0]).at(-1);
+    const avif = im?.currentSrc.endsWith(".avif") ? el.querySelector<HTMLSourceElement>('source[type="image/avif"]')?.srcset : undefined;
+    const big = (avif || im?.getAttribute("srcset"))?.split(",").map((x) => x.trim().split(" ")[0]).at(-1);
     return { src: big || im?.src || "", alt: im?.alt || "" };
   };
   if (dlg) {

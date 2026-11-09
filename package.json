@@ -9,7 +9,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "media-map": "python3 scripts/media-map.py",
-    "fetch-media": "node scripts/fetch-media.mjs && node scripts/og-images.mjs",
+    "fetch-media": "node scripts/fetch-media.mjs && node scripts/avif-media.mjs && node scripts/og-images.mjs",
     "astro": "astro"
   },
   "dependencies": {

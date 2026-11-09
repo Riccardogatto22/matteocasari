@@ -1,5 +1,6 @@
 ---
 // Immagine responsive con placeholder sfocato (LQIP) e colore dominante mentre carica.
+// Se esiste la versione AVIF la serve ai browser che la supportano (<picture>), altrimenti WebP.
 import { media } from "../lib/media";
 
 interface Props {
@@ -18,17 +19,37 @@ const style = [`background-image:url(${m.lqip})`, `background-color:${m.color}`,
   .join(";");
 ---
 
-<img
-  src={m.src}
-  srcset={m.srcset}
-  sizes={sizes}
-  width={m.w}
-  height={m.h}
-  alt={alt ?? m.alt}
-  loading={eager ? "eager" : "lazy"}
-  decoding={eager ? "sync" : "async"}
-  fetchpriority={eager ? "high" : undefined}
-  class={cls}
-  style={style}
-  {...rest}
-/>
+{m.avifSrcset ? (
+  <picture>
+    <source type="image/avif" srcset={m.avifSrcset} sizes={sizes} />
+    <img
+      src={m.src}
+      srcset={m.srcset}
+      sizes={sizes}
+      width={m.w}
+      height={m.h}
+      alt={alt ?? m.alt}
+      loading={eager ? "eager" : "lazy"}
+      decoding={eager ? "sync" : "async"}
+      fetchpriority={eager ? "high" : undefined}
+      class={cls}
+      style={style}
+      {...rest}
+    />
+  </picture>
+) : (
+  <img
+    src={m.src}
+    srcset={m.srcset}
+    sizes={sizes}
+    width={m.w}
+    height={m.h}
+    alt={alt ?? m.alt}
+    loading={eager ? "eager" : "lazy"}
+    decoding={eager ? "sync" : "async"}
+    fetchpriority={eager ? "high" : undefined}
+    class={cls}
+    style={style}
+    {...rest}
+  />
+)}

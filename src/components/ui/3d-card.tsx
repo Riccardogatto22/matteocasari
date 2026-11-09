@@ -20,6 +20,8 @@ export interface ProjectCard3DProps {
   imageUrl: string;
   /** srcset responsive per la massima qualità */
   srcSet?: string;
+  /** srcset AVIF (stesse larghezze, fedeltà almeno pari al WebP): servito ai browser che lo supportano */
+  avifSrcSet?: string;
   /** sizes per il srcset */
   sizes?: string;
   /** Categoria del progetto (etichetta in alto a sinistra) */
@@ -32,7 +34,7 @@ export interface ProjectCard3DProps {
 }
 
 export const ProjectCard3D = React.forwardRef<HTMLDivElement, ProjectCard3DProps>(
-  ({ title, subtitle, imageUrl, srcSet, sizes, category, actionText = "Scopri il progetto", href, className }, ref) => {
+  ({ title, subtitle, imageUrl, srcSet, avifSrcSet, sizes, category, actionText = "Scopri il progetto", href, className }, ref) => {
     const mouseX = useMotionValue(0);
     const mouseY = useMotionValue(0);
 
@@ -65,15 +67,18 @@ export const ProjectCard3D = React.forwardRef<HTMLDivElement, ProjectCard3DProps
           style={{ transformStyle: "preserve-3d" }}
           className="absolute inset-0 overflow-hidden rounded-2xl shadow-[0_30px_60px_-30px_rgba(0,0,0,0.7)]"
         >
-          <img
-            src={imageUrl}
-            srcSet={srcSet}
-            sizes={sizes}
-            alt={`${title}, ${subtitle}`}
-            loading="lazy"
-            decoding="async"
-            className="gray-img absolute inset-0 size-full object-cover"
-          />
+          <picture>
+            {avifSrcSet && <source type="image/avif" srcSet={avifSrcSet} sizes={sizes} />}
+            <img
+              src={imageUrl}
+              srcSet={srcSet}
+              sizes={sizes}
+              alt={`${title}, ${subtitle}`}
+              loading="lazy"
+              decoding="async"
+              className="gray-img absolute inset-0 size-full object-cover"
+            />
+          </picture>
           <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/25 to-ink/30" />
 
           {/* contenuto */}
