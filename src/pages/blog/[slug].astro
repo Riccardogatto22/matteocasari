@@ -30,6 +30,8 @@ const article = {
   dateModified: d.updated.toISOString(),
   inLanguage: "it-IT",
   articleSection: d.category,
+  keywords: [d.category, "Mirandola", "bassa modenese", "Arch. Matteo Casari"].join(", "),
+  ...(d.correlati?.length ? { mentions: d.correlati.map((c) => ({ "@type": "WebPage", name: c.t, url: abs(c.href) })) } : {}),
   author: { "@id": PERSON },
   publisher: { "@id": abs("/#studio") },
   mainEntityOfPage: { "@id": `${abs(path)}#webpage` },

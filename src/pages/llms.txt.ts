@@ -35,11 +35,11 @@ ${servizi.map((s) => `- [${s.name}](${u(`/${s.slug}/`)}): ${s.short}`).join("\n"
 ${progetti.map((p) => `- [${p.name} – ${p.city} (${p.province})](${u(`/progetti/${p.slug}/`)}): ${p.categoria}, ${p.tipologia}${p.year !== "—" ? `, ${p.year}` : ""}. ${plain(p.intro)}`).join("\n")}
 
 ## Studio
-- [Chi sono](${u("/chi-sono/")}): biografia, qualifiche, incarichi, FAQ
+- [Chi sono](${u("/chi-sono/")}): biografia, formazione (da geometra ad architetto), qualifiche, incarichi, intervista video a "Story Time" (Radio Canale Italia, 2025) con trascrizione, e FAQ
 - [Contatti e dove siamo](${u("/contatti/")})
 
 ## Blog
-${posts.map((p) => `- [${p.data.title}](${u(`/blog/${p.id}/`)}): ${p.data.description}`).join("\n")}
+${posts.map((p) => `- [${p.data.title}](${u(`/blog/${p.id}/`)})${p.data.video ? ` (video ${p.data.video.durata} + testo)` : ""}: ${p.data.description}`).join("\n")}
 `;
   return new Response(txt, { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 };

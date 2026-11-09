@@ -2,6 +2,7 @@
 // Pagine servizio alla radice, con gli URL originali del sito (senza ".html")
 import Base from "../layouts/Base.astro";
 import PageHero from "../components/PageHero.astro";
+import Img from "../components/Img.astro";
 import Blocks from "../components/Blocks.astro";
 import Faq from "../components/Faq.astro";
 import ServiceCard from "../components/ServiceCard.astro";
@@ -9,6 +10,7 @@ import ProjectCard from "../components/ProjectCard.astro";
 import { servizi, type Servizio } from "../data/servizi";
 import { progetto } from "../data/progetti";
 import { guidePerServizio } from "../data/guide";
+import { getCollection } from "astro:content";
 import { md } from "../lib/md";
 import { faqPage, serviceSchema } from "../lib/schema";
 
@@ -25,6 +27,9 @@ const altri = [1, 2, 3].map((k) => servizi[(idx + k) % servizi.length]);
 const correlatiScuri = s.blocks.length % 2 === 1;
 const correlati = (s.progetti ?? []).map(progetto).filter((p) => p !== undefined);
 const guideUtili = guidePerServizio(s.slug);
+// articoli del blog collegati a questo servizio (quelli il cui elenco "correlati" punta a questa pagina)
+const fmtData = (d: Date) => d.toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" });
+const blogCorrelati = (await getCollection("blog")).filter((x) => x.data.correlati?.some((c) => c.href.split("#")[0] === path)).sort((a, b) => +b.data.date - +a.data.date);
 ---
 
 <Base footerCta={false} title={s.seoTitle} description={s.description} image={s.hero} overlay crumbs={crumbs} schema={[serviceSchema(s.slug), faqPage(path, s.faq)]}>
@@ -77,6 +82,33 @@ const guideUtili = guidePerServizio(s.slug);
           </li>
         ))}
       </ol>
+    </section>
+  )}
+
+  {blogCorrelati.length > 0 && (
+    <section class="container-site pt-10 md:pt-14" aria-labelledby="blog-serv-title">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <div>
+          <p class="eyebrow mb-4">Dal blog</p>
+          <h2 id="blog-serv-title" class="text-h2 reveal">Approfondimenti su <em>{s.nav.toLowerCase()}</em></h2>
+        </div>
+        <a href="/blog/" class="link-arrow">Tutti gli articoli <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="mt-8 grid gap-x-6 gap-y-10 md:grid-cols-3">
+        {blogCorrelati.slice(0, 3).map((x) => (
+          <a href={`/blog/${x.id}/`} class="reveal group block">
+            <div class="img-r relative aspect-[16/10] bg-sand">
+              <Img id={x.data.cover} alt={x.data.title} sizes="(min-width:768px) 31vw, 92vw" class:list={["gray-img size-full object-cover", x.data.video ? "object-left-top" : "object-top"]} />
+              {x.data.video && <span class="absolute bottom-3 right-3 flex items-center gap-1.5 rounded-full bg-ink/80 px-2.5 py-1 font-mono text-[0.62rem] tracking-[0.1em] text-white"><svg class="size-2.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>Video {x.data.video.durata}</span>}
+            </div>
+            <div class="meta-row mt-4 items-start">
+              <h3 class="text-[1.1rem] font-semibold leading-snug tracking-[-0.02em] transition-colors group-hover:text-stone">{x.data.title}</h3>
+              <span class="mono shrink-0">{x.data.category}</span>
+            </div>
+            <p class="mt-1.5 text-sm leading-relaxed text-stone">{x.data.description}</p>
+          </a>
+        ))}
+      </div>
     </section>
   )}
 

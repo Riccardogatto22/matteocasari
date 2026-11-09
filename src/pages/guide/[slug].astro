@@ -5,6 +5,7 @@ import PageHero from "../../components/PageHero.astro";
 import Img from "../../components/Img.astro";
 import Faq from "../../components/Faq.astro";
 import ServiceCard from "../../components/ServiceCard.astro";
+import { getCollection } from "astro:content";
 import { guide, type Guida } from "../../data/guide";
 import { servizi, servizio } from "../../data/servizi";
 import { progetto } from "../../data/progetti";
@@ -21,6 +22,7 @@ const crumbs = [{ name: "Guide", path: "/guide/" }, { name: g.breve, path }];
 const fmt = (d: string) => new Date(d).toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" });
 const relServizi = g.servizi.map(servizio);
 const relProgetti = (g.progetti ?? []).map(progetto).filter((p) => p !== undefined);
+const blogCorrelati = (await getCollection("blog")).filter((x) => x.data.correlati?.some((c) => c.href.split("#")[0] === path)).sort((a, b) => +b.data.date - +a.data.date).slice(0, 2);
 const altre = guide.filter((x) => x.slug !== g.slug && (x.categoria === g.categoria || x.servizi.some((s) => g.servizi.includes(s)))).concat(guide.filter((x) => x.slug !== g.slug)).filter((x, i, a) => a.indexOf(x) === i).slice(0, 3);
 const id = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const schema = [
@@ -111,6 +113,21 @@ const schema = [
           <a href="/contatti/#richiesta" class="btn btn-primary mt-5 w-full">Scrivi allo studio</a>
           <p class="mt-3 text-center text-sm text-white/70">oppure <a href={`tel:${site.phone.tel}`} class="underline underline-offset-4">{site.phone.label}</a></p>
         </div>
+        {blogCorrelati.length > 0 && (
+          <div class="reveal rounded-2xl border border-line p-6">
+            <p class="eyebrow mb-4">Guarda anche</p>
+            <ul class="space-y-4">
+              {blogCorrelati.map((x) => (
+                <li>
+                  <a href={`/blog/${x.id}/`} class="group flex gap-3">
+                    <span class="img-r relative aspect-video w-24 shrink-0 bg-sand"><Img id={x.data.cover} sizes="6rem" class="gray-img size-full object-cover object-left-top" />{x.data.video && <span class="absolute inset-0 grid place-items-center"><span class="grid size-6 place-items-center rounded-full bg-white/90 text-ink"><svg class="ml-0.5 size-3" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg></span></span>}</span>
+                    <span class="min-w-0 text-[0.9rem] font-semibold leading-snug group-hover:text-stone">{x.data.title}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
         <nav class="reveal rounded-2xl border border-line p-6" aria-label="In questa guida">
           <p class="eyebrow mb-3">In questa guida</p>
           <ol class="space-y-2 text-sm">

@@ -3,6 +3,7 @@ import Base from "../layouts/Base.astro";
 import Blocks from "../components/Blocks.astro";
 import Img from "../components/Img.astro";
 import { lsf, isotex } from "../data/sistemi";
+import { getCollection } from "astro:content";
 
 const crumbs = [{ name: "Sistemi costruttivi", path: "/sistemi-costruttivi/" }];
 const howTo = (name: string, b: (typeof lsf)[number]) => b.type === "phases" ? { "@type": "HowTo", name, step: b.items.map((it, i) => ({ "@type": "HowToStep", position: i + 1, name: it.title, text: it.text })) } : null;
@@ -11,6 +12,8 @@ const sistemi = [
   { id: "lsf", name: "Light Steel Frame", claim: "Meno peso, più precisione: la struttura che sostituisce muratura e cemento armato.", img: "sistemi/lsf-01", pdf: "https://matteocasariarchitetto.weebly.com/uploads/1/0/1/5/10152267/brochure_light_steel_frame_anonima.pdf", blocks: lsf },
   { id: "isotex", name: "Isotex", claim: "Dalla posa a secco al getto armato: una parete monolitica in un solo sistema.", img: "sistemi/isotex-01", pdf: "", blocks: isotex },
 ];
+const blogSistemi = (await getCollection("blog")).filter((x) => x.data.correlati?.some((c) => c.href.split("#")[0] === "/sistemi-costruttivi/")).sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
+
 ---
 
 <Base footerCta={false}
@@ -52,6 +55,33 @@ const sistemi = [
       <Blocks blocks={s.blocks} />
     </div>
   ))}
+
+  {blogSistemi.length > 0 && (
+    <section class="container-site pt-10 md:pt-14" aria-labelledby="blog-sistemi-title">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <div>
+          <p class="eyebrow mb-4">Dal blog</p>
+          <h2 id="blog-sistemi-title" class="text-h2 reveal">Approfondimenti sui <em>sistemi costruttivi</em></h2>
+        </div>
+        <a href="/blog/" class="link-arrow">Tutti gli articoli <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="mt-8 grid gap-x-6 gap-y-10 md:grid-cols-3">
+        {blogSistemi.map((x) => (
+          <a href={`/blog/${x.id}/`} class="reveal group block">
+            <div class="img-r relative aspect-[16/10] bg-sand">
+              <Img id={x.data.cover} alt={x.data.title} sizes="(min-width:768px) 31vw, 92vw" class:list={["gray-img size-full object-cover", x.data.video ? "object-left-top" : "object-top"]} />
+              {x.data.video && <span class="absolute bottom-3 right-3 flex items-center gap-1.5 rounded-full bg-ink/80 px-2.5 py-1 font-mono text-[0.62rem] tracking-[0.1em] text-white"><svg class="size-2.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>Video {x.data.video.durata}</span>}
+            </div>
+            <div class="meta-row mt-4 items-start">
+              <h3 class="text-[1.1rem] font-semibold leading-snug tracking-[-0.02em] transition-colors group-hover:text-stone">{x.data.title}</h3>
+              <span class="mono shrink-0">{x.data.category}</span>
+            </div>
+            <p class="mt-1.5 text-sm leading-relaxed text-stone">{x.data.description}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
 
   <section class="container-site py-10 md:py-14">
     <div class="reveal on-dark flex flex-col items-start justify-between gap-6 rounded-2xl bg-ink p-8 text-white md:flex-row md:items-center md:p-10">
