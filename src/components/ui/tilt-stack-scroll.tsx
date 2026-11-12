@@ -1,6 +1,6 @@
 "use client"
 
-import { useEffect, useRef } from "react"
+import { useEffect, useRef, useState } from "react"
 import gsap from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 
@@ -10,6 +10,9 @@ export type TiltStackCard = {
   kicker?: string
   description: string
   image: string
+  /** Versioni responsive (WebP) e AVIF dell'immagine, se disponibili. */
+  srcSet?: string
+  avifSrcSet?: string
   alt?: string
   /** Etichette brevi sotto il testo. */
   tags?: string[]
@@ -73,6 +76,9 @@ export const pad2 = (n: number) => (n < 10 ? "0" : "") + n
 const SERIF = "var(--font-heading, 'Montserrat Variable', ui-sans-serif, system-ui, sans-serif)"
 const MONO = "var(--font-mono, 'Montserrat Variable', ui-sans-serif, system-ui, sans-serif)"
 
+// La card è larga al massimo 880px (palco con 16px di margine per lato).
+const SIZES = "(min-width: 912px) 880px, calc(100vw - 32px)"
+
 const CSS =
   ".tss-track{position:relative;width:100%}" +
   ".tss-stage{position:sticky;top:0;isolation:isolate;display:flex;flex-direction:column;overflow:hidden;background:var(--color-background);color:var(--color-foreground);box-sizing:border-box;padding:clamp(14px,2.4vh,28px) 16px clamp(14px,2.4vh,26px)}" +
@@ -92,8 +98,9 @@ const CSS =
   ".tss-card{position:absolute;inset:0;border-radius:30px;overflow:hidden;transform-origin:50% 0;will-change:transform;backface-visibility:hidden;background:#0c0c0e;color:#fff;" +
   "box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 0 0 1px rgba(0,0,0,.08),0 50px 90px -40px rgba(8,10,20,.55),0 18px 40px -20px rgba(8,10,20,.45)}" +
   // Immagini in bianco e nero di default; la card in cima (attiva) torna a colori.
-  ".tss-card>img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;display:block;transform:scale(1.06);filter:grayscale(1);transition:filter .6s ease}" +
-  ".tss-card[data-active]>img{filter:grayscale(0)}" +
+  ".tss-card picture{display:contents}" +
+  ".tss-card img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;display:block;transform:scale(1.06);filter:grayscale(1);transition:filter .6s ease}" +
+  ".tss-card[data-active] img{filter:grayscale(0)}" +
   ".tss-card::before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(6,7,12,.82) 0%,rgba(6,7,12,.55) 38%,rgba(6,7,12,0) 70%),linear-gradient(0deg,rgba(6,7,12,.6),rgba(6,7,12,0) 45%)}" +
   ".tss-shade{position:absolute;inset:0;z-index:4;background:#05060a;opacity:0;pointer-events:none}" +
   ".tss-body{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(22px,3.4vw,44px)}" +
@@ -154,6 +161,11 @@ export default function TiltStackScroll({
   const n = cards.length
   const RING_R = 46
   const RING_C = 2 * Math.PI * RING_R
+  // Caricamento progressivo: le immagini partono solo per le card raggiunte + 2 di anticipo
+  // (anche nell'HTML iniziale ci sono solo le prime), così la pagina non scarica tutto subito.
+  const AHEAD = 2
+  const [reach, setReach] = useState(AHEAD)
+  const reachRef = useRef(AHEAD)
 
   useEffect(() => {
     gsap.registerPlugin(ScrollTrigger)
@@ -178,6 +190,10 @@ export default function TiltStackScroll({
         if (count.current) count.current.textContent = pad2(idx + 1)
         // La card in cima (attiva) torna a colori, le altre restano in B/N.
         for (let i = 0; i < n; i++) els.current[i]?.toggleAttribute("data-active", i === idx)
+        if (idx + AHEAD > reachRef.current) {
+          reachRef.current = idx + AHEAD
+          setReach(reachRef.current)
+        }
       }
       const prog = n > 1 ? clamp(p / (n - 1), 0, 1) : 1
       if (rail.current) rail.current.style.transform = "scaleX(" + prog.toFixed(4) + ")"
@@ -263,7 +279,12 @@ export default function TiltStackScroll({
               aria-roledescription="slide"
               aria-label={pad2(i + 1) + " di " + pad2(n) + ": " + c.title}
             >
-              <img src={c.image} alt={c.alt ?? ""} draggable={false} loading={i < 2 ? "eager" : "lazy"} />
+              {i <= reach && (
+                <picture>
+                  {c.avifSrcSet && <source type="image/avif" srcSet={c.avifSrcSet} sizes={SIZES} />}
+                  <img src={c.image} srcSet={c.srcSet} sizes={c.srcSet ? SIZES : undefined} alt={c.alt ?? ""} draggable={false} decoding="async" loading={i < 2 ? "eager" : "lazy"} />
+                </picture>
+              )}
               <div className="tss-body">
                 <div className="tss-top">
                   <span className="tss-num">{pad2(i + 1)}</span>

@@ -4,6 +4,8 @@
 // è calcolata "ad anello", quindi il mazzo gira all'infinito.
 // Senza JS o con prefers-reduced-motion il mazzo diventa una semplice lista di carte affiancate (cambia il layout, non solo i tempi).
 // Foto e testi: le quattro fasi della home originale (src/data/site.ts -> metodo).
+// Su smartphone (sotto i 768 px) il mazzo lascia il posto a una fisarmonica: quattro righe compatte,
+// una sola aperta alla volta, così la home resta corta.
 import Img from "./Img.astro";
 import { metodo } from "../data/site";
 ---
@@ -37,7 +39,28 @@ import { metodo } from "../data/site";
     </div>
   </div>
 
-  <div>
+  <!-- smartphone: fisarmonica delle quattro fasi (la prima aperta) -->
+  <ol class="metodo-acc divide-y divide-line border-y border-line md:hidden" aria-label="Le quattro fasi del metodo">
+    {metodo.map((m, i) => (
+      <li>
+        <details name="metodo-fasi" open={i === 0}>
+          <summary class="flex cursor-pointer list-none items-center gap-4 py-4">
+            <span class="grid size-9 shrink-0 place-items-center rounded-full bg-accento font-mono text-sm font-semibold text-white" aria-hidden="true">{m.n}</span>
+            <span class="flex-1 font-heading text-[1.15rem] leading-tight text-ink">{m.title}</span>
+            <svg viewBox="0 0 24 24" class="acc-chev size-5 shrink-0 text-ink/60 transition-transform" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </summary>
+          <div class="pb-5">
+            <div class="relative aspect-[16/9] overflow-hidden rounded-xl bg-ink">
+              <Img id={m.img} sizes="92vw" class="gray-img size-full object-cover" />
+            </div>
+            <p class="mt-3 text-[0.95rem] leading-relaxed text-ink/75">{m.text}</p>
+          </div>
+        </details>
+      </li>
+    ))}
+  </ol>
+
+  <div class="max-md:hidden">
     <ol class="deck-stage" aria-roledescription="carosello" aria-label="Le quattro fasi del metodo">
       {metodo.map((m, i) => (
         <li id={`fase-${m.n}`} class="deck-card gray-hover" data-card={i} aria-roledescription="fase" aria-label={`Fase ${i + 1} di ${metodo.length}: ${m.title}`}>
@@ -87,6 +110,8 @@ import { metodo } from "../data/site";
     @apply grid size-11 place-items-center rounded-full border border-line bg-white text-ink transition-colors hover:border-ink hover:bg-ink hover:text-white;
   }
   .deck-tab[aria-current="true"] span:last-child { @apply text-ink; }
+  .metodo-acc summary::-webkit-details-marker { display: none; }
+  .metodo-acc details[open] .acc-chev { transform: rotate(180deg); }
   .deck-dot { opacity: 0.3; transition: opacity 0.4s, width 0.4s; }
   .deck-dot.is-on { opacity: 1; width: 1.75rem; }
 

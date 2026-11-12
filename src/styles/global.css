@@ -122,7 +122,7 @@
   }
   .eyebrow { @apply font-semibold text-ink; }
   .on-dark .eyebrow { @apply text-white/80; }
-  .on-dark .mono { @apply text-white/50; }
+  .on-dark .mono { @apply text-white/70; }
 
   /* ── Pulsanti: pieni, a pillola, con freccia che scorre ── */
   .btn {
@@ -242,6 +242,8 @@
   .has-nl-badge .callbar__btn--dark { border-color: rgb(255 255 255 / 0.6); }
   .has-nl-badge .callbar__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   @media (min-width: 768px) { .has-nl-badge .callbar { display: none; } }
+  /* il badge copre l'angolo in basso a destra: spazio extra sotto i link legali del footer */
+  .has-nl-badge .footer-bottom { padding-bottom: 5.5rem; }
 
   /* Raggi asimmetrici per le card del marquee (rompe la monotonia della griglia) */
   .card-a { border-radius: 0; border-top-left-radius: 5rem; }

@@ -2,7 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import PageHero from "../../components/PageHero.astro";
 import ProjectStack from "../../components/ui/project-stack";
-import { progetti, categorie, iniziative } from "../../data/progetti";
+import { progetti, categorie, iniziative, nomeConLuogo } from "../../data/progetti";
 import { media } from "../../lib/media";
 import { abs } from "../../lib/schema";
 import { getImage } from "astro:assets";
@@ -12,7 +12,7 @@ import logoEmblema from "../../assets/brand/logo-bn@2x.webp";
 const logoImg = await getImage({ src: logoEmblema, width: 128, format: "webp" });
 
 const crumbs = [{ name: "Progetti", path: "/progetti/" }];
-const list = { "@type": "ItemList", name: "Progetti dello studio Matteo Casari Architetto", itemListElement: progetti.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: abs(`/progetti/${p.slug}/`), name: `${p.name} – ${p.city}` })) };
+const list = { "@type": "ItemList", name: "Progetti dello studio Matteo Casari Architetto", itemListElement: progetti.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: abs(`/progetti/${p.slug}/`), name: nomeConLuogo(p) })) };
 const count = (c: string) => progetti.filter((p) => p.categoria === c).length;
 const foto = progetti.reduce((n, p) => n + p.gallery.length, 0);
 
@@ -24,8 +24,10 @@ const stackCards = [...progetti.filter((p) => p.home), ...progetti.filter((p) =>
   title: p.name,
   kicker: `${p.city}, ${p.year}`,
   description: p.intro,
-  image: media(p.cover).large ?? media(p.cover).src,
-  alt: `${p.name} — ${p.city}`,
+  image: media(p.cover).src,
+  srcSet: media(p.cover).srcset,
+  avifSrcSet: media(p.cover).avifSrcset,
+  alt: nomeConLuogo(p, " — "),
   tags: [p.categoria, p.tipologia].filter(Boolean) as string[],
   cta: "Scopri il progetto",
   href: `/progetti/${p.slug}/`,

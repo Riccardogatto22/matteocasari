@@ -57,9 +57,10 @@ const graph = {
     <script is:inline>document.documentElement.classList.add("js");setTimeout(function(){if(!window.__mcReveal)document.documentElement.classList.add("reveal-all")},3500)</script>
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
-    <link rel="alternate" hreflang="it-IT" href={canonical} />
-    <link rel="alternate" hreflang="x-default" href={canonical} />
+    {/* pagine noindex (404, grazie): niente canonical/hreflang, sarebbero in contraddizione */}
+    {!noindex && <link rel="canonical" href={canonical} />}
+    {!noindex && <link rel="alternate" hreflang="it-IT" href={canonical} />}
+    {!noindex && <link rel="alternate" hreflang="x-default" href={canonical} />}
     <meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"} />
     <meta name="author" content="Arch. Matteo Casari" />
     <meta name="theme-color" content="#000000" />

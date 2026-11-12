@@ -113,7 +113,7 @@ const videoSchema = intervista.map((x) => ({
                 <span class="absolute bottom-3 right-3 rounded-full bg-ink/75 px-2.5 py-1 font-mono text-[0.65rem] tracking-[0.1em] text-white" aria-hidden="true">{x.durata}</span>
               </button>
             </div>
-            <p class="mt-4 flex items-baseline gap-2 font-mono text-[0.7rem] font-semibold uppercase tracking-[0.14em]"><span class="text-accent-bright">{x.n}</span><span class="text-white/55">{x.tema}</span></p>
+            <p class="mt-4 flex items-baseline gap-2 font-mono text-[0.7rem] font-semibold uppercase tracking-[0.14em]"><span class="text-accent-bright">{x.n}</span><span class="text-white/70">{x.tema}</span></p>
             <h3 class="mt-1.5 text-[1.12rem] font-semibold leading-snug tracking-[-0.01em]">{x.titolo}</h3>
             <blockquote class="mt-2 text-[0.93rem] leading-relaxed text-white/70">“{x.citazione}”</blockquote>
           </li>
@@ -131,7 +131,7 @@ const videoSchema = intervista.map((x) => ({
               {x.a.map((t) => <p class="mt-3 text-[0.95rem] leading-relaxed text-white/75">{t}</p>)}
             </div>
           ))}
-          <p class="text-sm leading-relaxed text-white/50 lg:self-end">Intervista di circa dieci minuti a {programma}, su {emittente}. Domande del conduttore riassunte; risposte dell’Arch. Matteo Casari ripulite da intercalari e leggermente sintetizzate.</p>
+          <p class="text-sm leading-relaxed text-white/70 lg:self-end">Intervista di circa dieci minuti a {programma}, su {emittente}. Domande del conduttore riassunte; risposte dell’Arch. Matteo Casari ripulite da intercalari e leggermente sintetizzate.</p>
         </div>
       </details>
       <a href="/blog/june-18th-2025/" class="link-arrow mt-6 inline-flex">Leggi anche la versione scritta dell’intervista <span aria-hidden="true">→</span></a>

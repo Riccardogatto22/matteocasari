@@ -32,7 +32,7 @@ const serviziCarosello = [
   { img: "giardini/percorso", title: "Giardini e garden design", meta: "Dal concept alla direzione lavori" },
   { img: "valutazioni/edifici", title: "Valutazioni immobiliari", meta: "Stime di mercato e conformità" },
   { img: "eventi/piazza-concerto", title: "Pubblico spettacolo ed eventi", meta: "Piani di sicurezza per il pubblico" },
-].map((s) => ({ src: media(s.img).src, alt: `${s.title} — Arch. Matteo Casari`, title: s.title, meta: s.meta }));
+].map((s) => ({ src: media(s.img).src, srcSet: media(s.img).srcset, alt: `${s.title} — Arch. Matteo Casari`, title: s.title, meta: s.meta }));
 ---
 
 <Base
@@ -60,7 +60,7 @@ const serviziCarosello = [
     class="acc-wrap"
     style="--color-background:#ffffff;--color-foreground:#0a0a0a;--color-primary:#c21c41;--color-muted-foreground:#4b4b4b;--color-border:#e6e4e0"
   >
-    <ArcCardCarousel client:visible items={serviziCarosello} scrollPerCard={0.5} loop={false} ariaLabel="I servizi dello studio" />
+    <ArcCardCarousel client:visible={{ rootMargin: "900px" }} items={serviziCarosello} scrollPerCard={0.3} scrollPerCardMobile={0.2} loop={false} ariaLabel="I servizi dello studio" />
   </div>
   <div class="container-site py-12 md:py-16">
     <MoreButton href="/servizi/" count={servizi.length - 3} question="Acustica, Sisma Bonus, APE, sicurezza, giardini…" label="Vedi tutti i servizi" />

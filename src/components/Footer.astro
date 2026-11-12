@@ -10,7 +10,7 @@ const year = new Date().getFullYear();
 <footer id="site-footer" class="on-dark relative overflow-hidden bg-night text-white/80">
   {cta && (
   <section class="container-site relative pb-16 pt-20 md:pb-20 md:pt-28" aria-labelledby="footer-cta">
-    <p class="mono mb-6 text-white/50">Studio di architettura a Mirandola</p>
+    <p class="mono mb-6 text-white/70">Studio di architettura a Mirandola</p>
     <h2 id="footer-cta" class="text-display max-w-4xl text-white">Hai un progetto?<br /><span class="text-white/45">Parliamone.</span></h2>
     <p class="text-lead mt-7 max-w-2xl text-white/65">Per informazioni di carattere tecnico e commerciale scrivi o chiama: lo studio ti ricontatta al più presto, dal primo sopralluogo al collaudo.</p>
     <div class="mt-10 flex flex-wrap gap-4">
@@ -23,14 +23,14 @@ const year = new Date().getFullYear();
   <div class:list={["container-site relative grid gap-12 py-14 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.2fr]", cta && "border-t border-white/10"]}>
     <div>
       <a href="/" class="text-[1rem] text-white" aria-label="Matteo Casari Architetto, home"><Logo /></a>
-      <p class="mt-6 max-w-sm text-sm leading-relaxed text-white/55">
+      <p class="mt-6 max-w-sm text-sm leading-relaxed text-white/70">
         Studio di architettura dell'Arch. Matteo Casari a Mirandola: progettazione e direzione lavori, interni, acustica, energia, sicurezza nei cantieri, valutazioni immobiliari e sistemi costruttivi nella bassa modenese.
       </p>
       <a href={site.facebook} rel="noopener" target="_blank" class="link-arrow mt-6 inline-flex">Facebook <span aria-hidden="true">↗</span></a>
     </div>
 
     <nav aria-labelledby="f-servizi">
-      <h3 id="f-servizi" class="mono mb-5 text-white/50">Servizi</h3>
+      <h3 id="f-servizi" class="mono mb-5 text-white/70">Servizi</h3>
       <ul class="space-y-2.5 text-sm">
         {servizi.slice(0, 6).map((s) => <li><a href={`/${s.slug}/`} class="text-white/75 hover:text-white">{s.nav}</a></li>)}
         <li><a href="/servizi/" class="text-accent-bright hover:text-white">Tutti i servizi →</a></li>
@@ -38,7 +38,7 @@ const year = new Date().getFullYear();
     </nav>
 
     <nav aria-labelledby="f-studio">
-      <h3 id="f-studio" class="mono mb-5 text-white/50">Studio</h3>
+      <h3 id="f-studio" class="mono mb-5 text-white/70">Studio</h3>
       <ul class="space-y-2.5 text-sm">
         <li><a href="/chi-sono/" class="text-white/75 hover:text-white">Chi sono</a></li>
         <li><a href="/sistemi-costruttivi/" class="text-white/75 hover:text-white">Sistemi costruttivi</a></li>
@@ -52,12 +52,12 @@ const year = new Date().getFullYear();
     </nav>
 
     <div>
-      <h3 class="mono mb-5 text-white/50">Dove siamo</h3>
+      <h3 class="mono mb-5 text-white/70">Dove siamo</h3>
       <address class="space-y-4 text-sm not-italic">
-        <p><a href={`mailto:${site.email}`} class="break-all text-[1.05rem] font-semibold text-white transition-colors hover:text-accent-bright">{site.email}</a></p>
+        <p><a href={`mailto:${site.email}`} class="text-[1.05rem] font-semibold text-white transition-colors hover:text-accent-bright"><span class="whitespace-nowrap">{site.email.split("@")[0]}@</span><wbr /><span class="whitespace-nowrap">{site.email.split("@")[1]}</span></a></p>
         <p><a href={`tel:${site.phone.tel}`} class="text-white/80 hover:text-white">{site.phone.label}</a></p>
         <p>
-          <span class="mono mb-1 block text-[0.65rem] text-white/40">Studio</span>
+          <span class="mono mb-1 block text-[0.65rem] text-white/60">Studio</span>
           {site.address.street}<br />{site.address.postalCode} {site.address.city} ({site.address.province})
         </p>
         <p><a href={mapsUrl} rel="noopener" target="_blank" class="link-arrow">Indicazioni stradali <span aria-hidden="true">↗</span></a></p>
@@ -65,7 +65,7 @@ const year = new Date().getFullYear();
     </div>
   </div>
 
-  <div class="container-site relative flex flex-col gap-3 border-t border-white/10 py-7 text-xs text-white/45 md:flex-row md:items-center md:justify-between">
+  <div class="footer-bottom container-site relative flex flex-col gap-3 border-t border-white/10 py-7 text-xs text-white/65 md:flex-row md:items-center md:justify-between">
     <p>© {year} Arch. Matteo Casari, {site.address.street}, {site.address.postalCode} {site.address.city} ({site.address.province}) · P. IVA {site.piva}</p>
     <ul class="flex flex-wrap gap-x-6 gap-y-2">
       <li><a href="/privacy-policy/" class="hover:text-white">Privacy policy</a></li>

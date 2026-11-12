@@ -1740,6 +1740,32 @@
   "color": "rgb(120,104,88)",
   "avif": true
  },
+ "progetti/cippo-tre-martiri/fine-lavori": {
+  "w": 739,
+  "h": 1600,
+  "widths": [
+   480,
+   739
+  ],
+  "alt": "Il Cippo Tre Martiri a fine lavori, ancora recintato dal cantiere della ditta esecutrice RE.CO. srl",
+  "src": "cippo-tre-martiri-fine-lavori-reco.webp",
+  "lqip": "data:image/webp;base64,UklGRpQBAABXRUJQVlA4IIgBAACwCACdASoYADQAPulYqU2pJKQiMBv8ASAdCWgAt7213GnplWnhFqPfD2UEf9exwpZKriLuVAPU50xe5E182tFz953XoaYdi+0MvzjVxAAA/hktV/uM7xRIHIDa8k55VG7OngqsAAeMZ2uaIMeQETh0yHfFna7JlVfpLX/Wjxdm1r4XXzOnGXV255nTTzZMSVG++LPd4/WLGkOCwtXdvT5Y4+Qpd7CSe2C34yk8OImCehTY6BNm4V3dcsj1myltoWUfglzd7w6rkbwfcvJb/zEreY3pbgl1/XEU1YQvDJdd+uJpZUqwWP5Ox96GLZB3dBSMbs0m/nX3A5prbOkDE69+6JbxFMVn5yG9DRL+aUXXoNFRK6/GFha+yhMDG9DeneAbh7UhCDJpRYHYAyJO8hfGpo2ijgD2X0sh5KE42jVBKUXs9kOGw5kWScWO+jwaY7edp8fvpq614AApOhPO8XnZ/xPAHSXe7CeI6orgXazZOgcB+ks66nFWYBEIeJ0JS19WIraYUKAAAA==",
+  "color": "rgb(120,104,104)",
+  "avif": true
+ },
+ "progetti/cippo-tre-martiri/piazza": {
+  "w": 739,
+  "h": 1600,
+  "widths": [
+   480,
+   739
+  ],
+  "alt": "Il Cippo Tre Martiri restaurato sotto l’ippocastano della piazza di Cavezzo, con i cippi perimetrali rossi disposti ad arco",
+  "src": "cippo-tre-martiri-piazza.webp",
+  "lqip": "data:image/webp;base64,UklGRnoBAABXRUJQVlA4IG4BAAAQCQCdASoYADQAPu1kqk4ppaQiLBqsyTAdiWYAwvwMSf8cDiIa8olQJ5tBxD0JDyVaPkjwCOl7ZXc17xZVRvEva9T5eBV5XyZGP8Yq6QG380AA/t8UKPxcG/GXpdI7/1HXmRRAGUWS728lOaE19h2yAZENuVVMW3bjalDmBYS8PKttERRHr2Q8UJfegAimdgPHTPW28EB5pYJh8bFX0qyElJmv74/KotbUxdb6M7hmJi3lVdA1UG2ehFmPZ+wSvq8JwEaNEZHlV3mWLKq68erhzvIJESZEIiEdW9l9M8aLSQi7i+P/YSgE+RTJpkLxbRnBZAOd77zBulHBq3QVqzjG7g8hSnsEqaIOCBwvexjd2h+mIC5q6glEHz2I80NizeYGceT3MTrE1gRWRWxo/Zwl8Ctp9EusL1fJMz0wjlDja8qnY/fFF8xlABczTHgkzUpDhpRuw3GH80foSLP/zzK9CLIDuVbSZsbyFoUzQAA=",
+  "color": "rgb(120,104,104)",
+  "avif": true
+ },
  "progetti/cippo-tre-martiri/prima-dopo": {
   "w": 754,
   "h": 888,
@@ -1751,6 +1777,21 @@
   "src": "immagine-2026-04-23-182120_orig.jpg",
   "lqip": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAAAQBgCdASoYABwAPu1gpk6ppSMiMBgMATAdiWMAvVncC4cjgjXlgpss2ynVnKfMbXFgrpGYEqZqZWAA/teaEoSRc4f1v+rpJCyLv3p/UJQIy2STtEBIw6LtMgJWNfCq9c2dqbQFIEny+BRooLfWHQZRQ3oujeTHgFpYuDAGo5rNysCU9N52bdM10261Sf41X6fresBrZwW2CI29IayW460d+1kTxa8u4HCNrrsz//P4fSg2+i+p0b+S8ZMesF/wtEnvKGxuTZWKAA7czhmWd352BgRl7PViN4xgB0bl42DuanbR/3ROqYuweaHPLETYg+Vi6AAA",
   "color": "rgb(248,248,248)",
+  "avif": true
+ },
+ "progetti/cippo-tre-martiri/restaurato": {
+  "w": 1600,
+  "h": 739,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Il Cippo Tre Martiri a Cavezzo dopo il restauro: i tre cippi commemorativi rossi con i ritratti dei martiri e i cippi perimetrali rossi in piazza",
+  "src": "cippo-tre-martiri-restaurato.webp",
+  "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAACwAwCdASoYAAsAPu1iqU2ppaQiMAgBMB2JaAAATJKVcwx275d/fAD9j/3v1VqbNK6hVnldUECSRPS+qahk0wgg3XyOs9+VNyFG0CC5V3+j8hcAU0sVbvc/G8LsU/Jso7EhLHf+ohthw19kDvs0rBGbOS6xcXu13mZh5zdAzuODvockvxwgup4YYAAAAA==",
+  "color": "rgb(136,120,120)",
   "avif": true
  },
  "progetti/concorso-calderara/render-01": {

@@ -70,7 +70,7 @@ const isServizi = servizi.some((s) => path.startsWith(`/${s.slug}/`)) || path ==
       <a href={`tel:${site.phone.tel}`} class="block text-base text-white hover:text-accent-bright">{site.phone.label}</a>
       <a href={`mailto:${site.email}`} class="mt-1 block break-all text-white/80 hover:text-accent-bright">{site.email}</a>
       <p class="mt-3 not-italic">{site.address.street}, {site.address.postalCode} {site.address.city} ({site.address.province})</p>
-      <div class="mt-4 flex flex-wrap justify-end gap-x-5 gap-y-1.5 text-xs text-white/55">
+      <div class="mt-4 flex flex-wrap justify-end gap-x-5 gap-y-1.5 text-xs text-white/70">
         <a href={site.facebook} rel="noopener" target="_blank" class="hover:text-white">Facebook ↗</a>
         <a href={mapsUrl} rel="noopener" target="_blank" class="hover:text-white">Mappa ↗</a>
         <a href="/privacy-policy/" class="hover:text-white">Privacy</a>

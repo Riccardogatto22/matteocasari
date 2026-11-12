@@ -16,7 +16,7 @@ const nativeDark = (b: Block) => b.type === "phases" || b.type === "band" || b.t
 const tone = (d: boolean) => ({
   section: d ? "on-dark bg-ink text-white" : "bg-white text-ink",
   muted: d ? "text-white/75" : "text-ink/75",
-  soft: d ? "text-white/55" : "text-stone",
+  soft: d ? "text-white/70" : "text-stone",
   strong: d ? "[&_strong]:text-white" : "[&_strong]:text-ink",
   num: d ? "text-accent-bright" : "text-accento-deep",
   lines: d ? "divide-white/15 border-white/15" : "divide-line border-line",
@@ -122,7 +122,7 @@ const tone = (d: boolean) => ({
               )}
               <p class:list={["font-heading text-2xl", t.num]}>{num(k)}</p>
               <h3 class="mt-1 text-h3">{it.title}</h3>
-              {it.tag && <p class:list={["mt-1 text-xs uppercase tracking-[0.14em]", d ? "text-white/50" : "text-stone"]}>{it.tag}</p>}
+              {it.tag && <p class:list={["mt-1 text-xs uppercase tracking-[0.14em]", d ? "text-white/70" : "text-stone"]}>{it.tag}</p>}
               <p class:list={["mt-3 text-[0.97rem] leading-relaxed", t.muted, t.strong]} set:html={md(it.text)} />
             </li>
           ))}

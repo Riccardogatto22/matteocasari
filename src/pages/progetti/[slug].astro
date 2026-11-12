@@ -4,7 +4,7 @@ import PageHero from "../../components/PageHero.astro";
 import Galleria from "../../components/Galleria.astro";
 import Video from "../../components/Video.astro";
 import ProjectCard from "../../components/ProjectCard.astro";
-import { progetti, type Progetto } from "../../data/progetti";
+import { progetti, titoloConLuogo, nomeConLuogo, nelLuogo, type Progetto } from "../../data/progetti";
 import { servizio } from "../../data/servizi";
 import { md, plain } from "../../lib/md";
 import { abs, imageObject, PERSON, videoObject } from "../../lib/schema";
@@ -24,7 +24,7 @@ const year = p.year.match(/\d{4}/)?.[0];
 const work = {
   "@type": "CreativeWork",
   "@id": `${abs(path)}#progetto`,
-  name: `${p.name} – ${p.city}`,
+  name: nomeConLuogo(p),
   description: plain(p.intro),
   url: abs(path),
   ...(year ? { dateCreated: year } : {}),
@@ -41,11 +41,11 @@ const stessi = progetti.filter((x) => x.slug !== p.slug && x.categoria === p.cat
 const altri = [...stessi, ...progetti.filter((x) => x.slug !== p.slug && x.categoria !== p.categoria)].slice(0, 3);
 const dati = [["Luogo", `${p.city} (${p.province})`], ["Anno", p.year], ["Intervento", p.tipologia], ...(p.committente ? [["Committente", p.committente]] : []), ["Categoria", p.categoria]].filter(([, v]) => v && v !== "—");
 // title SEO entro ~65 caratteri: città solo se non già nel nome, firma abbreviata se serve
-const base = p.name.toLowerCase().includes(p.city.toLowerCase()) ? p.name : `${p.name}, ${p.city}`;
+const base = nomeConLuogo(p, ", ");
 const seoTitle = [`${base} | Arch. Matteo Casari`, `${base} | Arch. Casari`, `${p.name} | Arch. Casari`].find((t) => t.length <= 65) ?? p.name;
 ---
 
-<Base footerCta={false} title={seoTitle} description={`${plain(p.intro)} ${p.tipologia} a ${p.city} (${p.province}).`} image={p.cover} overlay crumbs={crumbs} pageType="ItemPage" schema={[work]}>
+<Base footerCta={false} title={seoTitle} description={`${plain(p.intro)} ${p.tipologia} ${nelLuogo(p.city)} (${p.province}).`} image={p.cover} overlay crumbs={crumbs} pageType="ItemPage" schema={[work]}>
   <PageHero image={p.cover} split={!fullHero} contain={false} eyebrow={`${p.categoria}, ${p.city} (${p.province})${p.year !== "—" ? `, ${p.year}` : ""}`} title={p.name} text={p.intro} crumbs={crumbs} />
 
   <section class="container-site py-10 md:py-14">
@@ -61,7 +61,7 @@ const seoTitle = [`${base} | Arch. Matteo Casari`, `${base} | Arch. Casari`, `${
         <a href="/contatti/#richiesta" class="btn btn-primary mt-7 w-full">Parliamo del tuo progetto</a>
       </aside>
       <div class="reveal">
-        <h2 class="text-h2">{p.name} a {p.city}</h2>
+        <h2 class="text-h2">{titoloConLuogo(p)}</h2>
         <div class="prose-mc mt-6">
           {p.paras.map((x) => <p set:html={md(x)} />)}
           {p.list?.map((l) => <>{l.title && <h3>{l.title}</h3>}<ul>{l.items.map((it) => <li set:html={md(it)} />)}</ul></>)}

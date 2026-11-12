@@ -2,14 +2,14 @@
 import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
 import { servizi } from "../data/servizi";
-import { progetti } from "../data/progetti";
+import { progetti, nomeConLuogo } from "../data/progetti";
 import { guide } from "../data/guide";
 const posts = (await getCollection("blog")).sort((a, b) => +b.data.date - +a.data.date);
 const crumbs = [{ name: "Mappa del sito", path: "/mappa-del-sito/" }];
 const groups = [
   { t: "Studio", l: [["Home", "/"], ["Chi sono", "/chi-sono/"], ["Sistemi costruttivi", "/sistemi-costruttivi/"], ["Link e collaborazioni", "/link-e-collaborazioni/"], ["Contatti e dove siamo", "/contatti/"]] },
   { t: "Servizi", l: [["Tutti i servizi", "/servizi/"], ...servizi.map((s) => [s.name, `/${s.slug}/`])] },
-  { t: "Progetti", l: [["Tutti i progetti", "/progetti/"], ...progetti.map((p) => [`${p.name} – ${p.city}`, `/progetti/${p.slug}/`])] },
+  { t: "Progetti", l: [["Tutti i progetti", "/progetti/"], ...progetti.map((p) => [nomeConLuogo(p), `/progetti/${p.slug}/`])] },
   { t: "Guide", l: [["Tutte le guide", "/guide/"], ["Domande frequenti", "/domande-frequenti/"], ...guide.map((g) => [g.domanda, `/guide/${g.slug}/`])] },
   { t: "Blog", l:[["Tutti gli articoli", "/blog/"], ...posts.map((p) => [p.data.title, `/blog/${p.id}/`])] },
   { t: "Informazioni legali", l: [["Privacy policy", "/privacy-policy/"], ["Cookie policy", "/cookie-policy/"]] },

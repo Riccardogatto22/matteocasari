@@ -7,6 +7,22 @@ export const categorie: Categoria[] = ["Restauro e opere pubbliche", "Architettu
 // pallino neutro delle etichette/filtri (stile editoriale sobrio): un unico accento rosso del marchio
 export const coloreCategoria = (_c: Categoria) => "bg-accento";
 
+// Luogo nei titoli: "a Medolla", "ad Ancona", "nella bassa modenese". Il comune si aggiunge
+// solo se non compare già nel nome del progetto (es. "Studio per uffici a Medolla" resta così).
+const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+const nomeHaLuogo = (p: { name: string; city: string }) => norm(p.name).includes(norm(p.city));
+export const nelLuogo = (city: string) =>
+  /^bassa\b/i.test(city) ? `nella ${city.toLowerCase()}` : `${/^a/i.test(city) ? "ad" : "a"} ${city}`;
+// "Canaletto di Finale Emilia" per un progetto che si chiama già "Canaletto": basta il comune.
+const luogo = (p: { name: string; city: string }) => {
+  const [loc, ...resto] = p.city.split(" di ");
+  return resto.length && norm(p.name).includes(norm(loc)) ? resto.join(" di ") : p.city;
+};
+/** "Nome del progetto a Comune", senza ripetere il comune se è già nel nome. */
+export const titoloConLuogo = (p: { name: string; city: string }) => (nomeHaLuogo(p) ? p.name : `${p.name} ${nelLuogo(luogo(p))}`);
+/** "Nome del progetto – Comune" per elenchi e schema, senza ripetere il comune. */
+export const nomeConLuogo = (p: { name: string; city: string }, sep = " – ") => (nomeHaLuogo(p) ? p.name : `${p.name}${sep}${luogo(p)}`);
+
 export type Progetto = {
   slug: string;
   name: string;
@@ -42,7 +58,7 @@ export const progetti: Progetto[] = [
     categoria: "Restauro e opere pubbliche",
     tipologia: "Manutenzione ordinaria e risanamento conservativo",
     committente: "Comune di Cavezzo",
-    cover: "progetti/cippo-tre-martiri/prima-dopo",
+    cover: "progetti/cippo-tre-martiri/restaurato",
     intro: "Un impegno per la memoria collettiva: il complesso monumentale restituito alla comunità per le celebrazioni del 25 aprile 2026.",
     paras: [
       "In occasione delle celebrazioni per il **25 aprile 2026**, il Comune di Cavezzo ha portato a termine un importante intervento di **manutenzione ordinaria e risanamento conservativo** del complesso monumentale “Cippo Tre Martiri”, nell’omonima piazza.",
@@ -51,7 +67,7 @@ export const progetti: Progetto[] = [
       "Concluso il **24 aprile 2026**, il restauro ha protetto il monumento dagli agenti atmosferici e ripristinato il decoro di un simbolo fondamentale della nostra storia.",
     ],
     list: [{ title: "Le due tonalità", items: ["Rosso Rubino (RAL 3003) per i cippi perimetrali", "Rosso Fuoco (RAL 3000) per i cippi commemorativi"] }],
-    gallery: ["progetti/cippo-tre-martiri/prima-dopo"],
+    gallery: ["progetti/cippo-tre-martiri/restaurato", "progetti/cippo-tre-martiri/piazza", "progetti/cippo-tre-martiri/fine-lavori", "progetti/cippo-tre-martiri/prima-dopo"],
     servizi: ["progettazione-direzione-lavori-e-collaudo"],
     home: true,
   },

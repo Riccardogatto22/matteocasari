@@ -24,6 +24,8 @@ if (typeof window !== "undefined") gsap.registerPlugin(ScrollTrigger)
 
 export type ArcCardItem = {
   src: string
+  /** srcset opzionale: la card è piccola, quindi il browser sceglie un file leggero. */
+  srcSet?: string
   alt?: string
   /** Mostrato accanto alla card distesa. Senza titoli la didascalia è omessa. */
   title?: string
@@ -37,6 +39,8 @@ export type ArcCardCarouselProps = {
   height?: string
   /** Scroll per card, come frazione dell'altezza del palco. */
   scrollPerCard?: number
+  /** Come sopra, sugli schermi sotto i 768 px (pagina più corta su smartphone). */
+  scrollPerCardMobile?: number
   /** Gradi della ruota fra card vicine. */
   step?: number
   /** Raggio degli angoli della card in px. */
@@ -105,7 +109,10 @@ export function scrollFor(i: number, steps: number, start: number, end: number):
 // #endregion
 
 const CSS =
-  ".acc-track{position:relative;background:var(--color-background)}" +
+  // Lunghezza della sezione: scroll per card diverso fra desktop e smartphone, deciso dal CSS
+  // così è già giusto prima che il componente si idrati (ScrollTrigger misura la sezione già finale).
+  ".acc-track{position:relative;background:var(--color-background);--acc-spc:var(--acc-spc-d)}" +
+  "@media (max-width:767.98px){.acc-track{--acc-spc:var(--acc-spc-m)}}" +
   ".acc-stage{position:sticky;top:0;overflow:hidden}" +
   ".acc-card{position:absolute;left:0;top:0;width:0;height:0;overflow:hidden;will-change:transform;cursor:pointer;" +
   "box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 34px -10px rgba(0,0,0,.38);background:var(--color-border)}" +
@@ -125,6 +132,7 @@ export default function ArcCardCarousel({
   items,
   height = "100svh",
   scrollPerCard = 0.6,
+  scrollPerCardMobile,
   step = 14,
   radius = 10,
   caption = true,
@@ -281,7 +289,13 @@ export default function ArcCardCarousel({
     <div
       ref={trackRef}
       className={"acc-track " + className}
-      style={{ height: "calc(" + height + " * " + (1 + steps * scrollPerCard) + ")" }}
+      style={
+        {
+          height: "calc(" + height + " * (1 + " + steps + " * var(--acc-spc)))",
+          "--acc-spc-d": scrollPerCard,
+          "--acc-spc-m": scrollPerCardMobile ?? scrollPerCard,
+        } as React.CSSProperties
+      }
       role="region"
       aria-roledescription="carousel"
       aria-label={ariaLabel}
@@ -308,7 +322,15 @@ export default function ArcCardCarousel({
               }
             }}
           >
-            <img src={it.src} alt={it.alt ?? ""} draggable={false} decoding="async" loading="lazy" />
+            <img
+              src={it.src}
+              srcSet={it.srcSet}
+              sizes={it.srcSet ? "(max-width: 767px) 64vw, 32vh" : undefined}
+              alt={it.alt ?? ""}
+              draggable={false}
+              decoding="async"
+              loading={i < 3 || i >= n - 1 ? "eager" : "lazy"}
+            />
           </div>
         ))}
         {showCaption && current && (

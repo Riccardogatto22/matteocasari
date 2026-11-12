@@ -3,7 +3,7 @@ import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
 import { site, qualifiche } from "../data/site";
 import { servizi } from "../data/servizi";
-import { progetti } from "../data/progetti";
+import { progetti, nomeConLuogo } from "../data/progetti";
 import { guide } from "../data/guide";
 import { plain } from "../lib/md";
 
@@ -32,7 +32,7 @@ ${servizi.map((s) => `- [${s.name}](${u(`/${s.slug}/`)}): ${s.short}`).join("\n"
 - [Sistemi costruttivi: Light Steel Frame e Isotex](${u("/sistemi-costruttivi/")}): definizione, prestazioni, fasi di cantiere e confronto con muratura e cemento armato
 
 ## Progetti
-${progetti.map((p) => `- [${p.name} – ${p.city} (${p.province})](${u(`/progetti/${p.slug}/`)}): ${p.categoria}, ${p.tipologia}${p.year !== "—" ? `, ${p.year}` : ""}. ${plain(p.intro)}`).join("\n")}
+${progetti.map((p) => `- [${nomeConLuogo(p)} (${p.province})](${u(`/progetti/${p.slug}/`)}): ${p.categoria}, ${p.tipologia}${p.year !== "—" ? `, ${p.year}` : ""}. ${plain(p.intro)}`).join("\n")}
 
 ## Studio
 - [Chi sono](${u("/chi-sono/")}): biografia, formazione (da geometra ad architetto), qualifiche, incarichi, intervista video a "Story Time" (Radio Canale Italia, 2025) con trascrizione, e FAQ
