@@ -7808,6 +7808,216 @@
   "color": "rgb(120,152,88)",
   "avif": true
  },
+ "progetti/villa-nonantola/render-01": {
+  "w": 1408,
+  "h": 768,
+  "widths": [
+   480,
+   800,
+   1200,
+   1408
+  ],
+  "alt": "Render della villa a Nonantola: la zona giorno aperta sulla cucina, con divano e grandi vetrate sul giardino.",
+  "src": "villa-nonantola-render-01.jpg",
+  "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABwBACdASoYAA0APu1iqU2ppaOiMAgBMB2JQBOmUABd+lMiJhFuji3bPw4tAAD+mE8e8QNY/QMOpqXyIU+TaqAEo3BGSQSG3/8A2VEh8PJgXgHlyMmFMnR9RhLdNomrEDw/ZoZBH3NFJCisVsSw4bVu5anvlnq33SC/B/+mKSNHtfmHG/6/sTHJURNwhranc73oAVBjuiiAAA==",
+  "color": "rgb(248,248,248)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/render-02": {
+  "w": 1408,
+  "h": 768,
+  "widths": [
+   480,
+   800,
+   1200,
+   1408
+  ],
+  "alt": "Render della villa a Nonantola: la zona giorno a doppia altezza con scala e tavolo da pranzo.",
+  "src": "villa-nonantola-render-02.jpg",
+  "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBACdASoYAA0APu1iqU2ppaOiMAgBMB2JQBOmUABfhCsVoykM6pPKyqwA/gcaCv9dx9U5G3iyNOOiB1ilXbCew+1LsJUybUCj3V9DmaNkr/wrtWu3m4nuCbET1vQQsooaF5h8VaKpBMP0t58VRzHbyN23/oGHlgcLklhWvCzERJTtiGlDzy0zb0IDQAAA",
+  "color": "rgb(200,184,168)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/render-03": {
+  "w": 1408,
+  "h": 768,
+  "widths": [
+   480,
+   800,
+   1200,
+   1408
+  ],
+  "alt": "Render della villa a Nonantola: il soggiorno a doppia altezza con divano e soppalco.",
+  "src": "villa-nonantola-render-03.jpg",
+  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABwBACdASoYAA0APu1iqU2ppaQiMAgBMB2JQBOgO4Fwntuf35d5mkt86CGmAAD89wQBxy77z9/FK1YBNEqs+416zsUaOi2IH5RC6+1qBQ2RSNYInM3jD/N8TP55mL2jufT+lVPw9ym6EIOpGhIqh8T0tDGuCT/XB6eh2jjQEsUPtJfGjKdQEEz60C0Rfx4AAAA=",
+  "color": "rgb(168,152,136)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/render-04": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Render della villa a Nonantola: soggiorno e pranzo sotto il soppalco con parapetto vetrato.",
+  "src": "villa-nonantola-render-04.jpg",
+  "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoYAA0APu1iqk4ppaQiMAgBMB2JYwCw7BZnoq7hzjYw+M4AAPnp7xZ0gUZvoi5Tzm0ItXbbmiTneNL9YSPOlYHRFCDcenraMo35R8/X5NoHXKOcClZvEcMwAAA=",
+  "color": "rgb(168,152,136)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/render-05": {
+  "w": 1408,
+  "h": 768,
+  "widths": [
+   480,
+   800,
+   1200,
+   1408
+  ],
+  "alt": "Render della villa a Nonantola: soggiorno con divano verde, isola di cucina e zona TV.",
+  "src": "villa-nonantola-render-05.jpg",
+  "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBACdASoYAA0APu1iqU2ppaOiMAgBMB2JQBOmUAS24y6eNeRvvX7z3gAA+MxMLCm2YoWroIXUiOSDO2/flkb4+eSm8M5rzs/cXQ+qtNTkuOyVXR8DuKvo1e5EPi+eccGxE17Dmw/eeH3daaZdA/nC8z6WRH2mRf/aBzz+moYK3vbWshoAqMEmNNXtAAAA",
+  "color": "rgb(184,168,152)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/render-06": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Render della villa a Nonantola: cucina con isola e camino nel soggiorno.",
+  "src": "villa-nonantola-render-06.jpg",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JYgCdMoADECxtmEhQx09EG00AAP7Ff5/tlk4vuNBpmXjdCfGVWxkuoRQ1nGzGTlA67d/6n/yswRD+/RFqGAmC8VfpdOy1eQbN6aVW3Kn7+NEhOC3G/iVRlqJR9PVTSLHUoAAA",
+  "color": "rgb(216,200,184)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/render-07": {
+  "w": 1408,
+  "h": 768,
+  "widths": [
+   480,
+   800,
+   1200,
+   1408
+  ],
+  "alt": "Render della villa a Nonantola: cucina con isola, tavolo da pranzo e scala.",
+  "src": "villa-nonantola-render-07.jpg",
+  "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JQBOgZYA53UHLMsEtNgjqwAD8jZvBFWuFCCJ6bwtnSm4IAT9TiTzWuB5PgI4MxiBZvrJeHLKlfID5aRYrk/VyGdezt5q/dm6mHu4VXbqAj0KWhhmFko0u35QslSG998OPB/dVKVCL+76cagAAAA==",
+  "color": "rgb(168,152,136)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/render-08": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Render della villa a Nonantola: cucina con isola e zona pranzo, con piante e grandi vetrate.",
+  "src": "villa-nonantola-render-08.jpg",
+  "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABQBACdASoYAA0APu1iqk4ppaQiMAgBMB2JZACdMoRwAChtb/kh1Qu97IBAAP6OBE8DDrqsvl9wIz8BohSU0JK41M3tSI4MT+j2F9m+J3pFbfZSgYopidq8j1AwcwtUiHr54DomrfT9tGKQHTFqmIafEDkJfW9BvchK/iMVc0fq3c66f1AsgAAA",
+  "color": "rgb(168,152,120)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/render-09": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Render della villa a Nonantola: zona pranzo e cucina con scala in legno.",
+  "src": "villa-nonantola-render-09.jpg",
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoYAA0APu1iqk2ppaQiMAgBMB2JaACdMoRwACZWD/srn4U0sbQA/uC6h81XDKyLsS0I9kRFDLGHxB7prP5EPLi486CahPf+6MyAw2Bt2865y0/myD002udcu1Kp2d8UeGu00oD7xy1QeSRfFeoyXTIITb53h1ZqAYAAAA==",
+  "color": "rgb(200,200,184)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/render-10": {
+  "w": 1408,
+  "h": 768,
+  "widths": [
+   480,
+   800,
+   1200,
+   1408
+  ],
+  "alt": "Render della villa a Nonantola: camera matrimoniale con testiera verde, panca ai piedi del letto e comodini in legno.",
+  "src": "villa-nonantola-render-10.jpg",
+  "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBACdASoYAA0APu1iqk2ppaQiMAgBMB2JQBOmUABYHK+N5y9cIKLZfkAA/U+d2zTAkc5ek9DZ+gGiErtM77GhsuHSmc+j/VTaRJD7ZBA4tEaP6Kj2Jae0iJFSYcUDcMqV0wx3302jEqyQGTTfQkzT9PAqU5YWiyZfOi3spYLwHjQPJOAAAA==",
+  "color": "rgb(184,168,152)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/render-11": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Render della villa a Nonantola: camera matrimoniale con testiera verde e finestra centrale.",
+  "src": "villa-nonantola-render-11.jpg",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoYAA0APu1iqU2ppaQiMAgBMB2JQBOmUABbe41BcQQliU4e8AD+mIPU7neQBmT+ISuQs8Sgm5hYM7DokjJ2lOOgoentWN8gaINvLnz2ydp+RjP0rQhCcauEhpgccbGqImq29GWJ0zO3N6dMeLqT/a/U9tYIUQAA",
+  "color": "rgb(200,184,168)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/render-12": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Render della villa a Nonantola: camera da letto con testiera verde e finestra sul giardino.",
+  "src": "villa-nonantola-render-12.jpg",
+  "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwAwCdASoYAA0APu1iqU2ppaQiMAgBMB2JQBYdgw9QiBYcFtQ1aIyQAP6Qqf2UtmICkbRM//202so1yE5nc4GWh0b85Lnvaz5rY0HAihzpJPGzTmMiuj7vvizr6Rq4n0uu94+WEqkm/AnoE3DyaAAA",
+  "color": "rgb(184,168,152)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/render-13": {
+  "w": 1408,
+  "h": 768,
+  "widths": [
+   480,
+   800,
+   1200,
+   1408
+  ],
+  "alt": "Render della villa a Nonantola: camera nel sottotetto con armadiatura a tutta parete.",
+  "src": "villa-nonantola-render-13.jpg",
+  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAwCdASoYAA0APu1iqU2ppaQiMAgBMB2JYwAAYfYSoVw/sDIi1dxAAPKCEyTkDtnaCopuKWX5PK7yAInjpfM+/zGVADhpiEk8URvb9p3+SXsEplhaLYb/XSTEcDhI1gQyT355j/S6G2th2KVN8yNpOhTPYToOAAA=",
+  "color": "rgb(136,120,104)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/render-14": {
+  "w": 1408,
+  "h": 768,
+  "widths": [
+   480,
+   800,
+   1200,
+   1408
+  ],
+  "alt": "Render della villa a Nonantola: camera da letto con parete lilla e testiera verde.",
+  "src": "villa-nonantola-render-14.jpg",
+  "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADQAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JZQDCgBXn95gTapFoeRAA/iMHFv2YYL59kIIS/FYRH1bQFIhP8DerjJPxfzOEH9lzxOYcUPpVauI4u/lG7Hd6hR6KrbM2EZy2TKcdD7UjNO0hOtNGkZHuGr+rCXt9P0AAAA==",
+  "color": "rgb(200,200,200)",
+  "avif": true
+ },
  "progetti/villetta-classe-a-medolla/render-01": {
   "w": 1100,
   "h": 733,

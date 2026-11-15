@@ -467,6 +467,25 @@ export const progetti: Progetto[] = [
     servizi: ["architettura-dinterni", "rendering-architettonici-esterni-ed-interni"],
   },
   {
+    // Render interni forniti dallo studio (14 immagini, novembre 2026). Testo volutamente descrittivo
+    // di ciò che mostrano i render: anno, committente, superfici e materiali da chiedere a Matteo.
+    slug: "villa-nonantola",
+    name: "Villa a Nonantola",
+    city: "Nonantola",
+    province: "MO",
+    year: "—",
+    categoria: "Studi e render",
+    tipologia: "Villa unifamiliare, render di interni",
+    cover: "progetti/villa-nonantola/render-01",
+    intro: "Render degli interni di una villa unifamiliare: zona giorno a doppia altezza, cucina a vista e camere, con pavimenti in rovere e accenti verdi.",
+    paras: [
+      "Render fotorealistici degli interni di una **villa a Nonantola**: la zona giorno si sviluppa a doppia altezza, aperta sulla cucina e sulla zona pranzo e affacciata sul giardino con grandi vetrate.",
+      "La zona notte raccoglie più camere, dalla matrimoniale alla stanza nel sottotetto, con finiture chiare, pavimenti in rovere e arredi dai toni naturali.",
+    ],
+    gallery: serie("progetti/villa-nonantola/render"),
+    servizi: ["rendering-architettonici-esterni-ed-interni", "architettura-dinterni"],
+  },
+  {
     slug: "villetta-unifamiliare-x-lam-mirandola",
     name: "Villetta unifamiliare in X-LAM",
     city: "Mirandola",
