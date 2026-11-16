@@ -5570,6 +5570,20 @@
   "color": "rgb(216,216,232)",
   "avif": true
  },
+ "progetti/muro-via-smerieri/render-02": {
+  "w": 1100,
+  "h": 601,
+  "widths": [
+   480,
+   800,
+   1100
+  ],
+  "alt": "Muro di cinta in via Smerieri a Mirandola: render del ripristino, variante con intonaco grigio – foto 2",
+  "src": "vista-3d-10-grigino_orig.jpg",
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAwCdASoYAA0APu1kqk4ppaQiMAgBMB2JZwC7ACPtjaKX2/P4NQiQAP6xRZuBmCF4CDpU5o+fMY3+wf9u27k1rnlXn/4OPD4pO0lNsNwriQZcGqA4FGiix/tk4yu1hKoeOy7p1g6mggYmAAA=",
+  "color": "rgb(216,216,232)",
+  "avif": true
+ },
  "progetti/muro-via-smerieri/render-03": {
   "w": 1100,
   "h": 470,
@@ -5584,6 +5598,20 @@
   "color": "rgb(88,104,104)",
   "avif": true
  },
+ "progetti/muro-via-smerieri/render-04": {
+  "w": 1100,
+  "h": 470,
+  "widths": [
+   480,
+   800,
+   1100
+  ],
+  "alt": "Muro di cinta in via Smerieri a Mirandola: render del ripristino, variante con intonaco grigio – foto 4",
+  "src": "vista-3d-11-grigino_orig.jpg",
+  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoYAAoAPu1mqk2ppaQiMAgBMB2JZwCo9CHMK81/YPaZ4cAA/liGrUem30mPhJBp3i3MyVzaULcfv/yqYmxNhwhT+LIQqpAw587jPLYBGMxQZO182DRJIqApKvU3AAAA",
+  "color": "rgb(88,104,104)",
+  "avif": true
+ },
  "progetti/muro-via-smerieri/render-05": {
   "w": 1100,
   "h": 533,
@@ -5595,6 +5623,20 @@
   "alt": "Muro di cinta in via Smerieri a Mirandola: render del ripristino – foto 5",
   "src": "vista-3d-12-giallino_orig.jpg",
   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoYAAwAPu1yrU+pp6QiMAgBMB2JZQC7AB52Y0SNS7at4ogAAP3jsHItU0+FR861i+931Q0uNgHy5RKsqQdQI7nMJqDt4AYXFcw6b+hxJuke82y5HbtBHWF9MZuv5FO9soAWcXtLFw+t9JZeTJo2IAAA",
+  "color": "rgb(232,232,232)",
+  "avif": true
+ },
+ "progetti/muro-via-smerieri/render-06": {
+  "w": 1100,
+  "h": 533,
+  "widths": [
+   480,
+   800,
+   1100
+  ],
+  "alt": "Muro di cinta in via Smerieri a Mirandola: render del ripristino, variante con intonaco grigio – foto 6",
+  "src": "vista-3d-12-grigino_orig.jpg",
+  "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACwAwCdASoYAAwAPu1Ct1apoqakGAEwHYllALOAHnZg5Hb8YY40AAD947kDsNugkiq8RHsJl7Mea1IdtDiaXi97Y3Eu4sc66UpsGMSt8XSFaZWHCp9EbhfWaoAfAPJ88NdO7vnaZIYFi4wqG/xDmgAA",
   "color": "rgb(232,232,232)",
   "avif": true
  },
@@ -5916,6 +5958,21 @@
   "src": "_9021757_orig.jpg",
   "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAACQBACdASoYABIAPu1sq1EppaOiqAqpMB2JY12AV5kJQ0fa5fME7UpdJqLqqkAA/ury9QT5UzWJU4TE02jDQ8zM0QUmIkuOxI/yu2n9uH4wf55wCvTi8m3nbTB3nMbqWoQ2+vx+/j5O2ae9DLmCAJUbVAsAqPqPi+Nka7cc8DwJHAZhSNtPy+AA",
   "color": "rgb(72,88,40)",
+  "avif": true
+ },
+ "progetti/palio-pettine-mirandola/foto": {
+  "w": 1336,
+  "h": 480,
+  "widths": [
+   480,
+   800,
+   1200,
+   1336
+  ],
+  "alt": "Palio del Pettine delle Valli Mirandolesi 2026: il padiglione della manifestazione per cui lo studio ha redatto il piano di sicurezza.",
+  "src": "immagine-2026-10-13-181506_orig.jpg",
+  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABQBACdASoYAAkAPu1iqk2ppaQiMAgBMB2JZQDG9CIhBFjh8WeTGqujz+oAAP7x2xvh9ywbhx9FLE1JN3TfJV79cZ9E/YWHpQ0VIByN3fnTExscSpfFhuy2q2SUObzqqfGXiC3dSnjNDyaKipp5xlKh7xAgAA==",
+  "color": "rgb(248,248,248)",
   "avif": true
  },
  "progetti/pattaya-camposanto/foto-01": {
@@ -7808,6 +7865,126 @@
   "color": "rgb(120,152,88)",
   "avif": true
  },
+ "progetti/villa-nonantola/esterno-01": {
+  "w": 1488,
+  "h": 716,
+  "widths": [
+   480,
+   800,
+   1200,
+   1488
+  ],
+  "alt": "Render esterno della villa a Nonantola: la facciata d'ingresso al tramonto, copertura metallica color rame, rivestimenti in legno e vialetto tra gli ulivi.",
+  "src": "villa-nonantola-esterno-01.jpg",
+  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBACdASoYAAsAPu1iqU2ppaOiMAgBMB2JZgCdACPgiFxhg9rE03SsgAD+3pzqdXETuqxq6XmWnJ3RhxjYIwiX7aI6bV4njeCH3ifoK8rlpDY2G1DP0ZD/PB6TIt3dN/8QHWPUNYwyCKk9jn9EOh5HTlPWtezKqBXl+JrqdoLm95LAAAA=",
+  "color": "rgb(232,216,200)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/esterno-02": {
+  "w": 1488,
+  "h": 716,
+  "widths": [
+   480,
+   800,
+   1200,
+   1488
+  ],
+  "alt": "Render esterno della villa a Nonantola: il fronte principale al tramonto, con porzione rivestita in legno e ingresso.",
+  "src": "villa-nonantola-esterno-02.jpg",
+  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADwAwCdASoYAAsAPu1iqU2ppaOiMAgBMB2JZACdACEpzPNr7olGcVswAP3dQrPjqDR7031Hti0LAzH39Pw8djPCrL5QMPTW3N1jlozQ0Xj0s09rBen8Jhnx23GJUv/cwWkYJHjdCYfxOLfiWW5vjJvOpYxZkkK2iLOctqqk9YFkI17q4AA=",
+  "color": "rgb(168,152,136)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/esterno-03": {
+  "w": 1488,
+  "h": 716,
+  "widths": [
+   480,
+   800,
+   1200,
+   1488
+  ],
+  "alt": "Render esterno della villa a Nonantola: veduta d'angolo al tramonto, con le luci interne accese e il giardino con ulivi.",
+  "src": "villa-nonantola-esterno-03.jpg",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADQAwCdASoYAAsAPu1iqk2ppaQiMAgBMB2JZACdAA8C21Rj6vm/PJAA/ufXNr8J0+texwuxxtr+UKNKHyooFUb+gjkJPwdZxCPv16Phi+kswPqivX3Ot31VeB2zNsUYspRxraDWHApHQxgADQ9OY9SfsRCkxp3UTh38AAAA",
+  "color": "rgb(40,56,8)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/esterno-04": {
+  "w": 1488,
+  "h": 716,
+  "widths": [
+   480,
+   800,
+   1200,
+   1488
+  ],
+  "alt": "Render esterno della villa a Nonantola: veduta d'angolo di giorno, con il volume a doppia altezza e la copertura metallica.",
+  "src": "villa-nonantola-esterno-04.jpg",
+  "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADQAwCdASoYAAsAPu1kqU2ppaOiMAgBMB2JZgCdH8ACBjx/bxgPvyAA/tOVvmS9rBd1VlTVZP4NgzTW2/F20C9akZXpD+OHr+gCmFcR3V7FYsLfjuLV4LUHcI1rsmV+byz4D9VJpZ9uuRX18AAAAA==",
+  "color": "rgb(104,168,216)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/esterno-05": {
+  "w": 1488,
+  "h": 716,
+  "widths": [
+   480,
+   800,
+   1200,
+   1488
+  ],
+  "alt": "Render esterno della villa a Nonantola: veduta laterale di giorno, con il giardino e il vialetto d'ingresso.",
+  "src": "villa-nonantola-esterno-05.jpg",
+  "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBACdASoYAAsAPu1iqU2ppaOiMAgBMB2JaACdIDZgsxh074CK2ov3M2AA/sVOqHOxtO3aTIWuWFhKL/BTh/fGvu4c2VCY3nkNkVjHxyPJ2vExs3sTmyyJNdFh3l+ke3gKtvXCtgrXR0by9arM66W6pc6kfwrscbbeAa/WP/IeG98XIHhVlhXkAAA=",
+  "color": "rgb(168,200,232)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/esterno-06": {
+  "w": 1365,
+  "h": 768,
+  "widths": [
+   480,
+   800,
+   1200,
+   1365
+  ],
+  "alt": "Render esterno della villa a Nonantola: dettaglio dell'ingresso, con portoncino in legno e pilastri scanalati.",
+  "src": "villa-nonantola-esterno-06.jpg",
+  "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOgA+xa8Tv4FPePoXA1J+gA4mbSP/6KoY/pNi6rBNSCNIQKXRqu/JIN+AqkdMguarE5PunpWKyOhW5bhGT08xA2+FcP/ukXYwh/g+p0w4/qcvnW22vFu7utGcslymHxh0TMp0iqkQJjpf5NsC9lKjwAAA==",
+  "color": "rgb(152,152,152)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/esterno-07": {
+  "w": 1488,
+  "h": 716,
+  "widths": [
+   480,
+   800,
+   1200,
+   1488
+  ],
+  "alt": "Render esterno della villa a Nonantola: veduta del fronte con portico e tetto a padiglione.",
+  "src": "villa-nonantola-esterno-07.jpg",
+  "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADwAwCdASoYAAsAPu1iqU2ppaQiMAgBMB2JZgCdH8ABxun3y4+DvZ8gAP7UsDMG323oPF/nLe307m5BjPzUEypncVnAWl+StkB5oM59NDDYi3sk4nkzcIrq3m7atAQL0AXp/DIeCXtMasP4Ek9+q/kwqnOvQsLdgAAAAA==",
+  "color": "rgb(136,184,232)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/esterno-08": {
+  "w": 1442,
+  "h": 736,
+  "widths": [
+   480,
+   800,
+   1200,
+   1442
+  ],
+  "alt": "Render esterno della villa a Nonantola: veduta d'angolo con portico e giardino.",
+  "src": "villa-nonantola-esterno-08.jpg",
+  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAwBACdASoYAAwAPu1iqU2ppaQiMAgBMB2JZACdACEpB+csp1pUgn5+CEAA/tSRh/P9l0jjIwx2qtoam1BgqAL6WZ93JG1osVuYIL4nS7/GNbmSQufaLizRMVYdyNYBSud+oTAAOf6A2JoGmUfSGi82CaWs8S0lPtKuoyryAjLcPWjW8n07D5jm/DX+tQ59hGpZa3Z+mru3d8aAAAA=",
+  "color": "rgb(152,200,232)",
+  "avif": true
+ },
  "progetti/villa-nonantola/render-01": {
   "w": 1408,
   "h": 768,
@@ -9346,6 +9523,21 @@
   "src": "yt-x0VnuzdunCw.jpg",
   "lqip": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACwBACdASoYAA4APu1iqU2ppaQiMAgBMB2JbACdMoGv/gNYqym4okH7A2H+ExWAAP7E1daxXdhmbYMUYy8LBa0Nnc55ZcpQIaKPyz/ROMfjEZr1/dRogqICbbWV/C+ACmNRze1x3bSQm/g1zB+5rZDL+eV1zM1IetJT7c4YQxlCR6PsBPCdp+ClqgBsz7ecc182E8kN+Xrq1RRvZKxfd15rXCWcyxnv2iyl79j/7q/G/dfv4rsKAAAA",
   "color": "rgb(8,8,8)",
+  "avif": true
+ },
+ "video/thunder-town-san-felice": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   800,
+   1200,
+   1280
+  ],
+  "alt": "Thunder Town a San Felice sul Panaro: la manifestazione ispirata a Mad Max per cui lo studio ha curato il piano di sicurezza.",
+  "src": "yt-g-jMwp4Vwbs.jpg",
+  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOmUABejWOJZi7MqamJkoAA8/ogo2Tqh61VWLakHoc+3od6JlIEO2Yu1/xrPL4pbdZmFA+UqP+9fFNiggM1sfDiUghpox1f438Vje3nK0uBmUiPSxvkZX4eGPBwA7jrqlh55tG20/BsydXGxnPRs2OFeu8QeXnB27zrZoSe9/VoAAA=",
+  "color": "rgb(184,152,120)",
   "avif": true
  },
  "video/villaggio-fantozzi": {

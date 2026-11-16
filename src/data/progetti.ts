@@ -50,6 +50,43 @@ const serie = (prefix: string) => Object.keys(mediaManifest).filter((k) => k.sta
 
 export const progetti: Progetto[] = [
   {
+    // Progetto aggiunto dal vecchio sito (ottobre 2026): foto e testo da matteocasariarchitetto.weebly.com.
+    slug: "palio-del-pettine-mirandola",
+    name: "Palio del Pettine di Mirandola",
+    city: "Mirandola",
+    province: "MO",
+    year: "2026",
+    categoria: "Pubblico spettacolo",
+    tipologia: "Piano della sicurezza per manifestazione di pubblico spettacolo",
+    cover: "progetti/palio-pettine-mirandola/foto",
+    intro: "Il piano di sicurezza della 12ª edizione del Palio del Pettine delle Valli Mirandolesi, cinque giorni di gara gastronomica con circa 6.000 presenze.",
+    paras: [
+      "Per la **12ª edizione del Palio del Pettine delle Valli Mirandolesi** (7–11 ottobre 2026) lo studio ha redatto il **piano di sicurezza** della manifestazione, che ha portato a Mirandola circa 6.000 persone in cinque giorni.",
+      "La gara mette a confronto i maccheroni al pettine fatti a mano delle frazioni mirandolesi; l'edizione 2026 si è svolta in un padiglione allestito nel parcheggio dell'ex stazione delle corriere, con circa 1.200 posti a sedere, oltre un migliaio di presenze al giorno e fino a 120 volontari impegnati ogni giornata.",
+    ],
+    gallery: ["progetti/palio-pettine-mirandola/foto"],
+    servizi: ["manifestazioni-di-pubblico-spettacolo"],
+  },
+  {
+    // Progetto aggiunto dal vecchio sito (ottobre 2026): video e testo da matteocasariarchitetto.weebly.com.
+    slug: "thunder-town-san-felice",
+    name: "Thunder Town",
+    city: "San Felice sul Panaro",
+    province: "MO",
+    year: "2026",
+    categoria: "Pubblico spettacolo",
+    tipologia: "Relazione tecnica e piano della sicurezza",
+    cover: "video/thunder-town-san-felice",
+    intro: "La relazione tecnica e il piano della sicurezza della prima edizione di Thunder Town, l'evento ispirato a Mad Max che ha richiamato oltre 8.000 persone nel centro storico.",
+    paras: [
+      "**“Thunder Town. Choose your future”** ha trasformato il centro storico di **San Felice sul Panaro** in un set cine-fotografico a cielo aperto ispirato all'universo di Mad Max, il **10 e 11 ottobre 2026**, con la direzione artistica del fotografo Roberto Gatti: conferenze, workshop fotografici, uno show con oltre 200 figuranti, mostre, un'esposizione di auto e aree food distribuite nel centro.",
+      "Insieme all'**Ing. Francesco Pullè** lo studio ha curato il **piano di sicurezza** dell'evento: analisi dei rischi, gestione dei flussi e delle vie di esodo, presidi di emergenza e coordinamento con le forze dell'ordine e i volontari, per una manifestazione che ha richiamato almeno **8.000 presenze** in due giorni.",
+    ],
+    gallery: [],
+    video: { id: "g-jMwp4Vwbs", thumb: "video/thunder-town-san-felice", title: "Thunder Town a San Felice sul Panaro" },
+    servizi: ["manifestazioni-di-pubblico-spettacolo"],
+  },
+  {
     slug: "restauro-cippo-tre-martiri-cavezzo",
     name: "Restauro del Cippo Tre Martiri",
     city: "Cavezzo",
@@ -467,7 +504,7 @@ export const progetti: Progetto[] = [
     servizi: ["architettura-dinterni", "rendering-architettonici-esterni-ed-interni"],
   },
   {
-    // Render interni forniti dallo studio (14 immagini, novembre 2026). Testo volutamente descrittivo
+    // Render forniti dallo studio (8 esterni + 14 interni, novembre 2026). Testo volutamente descrittivo
     // di ciò che mostrano i render: anno, committente, superfici e materiali da chiedere a Matteo.
     slug: "villa-nonantola",
     name: "Villa a Nonantola",
@@ -475,14 +512,14 @@ export const progetti: Progetto[] = [
     province: "MO",
     year: "—",
     categoria: "Studi e render",
-    tipologia: "Villa unifamiliare, render di interni",
-    cover: "progetti/villa-nonantola/render-01",
-    intro: "Render degli interni di una villa unifamiliare: zona giorno a doppia altezza, cucina a vista e camere, con pavimenti in rovere e accenti verdi.",
+    tipologia: "Villa unifamiliare, render di esterni e interni",
+    cover: "progetti/villa-nonantola/esterno-01",
+    intro: "Render di esterni e interni di una villa unifamiliare immersa nel verde: il volume con copertura metallica color rame e rivestimenti in legno, la zona giorno a doppia altezza, la cucina a vista e le camere.",
     paras: [
-      "Render fotorealistici degli interni di una **villa a Nonantola**: la zona giorno si sviluppa a doppia altezza, aperta sulla cucina e sulla zona pranzo e affacciata sul giardino con grandi vetrate.",
-      "La zona notte raccoglie più camere, dalla matrimoniale alla stanza nel sottotetto, con finiture chiare, pavimenti in rovere e arredi dai toni naturali.",
+      "Render fotorealistici di una **villa a Nonantola**: all'esterno un volume prevalentemente a un piano, con copertura metallica a doppia graffatura dai toni ramati, porzioni rivestite in legno e grandi vetrate, circondato da un giardino con ulivi; la zona giorno a doppia altezza è segnalata dal volume più alto in copertura.",
+      "All'interno la zona giorno si sviluppa a doppia altezza, aperta sulla cucina e sulla zona pranzo e affacciata sul giardino; la zona notte raccoglie più camere, dalla matrimoniale alla stanza nel sottotetto, con finiture chiare, pavimenti in rovere e arredi dai toni naturali.",
     ],
-    gallery: serie("progetti/villa-nonantola/render"),
+    gallery: [...serie("progetti/villa-nonantola/esterno"), ...serie("progetti/villa-nonantola/render")],
     servizi: ["rendering-architettonici-esterni-ed-interni", "architettura-dinterni"],
   },
   {
@@ -566,7 +603,7 @@ export const progetti: Progetto[] = [
   },
   {
     slug: "palazzina-11-alloggi-via-tassi-san-felice",
-    name: "Palazzina di 11 alloggi in via Tassi",
+    name: "Studio di lottizzazione La Venezia",
     city: "San Felice sul Panaro",
     province: "MO",
     year: "2006",
