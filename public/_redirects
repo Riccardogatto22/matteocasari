@@ -22,3 +22,6 @@
 /blog/category/*                                     /blog/                                         301
 /blog/archives/*                                     /blog/                                         301
 /blog/feed                                           /blog/                                         301
+
+# Doppione unito (villetta X-LAM in classe A, Medolla)
+/progetti/villetta-classe-a-medolla/                 /progetti/villetta-unifamiliare-x-lam-mirandola/  301

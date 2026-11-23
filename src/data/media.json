@@ -1983,6 +1983,71 @@
   "color": "rgb(120,120,120)",
   "avif": true
  },
+ "progetti/concorso-piazza-brunelleschi/vista-01": {
+  "w": 497,
+  "h": 385,
+  "widths": [
+   480,
+   497
+  ],
+  "alt": "Render del concorso per piazza Brunelleschi: la nuova piazza pedonale in pietra con l'edificio Ponte.",
+  "src": "brun-vista-01.png",
+  "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAACwBACdASoYABMAPu1sq1EppaOiqAqpMB2JZQC7ABBXkBm8ZCeK5NXWXIrSN79gAP7pX2FBluNntmUNuCuWvuQwIwt2uc5GkukgMfMZpr3SDuneOpAaazqu8lc+CE70Kxpmgl4cqx0Ja57cosC9qAdxwa5xcB6mdru7XnoDopCzG6PRDG7exQUspMqqXlI5F6zJqTDkyXvVIvNTx7JaeTbeMnEYNYD6iGqZg5gA",
+  "color": "rgb(8,8,8)",
+  "avif": true
+ },
+ "progetti/concorso-piazza-brunelleschi/vista-02": {
+  "w": 503,
+  "h": 372,
+  "widths": [
+   480,
+   503
+  ],
+  "alt": "Render del concorso per piazza Brunelleschi: la piazza illuminata di sera con l'edificio Ponte.",
+  "src": "brun-vista-02.png",
+  "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAADQBACdASoYABIAPu1qrVCppaQiqAqpMB2JZwDMWYyKcJ01QRFNRWGJHFRMpMD0AAD+9CBEdXpyxke7JyaRlzcWpkcEyFUkHHHFKKw2+D545RltsMprQ/Vo1bYZNPHp3bX63E7feKN/LIjCJ3bYmXw9kaTqxoKwGMO38T8Ru6eoFMcq6wdRRXodCexZYkLPlVm8vRDvXledvUFZs4+vdiYcDgA=",
+  "color": "rgb(8,8,8)",
+  "avif": true
+ },
+ "progetti/concorso-piazza-brunelleschi/vista-03": {
+  "w": 509,
+  "h": 372,
+  "widths": [
+   480,
+   509
+  ],
+  "alt": "Render del concorso per piazza Brunelleschi: la corte interna della biblioteca con la sala lettura.",
+  "src": "brun-vista-03.png",
+  "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABQBQCdASoYABIAPu1srFCppaQiqAqpMB2JZwDI1BBXyBWuOwOF4LBuUcfGcr/d3gLZDAAA/rtP9LSPlsA6mmIFBIxEIScPKr81kRRxV41ut0RRgTRDOSWZNJUdbsLHSPLSUqz83WliXNcj7nlTHYz/OJszmF5BRqswcjF7QA4oqlkg2tJ4zGArYmNMyMP96QCea1XUG8z1hEokjH4NzQPRqATAAAAA",
+  "color": "rgb(248,248,248)",
+  "avif": true
+ },
+ "progetti/concorso-piazza-brunelleschi/vista-04": {
+  "w": 497,
+  "h": 372,
+  "widths": [
+   480,
+   497
+  ],
+  "alt": "Render del concorso per piazza Brunelleschi: la vetrata circolare della sala periodici vista dall'alto.",
+  "src": "brun-vista-04.png",
+  "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAADQBACdASoYABIAPu1ur1IppiQiqAgBMB2JZQAD5sENGF56oV8nddrCnSHvdJWmAAD81fLvVyzTJXzP9BuOce/VRgLb1B/+Tta4UbavtcvRYX47TPR7L1K00fsANk4Liv+uAgM5FDFp088HvJdNExX+9H8QkaGALGhZbBXOsvMca8uitxQOMgBJakH9/wnpwL6QEptUFBfQNdoAwnhZEHTqU67d7RSJwt6emhBLUaQcNAAA",
+  "color": "rgb(168,168,168)",
+  "avif": true
+ },
+ "progetti/concorso-piazza-brunelleschi/vista-05": {
+  "w": 497,
+  "h": 372,
+  "widths": [
+   480,
+   497
+  ],
+  "alt": "Render del concorso per piazza Brunelleschi: la galleria tra le due piazze e i volumi di progetto.",
+  "src": "brun-vista-05.png",
+  "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAADQBACdASoYABIAPu1ipk4ppSMiMBgMATAdiWUAAC5uGeyQE7pNbDFI74CSyrQf0AD+9CEPith1phQMSguyC1xuxYImoXpKp0rJabaCcam0YNVSsM8mnblUNIzSytO1/vY75fHtdU4Vy2nI/34cofh1LDkwErNNNcIR6pFK8NVNSqylgDdag47bMlKHPo8PHsX3XYKA5ZVgs1lmiX6BWcWlk3SNItgKv5hBigAA",
+  "color": "rgb(8,8,8)",
+  "avif": true
+ },
  "progetti/concorso-villa-della-regina/render-01": {
   "w": 1066,
   "h": 800,
@@ -5874,6 +5939,51 @@
   "src": "_8183937_orig.jpg",
   "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAADQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JagCdH8AgwhXP7TxtkhnHG1JCGA7UAAD+sY4rPEEII858mWaGMulkYtrEdPt86K8jD/bfFdeF+qR1bcMBMJSxMaWp1odNidQr5Z8OGyVLpPz7ycK72TmXnZ3cDwcaBekpWbq6HJ2fuW2fX1y6AUAYCTyEqA7htMnURvjGGHza9sA+TVTQ03bcBtQP2bbLhPzPO4kbVYswzj2+B8AAAA==",
   "color": "rgb(152,184,232)",
+  "avif": true
+ },
+ "progetti/palazzina-via-isonzo/render-01": {
+  "w": 1448,
+  "h": 1086,
+  "widths": [
+   480,
+   800,
+   1200,
+   1448
+  ],
+  "alt": "Render della palazzina di 14 alloggi in via Isonzo a San Felice sul Panaro: veduta d'angolo con i volumi in laterizio a vista e la porzione in rosso.",
+  "src": "palazzina-isonzo-render-01.webp",
+  "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAwBQCdASoYABIAPu1srVCppaQiqAqpMB2JYgC/Sf/gHRUKRFtSDacodZiTepoCnyCYAAD2n/HHfXu1aSFHi9Ws/7NLs63ypD65mXY4AY406fceli32nnxmGPg2Zr/mlgxxcyJPYMPQNCau9JlkycydxFcOayCzI5654Gjbd771DRE1IlAJHyBslPqxfg0mWI8ABcUNvDKnFT54wyGu0MqgrsNjaAXTu1Tae/678dIoCV6WvCNmKUosAAA=",
+  "color": "rgb(40,56,24)",
+  "avif": true
+ },
+ "progetti/palazzina-via-isonzo/render-02": {
+  "w": 1448,
+  "h": 1086,
+  "widths": [
+   480,
+   800,
+   1200,
+   1448
+  ],
+  "alt": "Render della palazzina di 14 alloggi in via Isonzo: il fronte con il vialetto e i parcheggi tra gli alberi.",
+  "src": "palazzina-isonzo-render-02.webp",
+  "lqip": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAADQBACdASoYABIAPu1qrlCppaQiqAqpMB2JYgC7M2QBsqNOxr27KR85Uc8xXXbO9AD+SUAcdcVUqISlYlZrwUYpQae3YqhmIt0rNLelr+NvBD4HkKe1MT/Gj13QR7C7uNmSKhqmUB/3jPjydIk0MCRZBM07BEutHM8p0dXjViCsDJHcXxny7M6vCPvnyr+2npo8AcJUCnNGr3sw8eTDt5zyleW9s3xlkkYhp7Xymu/SwKBzK5CjxBIA",
+  "color": "rgb(104,152,216)",
+  "avif": true
+ },
+ "progetti/palazzina-via-isonzo/render-03": {
+  "w": 1448,
+  "h": 1086,
+  "widths": [
+   480,
+   800,
+   1200,
+   1448
+  ],
+  "alt": "Render della palazzina di 14 alloggi in via Isonzo: l'ingresso con la torre scala vetrata ad archi.",
+  "src": "palazzina-isonzo-render-03.webp",
+  "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAABwBQCdASoYABIAPu1qrVCppiQiqAqpMB2JQBhUHMgxsP+ObWgqzzkAvlnNkJB2ASpZI0AAAPuWp0xuzG2rIjwrqP9BnAakNhqWazGrneZsAzys4Msmp1BYoL95TY2AbAWu7rgMWFP49j2KPASQZ1pGFviAi7q9ofDIC3LVhuiabnXul3hw3odjVdSmKrW2RTUthLzkmC6+wBQj3AwP5vOFsPMsWwGInMBZrQ0sh+bGAAAA",
+  "color": "rgb(72,72,72)",
   "avif": true
  },
  "progetti/palazzina-via-tassi/render-01": {

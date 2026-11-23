@@ -3460,5 +3460,45 @@
   "id": "progetti/muro-via-smerieri/render-06",
   "file": "vista-3d-12-grigino_orig.jpg",
   "alt": "Muro di cinta in via Smerieri a Mirandola: render del ripristino, variante con intonaco grigio – foto 6"
+ },
+ {
+  "id": "progetti/palazzina-via-isonzo/render-01",
+  "file": "palazzina-isonzo-render-01.webp",
+  "alt": "Render della palazzina di 14 alloggi in via Isonzo a San Felice sul Panaro: veduta d'angolo con i volumi in laterizio a vista e la porzione in rosso."
+ },
+ {
+  "id": "progetti/palazzina-via-isonzo/render-02",
+  "file": "palazzina-isonzo-render-02.webp",
+  "alt": "Render della palazzina di 14 alloggi in via Isonzo: il fronte con il vialetto e i parcheggi tra gli alberi."
+ },
+ {
+  "id": "progetti/palazzina-via-isonzo/render-03",
+  "file": "palazzina-isonzo-render-03.webp",
+  "alt": "Render della palazzina di 14 alloggi in via Isonzo: l'ingresso con la torre scala vetrata ad archi."
+ },
+ {
+  "id": "progetti/concorso-piazza-brunelleschi/vista-01",
+  "file": "brun-vista-01.png",
+  "alt": "Render del concorso per piazza Brunelleschi: la nuova piazza pedonale in pietra con l'edificio Ponte."
+ },
+ {
+  "id": "progetti/concorso-piazza-brunelleschi/vista-02",
+  "file": "brun-vista-02.png",
+  "alt": "Render del concorso per piazza Brunelleschi: la piazza illuminata di sera con l'edificio Ponte."
+ },
+ {
+  "id": "progetti/concorso-piazza-brunelleschi/vista-03",
+  "file": "brun-vista-03.png",
+  "alt": "Render del concorso per piazza Brunelleschi: la corte interna della biblioteca con la sala lettura."
+ },
+ {
+  "id": "progetti/concorso-piazza-brunelleschi/vista-04",
+  "file": "brun-vista-04.png",
+  "alt": "Render del concorso per piazza Brunelleschi: la vetrata circolare della sala periodici vista dall'alto."
+ },
+ {
+  "id": "progetti/concorso-piazza-brunelleschi/vista-05",
+  "file": "brun-vista-05.png",
+  "alt": "Render del concorso per piazza Brunelleschi: la galleria tra le due piazze e i volumi di progetto."
  }
 ]
