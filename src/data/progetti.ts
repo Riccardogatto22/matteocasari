@@ -519,23 +519,28 @@ export const progetti: Progetto[] = [
     servizi: ["rendering-architettonici-esterni-ed-interni"],
   },
   {
-    // Render (8 esterni + 14 interni) e tavola 02 "Piante" forniti dallo studio, novembre 2026.
-    // Residenza in via Pilastrello: i dati delle piante vengono dalla tavola 02.
+    // Residenza in via Pilastrello. Testo e numeri dalle tavole 01-03 (novembre 2026); viste V1-V10 = tavola 03.
+    // Non pubblicate: due varianti quasi identiche della V10 e una vista del portico con il mare sullo sfondo.
     slug: "villa-nonantola",
     name: "Villa a Nonantola",
     city: "Nonantola",
     province: "MO",
     year: "2026",
     categoria: "Studi e render",
-    tipologia: "Villa unifamiliare, progetto e render",
-    cover: "progetti/villa-nonantola/esterno-01",
-    intro: "Render di esterni e interni di una villa unifamiliare immersa nel verde: il volume con copertura metallica color rame e rivestimenti in legno, la zona giorno a doppia altezza, la cucina a vista e le camere.",
+    tipologia: "Villa unifamiliare con portici e piscina",
+    cover: "progetti/villa-nonantola/vista-01",
+    intro: "Una residenza a un piano con portici su tre lati, piscina e studio con terrazza, in via Pilastrello a Nonantola.",
     paras: [
-      "Render fotorealistici di una **villa a Nonantola**: all'esterno un volume prevalentemente a un piano, con copertura metallica a doppia graffatura dai toni ramati, porzioni rivestite in legno e grandi vetrate, circondato da un giardino con ulivi; la zona giorno a doppia altezza è segnalata dal volume più alto in copertura.",
-      "All'interno la zona giorno si sviluppa a doppia altezza, aperta sulla cucina e sulla zona pranzo e affacciata sul giardino; la zona notte raccoglie più camere, dalla matrimoniale alla stanza nel sottotetto, con finiture chiare, pavimenti in rovere e arredi dai toni naturali.",
-      "Le **piante** della residenza in **via Pilastrello** (tavola 02, scala 1:100) mostrano un piano terra con due ambienti living, cucina e dispensa, **tre camere**, quattro bagni, lavanderia, autorimessa e **tre portici**; al piano primo uno **studio con terrazza**, nell'interrato due locali di sicurezza. La copertura è a padiglione, articolata sui diversi volumi.",
+      "**Edificio residenziale a un piano fuori terra** in via Pilastrello a Nonantola, con **portici su tre lati**, autorimessa, uno **studio con terrazza** al piano primo e due locali interrati. Nel lotto trovano posto la **piscina**, un parcheggio alberato, un edificio accessorio e un’area per l’impianto fotovoltaico a terra.",
+      "**250,8 mq** di ambienti chiusi al piano terra (esclusa l’autorimessa), **136,7 mq** di portici, uno studio di 19,6 mq con 7,4 mq di terrazza al piano primo e **49,2 mq** di locali interrati. Al piano terra due ambienti living con cucina e dispensa, tre camere, quattro bagni e lavanderia; la copertura è a padiglione, articolata sui diversi volumi.",
+      "Il progetto è presentato in **tre tavole** (inquadramento, piante, viste) con **dieci viste fotorealistiche**: sei esterne, dal fronte sul giardino con la piscina alla vista aerea, e quattro interne del soggiorno a doppia altezza con il camino, della zona pranzo e della cucina.",
     ],
-    gallery: [...serie("progetti/villa-nonantola/esterno"), ...serie("progetti/villa-nonantola/render"), ...serie("progetti/villa-nonantola/pianta")],
+    gallery: [],
+    gruppi: [
+      { titolo: "Le viste di progetto", testo: "Gli esterni V1-V6 e gli interni V7-V10 della tavola 03.", ids: serie("progetti/villa-nonantola/vista") },
+      { titolo: "Inquadramento e piante", testo: "La planimetria del lotto con i punti di ripresa (tavola 01) e le piante dei tre livelli e delle coperture (tavola 02).", ids: [...serie("progetti/villa-nonantola/tavola"), ...serie("progetti/villa-nonantola/pianta")] },
+      { titolo: "Altri render", testo: "Altre immagini di esterni e interni elaborate per la villa.", ids: [...serie("progetti/villa-nonantola/esterno"), ...serie("progetti/villa-nonantola/render")] },
+    ],
     servizi: ["rendering-architettonici-esterni-ed-interni", "architettura-dinterni"],
   },
   {

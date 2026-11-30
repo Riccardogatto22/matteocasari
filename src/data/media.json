@@ -8337,6 +8337,172 @@
   "color": "rgb(200,200,200)",
   "avif": true
  },
+ "progetti/villa-nonantola/tavola-01": {
+  "w": 4000,
+  "h": 2825,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000
+  ],
+  "alt": "Villa a Nonantola, tavola 01: inquadramento, planimetria generale del lotto e punti di ripresa delle viste.",
+  "src": "villa-nonantola-tavola-01.png",
+  "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoYABEAPu1qrVCppaQuKAqpwB2JaQDL4BI//rNb/H1ZfuIAAP7nV79Q6VNU088tit2aBWS5x5WUJGLoserGQcqmg1BmXQoLrgMasfvs6q28xAAA",
+  "color": "rgb(248,248,248)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/vista-01": {
+  "w": 1600,
+  "h": 772,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa a Nonantola, residenza in via Pilastrello, vista V1: fronte sul giardino e piscina.",
+  "src": "villa-nonantola-vista-01.jpg",
+  "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAACQAwCdASoYAAwAPu1kqU2ppaQiMAgBMB2JQBOgA7fY7ASlhzDkAP5AtqHtujb8bZgVc2vNPlPfYBWCx593Kodj+1D8bIcP2bgZB5vexoelMCwgGdf9szRdb298q0mSH03XVpjZW2aDLhCvi2+ia5aykwPYh7fqwZ7KMHj+Y9TblndOiIAAAA==",
+  "color": "rgb(168,184,216)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/vista-02": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa a Nonantola, residenza in via Pilastrello, vista V2: vista aerea della residenza e del lotto.",
+  "src": "villa-nonantola-vista-02.jpg",
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JYwCdAYww1auW2iAPv1ff4ZAAAPKXf5aCPB8FzdcXQQNpX1/YXOoq5we+dIunSm4uz+RF39DdKo88sL5IgZqfWfYJ0L2AoKxr1HjyHkD7UjtendE4Gw4TJArQY+xtRunNaIDzyg3a1VdqIvYLsrw9UpmQQyTElAAAAA==",
+  "color": "rgb(40,40,24)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/vista-03": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa a Nonantola, residenza in via Pilastrello, vista V3: portico d'angolo.",
+  "src": "villa-nonantola-vista-03.jpg",
+  "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADQAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JQBdkCYhcWK662Wu8coAA9qSvhWL4KnNv/607PlccfOSVS6QgmaY6ksFO7YMRm1KY23Iqp97yXJDVwadKaiYp7jVtr+jOo417+pV8rr5rvnuiF2GnCBWTzMYU0FTb7OVl56YYnOvrB8UaReZikAAA",
+  "color": "rgb(200,216,232)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/vista-04": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa a Nonantola, residenza in via Pilastrello, vista V4: piscina e portico.",
+  "src": "villa-nonantola-vista-04.jpg",
+  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADQAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JYwCsIIjCpAvrXp+mweAA+WtI8l25KEAZkMIDSTs6owFk2+jZmhibsTkmmkE9qZqnQlM8xOroVQ3IES0nVNi1D9CsVSlaGNB8/SH035+iiX46uBqVHdUDVGoWvQCrD5oknt5Fir+1Gg/w++HEsAoIuc5pQheUAAA=",
+  "color": "rgb(136,136,136)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/vista-05": {
+  "w": 1600,
+  "h": 769,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa a Nonantola, residenza in via Pilastrello, vista V5: piazzale, portico e autorimessa.",
+  "src": "villa-nonantola-vista-05.jpg",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADQAwCdASoYAAwAPu1iqk2ppaQiMAgBMB2JQBOgA6NIxwaEQg2VFkAA/Zw7+HdCK8JdjY5Ru9V2kli6StoIcQxiOtC4Vy2ajCitbtlxzgADB0NC4TSPJy8PAiw+i6WjnbvGlilAcs4osvgCitCIBQJiIXpSCliEzNYiwUAA",
+  "color": "rgb(152,168,200)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/vista-06": {
+  "w": 1600,
+  "h": 800,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa a Nonantola, residenza in via Pilastrello, vista V6: fronte d'ingresso.",
+  "src": "villa-nonantola-vista-06.jpg",
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwAwCdASoYAAwAPu1iqU2ppaQiMAgBMB2JQBdgA+hxeegGkXVec1skAM4na3Eiwtz+EUPayYvoF+lzZPED5HkE2lqlASVeuicIvIutQeJyLyzuq2Cro+MxgCRSMWM8SYF7oWnpzcfbYrQwKNCmoxGWfVTq7Ff2Be0sgcMUCqehhkAA",
+  "color": "rgb(152,184,216)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/vista-07": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa a Nonantola, residenza in via Pilastrello, vista V7: zona pranzo con il camino.",
+  "src": "villa-nonantola-vista-07.jpg",
+  "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACQAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JQBOgAwF5mB+HLB8AAP7Ff5nyWR15M+C9J0gTKGDnAn+GVez0PcUlWy4nCNvn1zH0QvhuJfr/cnxVxpAZx5Q5EzGWlmHr5lbU2ghR5VAAAA==",
+  "color": "rgb(184,168,152)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/vista-08": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa a Nonantola, residenza in via Pilastrello, vista V8: cucina e tavolo sotto la doppia altezza.",
+  "src": "villa-nonantola-vista-08.jpg",
+  "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADwAwCdASoYAA0APu1iqU2ppaQiMAgBMB2JQBOmUABhrRAGKtTyp4wgAP7VqP67iCtMK2ssNbLETw9K+EwfbIJl5Rjzkv/AeSI2vEtH/PcE2Inrcv/CQ49PqdCU896Cqs1i7f7rsOXyNl9mjdzRfMCOBSsswMgBpwAAAA==",
+  "color": "rgb(200,184,168)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/vista-09": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa a Nonantola, residenza in via Pilastrello, vista V9: soggiorno, parete camino.",
+  "src": "villa-nonantola-vista-09.jpg",
+  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JQBYdg3Ubwqw6P84a7QBhgAD+yFhquKkCnMJH/jM07Ntnl1GqzRVK67T6MkkY3KfiZna7czXVESGu6TuT9X6Y9gjpY2JrFSkGagNSGZUepOYpeO3HGOUftNNc3sOfibteNNwQNTrsPiAAAAA=",
+  "color": "rgb(200,184,168)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/vista-10": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "alt": "Villa a Nonantola, residenza in via Pilastrello, vista V10: soggiorno verso la cucina e il soppalco.",
+  "src": "villa-nonantola-vista-10.jpg",
+  "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBACdASoYAA0APu1iqU2ppaQiMAgBMB2JYwCdMoACwXD+B5TPcMHw6JAA/dIQqBWlGgaPuib55wilWDsSlQX+wMwjSZdRw5206MLbD/FSLGD7yXU20/y1CzqSn4lRfT1iP2fdVNmtbsJp1GtEnnb+AC8BdLxP7m8Od+sp0COJIFVQSqBFgDTVpnHkAAAA",
+  "color": "rgb(184,168,152)",
+  "avif": true
+ },
  "progetti/villetta-classe-a-medolla/render-01": {
   "w": 1100,
   "h": 733,
