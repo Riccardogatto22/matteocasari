@@ -8095,6 +8095,38 @@
   "color": "rgb(152,200,232)",
   "avif": true
  },
+ "progetti/villa-nonantola/pianta-01": {
+  "w": 3200,
+  "h": 2382,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000
+  ],
+  "alt": "Villa a Nonantola, residenza in via Pilastrello: pianta del piano terra con zona giorno, camere, portici e punti di ripresa dei render interni.",
+  "src": "villa-nonantola-pianta-01.png",
+  "lqip": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAABQAwCdASoYABIAPu1qrVCppaQiqAqpMB2JaQAAOob4ge3cAAD+8GhiU+95rXHHs8GshowPgXdEEVftY9/8uAAA",
+  "color": "rgb(248,248,248)",
+  "avif": true
+ },
+ "progetti/villa-nonantola/pianta-02": {
+  "w": 4000,
+  "h": 2825,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600,
+   2000
+  ],
+  "alt": "Villa a Nonantola, tavola 02: piante del piano terra, del piano primo, dell'interrato e delle coperture, scala 1:100.",
+  "src": "villa-nonantola-pianta-02.png",
+  "lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAgCdASoYABEAPu1ur1IppiQiqAgBMB2JaQAAPaOgAP7wk/3rohksWIYVlNjq9QcAAA==",
+  "color": "rgb(248,248,248)",
+  "avif": true
+ },
  "progetti/villa-nonantola/render-01": {
   "w": 1408,
   "h": 768,

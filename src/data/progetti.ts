@@ -519,22 +519,23 @@ export const progetti: Progetto[] = [
     servizi: ["rendering-architettonici-esterni-ed-interni"],
   },
   {
-    // Render forniti dallo studio (8 esterni + 14 interni, novembre 2026). Testo volutamente descrittivo
-    // di ciò che mostrano i render: anno, committente, superfici e materiali da chiedere a Matteo.
+    // Render (8 esterni + 14 interni) e tavola 02 "Piante" forniti dallo studio, novembre 2026.
+    // Residenza in via Pilastrello: i dati delle piante vengono dalla tavola 02.
     slug: "villa-nonantola",
     name: "Villa a Nonantola",
     city: "Nonantola",
     province: "MO",
-    year: "—",
+    year: "2026",
     categoria: "Studi e render",
-    tipologia: "Villa unifamiliare, render di esterni e interni",
+    tipologia: "Villa unifamiliare, progetto e render",
     cover: "progetti/villa-nonantola/esterno-01",
     intro: "Render di esterni e interni di una villa unifamiliare immersa nel verde: il volume con copertura metallica color rame e rivestimenti in legno, la zona giorno a doppia altezza, la cucina a vista e le camere.",
     paras: [
       "Render fotorealistici di una **villa a Nonantola**: all'esterno un volume prevalentemente a un piano, con copertura metallica a doppia graffatura dai toni ramati, porzioni rivestite in legno e grandi vetrate, circondato da un giardino con ulivi; la zona giorno a doppia altezza è segnalata dal volume più alto in copertura.",
       "All'interno la zona giorno si sviluppa a doppia altezza, aperta sulla cucina e sulla zona pranzo e affacciata sul giardino; la zona notte raccoglie più camere, dalla matrimoniale alla stanza nel sottotetto, con finiture chiare, pavimenti in rovere e arredi dai toni naturali.",
+      "Le **piante** della residenza in **via Pilastrello** (tavola 02, scala 1:100) mostrano un piano terra con due ambienti living, cucina e dispensa, **tre camere**, quattro bagni, lavanderia, autorimessa e **tre portici**; al piano primo uno **studio con terrazza**, nell'interrato due locali di sicurezza. La copertura è a padiglione, articolata sui diversi volumi.",
     ],
-    gallery: [...serie("progetti/villa-nonantola/esterno"), ...serie("progetti/villa-nonantola/render")],
+    gallery: [...serie("progetti/villa-nonantola/esterno"), ...serie("progetti/villa-nonantola/render"), ...serie("progetti/villa-nonantola/pianta")],
     servizi: ["rendering-architettonici-esterni-ed-interni", "architettura-dinterni"],
   },
   {

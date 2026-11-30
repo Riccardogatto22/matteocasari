@@ -3500,5 +3500,15 @@
   "id": "progetti/concorso-piazza-brunelleschi/vista-05",
   "file": "brun-vista-05.png",
   "alt": "Render del concorso per piazza Brunelleschi: la galleria tra le due piazze e i volumi di progetto."
+ },
+ {
+  "id": "progetti/villa-nonantola/pianta-01",
+  "file": "villa-nonantola-pianta-01.png",
+  "alt": "Villa a Nonantola, residenza in via Pilastrello: pianta del piano terra con zona giorno, camere, portici e punti di ripresa dei render interni."
+ },
+ {
+  "id": "progetti/villa-nonantola/pianta-02",
+  "file": "villa-nonantola-pianta-02.png",
+  "alt": "Villa a Nonantola, tavola 02: piante del piano terra, del piano primo, dell'interrato e delle coperture, scala 1:100."
  }
 ]
