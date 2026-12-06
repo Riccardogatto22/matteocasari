@@ -736,14 +736,20 @@ export const progetti: Progetto[] = [
     year: "2009–2011",
     categoria: "Concorsi",
     tipologia: "Concorso per la nuova manica accoglienza",
-    cover: "progetti/concorso-villa-della-regina/render-01",
+    cover: "progetti/concorso-villa-della-regina/vista-01",
     intro: "“Torino Green Terrace 297”: una nuova manica con tetto-giardino belvedere nel compendio seicentesco di Villa della Regina.",
     paras: [
       "Concorso internazionale di idee del Ministero per i Beni e le Attività Culturali per una **nuova manica** nel compendio storico seicentesco di **Villa della Regina**, ai piedi della collina torinese: servizi di accoglienza ai visitatori, un Centro di Documentazione e i locali di custodia, inseriti in modo armonico nel complesso tutelato.",
       "La proposta **“Torino Green Terrace 297”** nasce sul sito dell’antica citroniera: il fronte soleggiato si apre sul parterre all’italiana, la copertura diventa una **terrazza verde** a quota 297 m s.l.m., belvedere su Torino, e al posto della citroniera un **giardino verticale** reinterpreta il giardino formale. Percorsi in rampa accessibili a tutti; materiali Cor-ten, travertino e gres e comportamento bioclimatico passivo dell’edificio.",
-      "Progetto sviluppato in gruppo con l’Arch. Davide Calanca; concorso bandito nel 2009, esito 2011.",
+      "Progetto sviluppato in gruppo con l’Arch. Davide Calanca; concorso bandito nel 2009, esito 2011. Le immagini qui sotto vengono dalle **tre tavole A3** del concorso; la foto aerea, i ritratti storici e le fotografie di riferimento delle tavole, immagini di terzi, non sono riprodotti.",
     ],
-    gallery: serie("progetti/concorso-villa-della-regina/render"),
+    // Tavole del concorso (TAV 01-03): render e disegni ritagliati, escluse foto aerea e ritratti storici (immagini di terzi).
+    gallery: [],
+    gruppi: [
+      { titolo: "Il progetto nel compendio", testo: "Fotoinserimenti e viste esterne: la terrazza verde a quota 297, il giardino verticale, il nuovo edificio visto dalla villa, l’accesso e gli studi di illuminazione notturna.", ids: serie("progetti/concorso-villa-della-regina/vista") },
+      { titolo: "Gli interni", testo: "Reception, front office, bookshop, corridoio espositivo, bar-ristorante e giardino interno.", ids: [...serie("progetti/concorso-villa-della-regina/interno"), ...serie("progetti/concorso-villa-della-regina/render")] },
+      { titolo: "Piante, prospetti, sezioni e particolari", testo: "Piante del piano terra e della terrazza, prospetti, sezioni, schemi funzionali e bioclimatici e particolari costruttivi dalle tavole 2 e 3.", ids: serie("progetti/concorso-villa-della-regina/disegno") },
+    ],
     servizi: ["rendering-architettonici-esterni-ed-interni"],
   },
 ];
