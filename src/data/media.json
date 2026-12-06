@@ -2049,8 +2049,8 @@
   "avif": true
  },
  "progetti/concorso-villa-della-regina/disegno-01": {
-  "w": 3067,
-  "h": 418,
+  "w": 3092,
+  "h": 450,
   "widths": [
    480,
    800,
@@ -2060,180 +2060,180 @@
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: prospetto nord-ovest (sezione A-A) con il nuovo accesso alla villa.",
   "src": "villa-regina-disegno-01.png",
-  "lqip": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAwCdASoYAAMAPu1iqU2ppaOiMAgBMB2JZwAASjhbwGWiMr1QAAD+56P67pUq7CqxJ2yjqLE4SuPn1ibmU1ZRNIbQsl4AAAA=",
-  "color": "rgb(248,232,216)",
+  "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABwAwCdASoYAAMAPu1iqU2ppaOiMAgBMB2JZwAASoCEkWIwCgAA/uq3/pWB6tNOFFzOBNCtCPrE2Q92VpLKgEZZi2HkAAAA",
+  "color": "rgb(248,248,248)",
   "avif": true
  },
  "progetti/concorso-villa-della-regina/disegno-02": {
-  "w": 1975,
-  "h": 1876,
+  "w": 2087,
+  "h": 1988,
   "widths": [
    480,
    800,
    1200,
    1600,
-   1975
+   2000
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: pianta del piano terra.",
   "src": "villa-regina-disegno-02.png",
-  "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQBACdASoYABcAPu1kqU2ppaQiMAgBMB2JYwDLpCHHBN7bWzUkFHSV/Gdf8PdygAD+yEUJuTCyZyLbtPZNayyQvo+Udn0ouPAfuHcCH/W/BiCYrc6yuVQ2V9Tik3AdHykw549NwWAAAA==",
-  "color": "rgb(216,216,216)",
+  "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACwBACdASoYABcAPuVipE2pJaMiMAwBIByJZTxqIE1HZLLvnHolQhFcK8EXBB+AAP7u+dujAClHBO9C8VwdLVvbz66ywQ0bG9tlSRRoBvY2E3rdGUOxgGbSOwxwpARBGehPl2q6VLY7vIG8Ijz3Asn8YsyN7S4LT9iAAA==",
+  "color": "rgb(248,248,248)",
   "avif": true
  },
  "progetti/concorso-villa-della-regina/disegno-03": {
-  "w": 1972,
-  "h": 1876,
+  "w": 2084,
+  "h": 1988,
   "widths": [
    480,
    800,
    1200,
    1600,
-   1972
+   2000
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: pianta della terrazza.",
   "src": "villa-regina-disegno-03.png",
-  "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACQBACdASoYABcAPu1oqU+ppiOiKA1RMB2JZwDN/A9o88uhWiFANb9gFGDvRAAA/ueTreKjhulGblQOiT3Pm7CA0SI2gXl3nvrdcbLfOnF2GgiZhh/5zPa9KKfIuoL0AAA=",
+  "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACQBACdASoYABcAPu1oqk+ppaOiKA1RMB2JZwAALmmqYdvnsgM3IQSo5vZB0EAA/usWLsYjBRBglkcdhE+ngPc3jdXznxV+MNhPBZNE+2JYjG1R/3hL0r8rLVq8iuCsZE+v0TXVW16QAAAA",
   "color": "rgb(248,248,248)",
   "avif": true
  },
  "progetti/concorso-villa-della-regina/disegno-04": {
-  "w": 1513,
-  "h": 1129,
+  "w": 1577,
+  "h": 1195,
   "widths": [
    480,
    800,
    1200,
-   1513
+   1577
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: prospetti sud-ovest e nord-est.",
   "src": "villa-regina-disegno-04.png",
-  "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACwBACdASoYABIAPu1wsFKppiSiqAgBMB2JYwDG9A9n6eJlFA5NDe8vCwfchXIAAP7qvFcoe82I0d44ejqrYWRxWYK3shj45hfxqLk4Lg9pHs3JkD4NCc01Ska1qXp3/dbl14bn5+3a3X7pqJvMwrpisICdzRWcnizAAA==",
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBQCdASoYABIAPu1ur1KppiQiqAgBMB2JQBmLAez9Xv5PjsfiPK5tG7yIBWxhG6CAAP7tgnLNvRfT5eZzmEuEXRNDXRRCLYwEpgyaArfnh+UdnWv3oEXMMLHDIIouR9sR0Y+QY2iddALbob62S06fn6ocz+TCZIn0YySSGFAAAAAA",
   "color": "rgb(216,216,216)",
   "avif": true
  },
  "progetti/concorso-villa-della-regina/disegno-05": {
-  "w": 1858,
-  "h": 757,
+  "w": 1902,
+  "h": 787,
   "widths": [
    480,
    800,
    1200,
    1600,
-   1858
+   1902
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: sezioni bioclimatiche al solstizio d’inverno e d’estate.",
   "src": "villa-regina-disegno-05.png",
-  "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABwAwCdASoYAAoAPu1krU6ppaSiMAgBMB2JZQAAettis+1xmAAA/u+VdJvu+c6N7PIS+AHEnHaxSvYLISVbpFl6KVUwnp7m9FA87kowxuAt6m8D0nE+ogclPizfLQzDTFRKWxUw/t3cM0VHZ/DY+BpvZ5YogAAA",
+  "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAACwAwCdASoYAAoAPu1kqk2ppaQiMAgBMB2JZVefADcf/t1w7iAAAAD+77g7wEV+fSdytHc/ty7XKfbv2kIpAhyD4ZOJhl0ynOovJt+Mon7kwu5R3KTthDRGdr1RwCFRiomT65oL7d4P03g0eu+zyIrpcAA=",
   "color": "rgb(248,248,248)",
   "avif": true
  },
  "progetti/concorso-villa-della-regina/disegno-06": {
-  "w": 1284,
-  "h": 675,
+  "w": 1305,
+  "h": 702,
   "widths": [
    480,
    800,
    1200,
-   1284
+   1305
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: sezioni C-C (corpo di guardia) e B-B (reception).",
   "src": "villa-regina-disegno-06.png",
-  "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JZwDImCHUrxl9bX+RXsAA/uqEgvRa98pl0Xh7vjqDYiWAy3Lzu2FPmF/LE/AhHV0tej4S673lx2vjqFr1JRA5hE9wrhTPR4y3iqfjLS01yz1zsZcPRw8KPCvpgAAA",
+  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAwCdASoYAA0APu1iqk4ppaQiMAgBMB2JZwAAXAYU9aDDQvjp3lagAP7qhIL0W1eBknyh7YhfbPhsX3FGmqNN3uOBAHjqDw7FvHeLpXLpF9ptmWVXmWWc/DH/Aw0HdLRMd9M0yq9fMWFzhxHqczZwB74vfIQ4AAA=",
   "color": "rgb(248,232,232)",
   "avif": true
  },
  "progetti/concorso-villa-della-regina/disegno-07": {
-  "w": 1521,
-  "h": 330,
+  "w": 1553,
+  "h": 349,
   "widths": [
    480,
    800,
    1200,
-   1521
+   1553
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: linee guida essenziali e citazioni per il prospetto nord-ovest.",
   "src": "villa-regina-disegno-07.png",
-  "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAwCdASoYAAUAPu1qrU8ppiQiMAgBMB2JQAALfUrmw+Eu8cSRAAD+79IUt15M65TAXv8rsrA2PF0PIdpJA3Yew9ocA9wA",
+  "lqip": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAwCdASoYAAUAPu1orU6ppiSiMAgBMB2JQBhQBH2V4jmJ8OFEAAD+7+LGuEOonqHoJmHxwTs0TiStoQvPEdYF9yzYXXpNwAA=",
   "color": "rgb(248,248,248)",
   "avif": true
  },
  "progetti/concorso-villa-della-regina/disegno-08": {
-  "w": 816,
-  "h": 951,
+  "w": 837,
+  "h": 982,
   "widths": [
    480,
    800,
-   816
+   837
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: destinazioni d’uso e percorsi.",
   "src": "villa-regina-disegno-08.png",
-  "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAwBQCdASoYABwAPu1mq08ppaOiKA1RMB2JYwDKAYmcGdAZIFDL+QHLcwAtY0v9XSuwgAD+6sQc8ee+N108NyN1IUtdZBRvdhXFMacBl8tlCivkyuD61COG9crykTFlfd54KMp+EVu28H+YMlrRkCidIkIFy6Iy56wdFLOAjEHv/0q5Q62P58uK/PGC5rPdWtZXyT0kolOQLQ3raQKp2buVI469oE1AI9DOIdmAR9cDAUlnh4joiXHzDGXx1AAA",
+  "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAABwBQCdASoYABwAPu1qq08ppiOiMBgIATAdiWUAxPgYAXx/aiQikhu/PpJM048/Xrwa0EeGAP7rJdClTXxuukjKlVOywRSz67Fs8TbQRwKt1uz8yy0gsjhVBIAAz/f399LgiLaHibe3yKl39DnrIICFq/3wevEu+QO9Syv76PLTEM4GfSINKQHQ+DEPOuPYzlwDqOTCo5PnASTCLJ7GbKhnrYBj14vppaummA+N6GT6QSGKyUni+2b7QusnXQtgT70hPv5fomYAAA==",
   "color": "rgb(248,248,248)",
   "avif": true
  },
  "progetti/concorso-villa-della-regina/disegno-09": {
-  "w": 1284,
-  "h": 930,
+  "w": 1321,
+  "h": 974,
   "widths": [
    480,
    800,
    1200,
-   1284
+   1321
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: sezioni D-D (bookshop) ed E-E (giardino interno, bar-ristorante, esposizioni).",
   "src": "villa-regina-disegno-09.png",
-  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABQBACdASoYABEAPuFep02opSOiMAwBEBwJaQAAW+ignqz30VfV0EyFEyjgAP7qts+IqXFjcMfFFzR09IMiVjVi5t3cWIQZLgzAGQ9CyIqp+A8yjyb4FeELnyoS43T+bH5S9DXVP2qiHaKF+8hvXtNCxy8CAA==",
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwBACdASoYABIAPu1qqU8ppiOiMBgIATAdiWkAADF5zlJpdRsbJG0HlqBUcrrPVAAA/uq32nxv2J3u+ziUnc0xhd3D/y1vOndxbSDGgQ1yy0DNJHW87cRdPgVEWI+EUBwfDN7RbBqHNEv3b2BrIkgYmnzgQtM8yrS0Ug75RlGigAAA",
   "color": "rgb(216,216,216)",
   "avif": true
  },
  "progetti/concorso-villa-della-regina/disegno-10": {
-  "w": 1530,
-  "h": 936,
+  "w": 1577,
+  "h": 976,
   "widths": [
    480,
    800,
    1200,
-   1530
+   1577
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: sezioni G-G e H-H, il percorso di avvicinamento alla villa.",
   "src": "villa-regina-disegno-10.png",
-  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoYAA8APu1iqU2ppaOiMAgBMB2JZwAAVJgNhlh1FIZj5YAAAP7qfV5Hgkipr00mKAVreASeL+sdtUy1dzaVPzOiPK+KePoAwBcdkUyhx7ns8vXMvlnji3o62r2fkAvHtP2SJBHzQY8Pxo/hqGAAAA==",
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADwAwCdASoYAA8APu1iqU2ppaOiMAgBMB2JZwAAUqU3Xa/1cQoKykeAAP7tUzFWVIPcfapVYN8nyhPVc7bDnqFR+1ZWCKbej1/A1F+LF0eqvBcMt7O1q+psAnznEQpm0I42oerVotlLXzS8WFC/gWCo2WzH7l8ezH2zZuRtNgAAAA==",
   "color": "rgb(216,216,216)",
   "avif": true
  },
  "progetti/concorso-villa-della-regina/disegno-11": {
-  "w": 1530,
-  "h": 339,
+  "w": 1542,
+  "h": 342,
   "widths": [
    480,
    800,
    1200,
-   1530
+   1542
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: schema del corridoio espositivo.",
   "src": "villa-regina-disegno-11.png",
-  "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACQAwCdASoYAAUAPu1qrU8ppiQiMAgBMB2JaQAAUqr02vO9xi6AAP7qpsw00w73G94cD/1l9cBdOeGPdsrRSs/XtQSIAAAA",
+  "lqip": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACQAwCdASoYAAUAPu1iqU2ppaOiMAgBMB2JaQAAUqr02vO7N4EwAP7tbyy+s/W72/Ya4PffihSNemM7FOwmnVlhtS81J+YAAAA=",
   "color": "rgb(248,248,248)",
   "avif": true
  },
  "progetti/concorso-villa-della-regina/disegno-12": {
-  "w": 1509,
-  "h": 288,
+  "w": 1537,
+  "h": 306,
   "widths": [
    480,
    800,
    1200,
-   1509
+   1537
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: il comportamento passivo dell’edificio.",
   "src": "villa-regina-disegno-12.png",
-  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoYAAUAPu1orU2ppqSiMAgBMB2JYgCdACK5sjBYpD5ZAQAA/mfSAE4pg37yQE5yLJ7idSRFZg7A/EzA6Fis4LvpumJKz9ZM1Y/zrXEIl1iRYbZZYx4HTXFbJnjEAAAA",
+  "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABwAwCdASoYAAUAPu1qrU8ppiQiMAgBMB2JQBOgAr2gy4kofAAA/mfSEV0RhUOooKyh8lkrmMVH5pightB+JmCFkendlCpeXSSr8wnT9V8GYtVZqDrExmz/J0i8+4XPZ45uAA==",
   "color": "rgb(248,248,248)",
   "avif": true
  },
  "progetti/concorso-villa-della-regina/disegno-13": {
-  "w": 3219,
-  "h": 612,
+  "w": 3205,
+  "h": 595,
   "widths": [
    480,
    800,
@@ -2243,35 +2243,35 @@
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: particolari costruttivi.",
   "src": "villa-regina-disegno-13.png",
-  "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAwCdASoYAAUAPu1iqU2ppaQiMAgBMB2JaQAAYfztHSYfaRFwQAD+4dwB7EaxLEvo//PF+nFRCp5rgtqz9Z+6O6kiIDA8mxL98lK/QAA=",
+  "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACQAwCdASoYAAQAPu1kqk4ppaQiMAgBMB2JZwAAYcwYJ7+70wCgAP7h6VFZQ24IiBQ2OYSafARQlV3+cJq4RiSobhZUfg55gcAAAA==",
   "color": "rgb(248,248,248)",
   "avif": true
  },
  "progetti/concorso-villa-della-regina/disegno-14": {
-  "w": 1635,
-  "h": 846,
+  "w": 1676,
+  "h": 867,
   "widths": [
    480,
    800,
    1200,
    1600,
-   1635
+   1676
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: sezione di dettaglio della terrazza e del giardino verticale.",
   "src": "villa-regina-disegno-14.png",
-  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACQAwCdASoYAAwAPu1iqk2ppaQiMAgBMB2JZwAAUVArOcCCUsBAAP7t3qOtmvtLGqaFP1fRsHh4uffNOUHefXmH6vG9nWsBYCYY5n0fXZ3fMxzADoFmJr4daoBytsNoOr2mkgAA",
+  "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQAwCdASoYAAwAPu1krU6ppaSiMAgBMB2JZwAAXlvJ7NDUnaIUngAA/vA+1eqwW5a+vhcBdjba9DlvlOPaotBJ0IUn441uwj7T1iPaqqjwuuP/BlJ1nN9Py+JZvMIQp4dICAQAAAA=",
   "color": "rgb(248,248,248)",
   "avif": true
  },
  "progetti/concorso-villa-della-regina/disegno-15": {
-  "w": 405,
-  "h": 777,
+  "w": 437,
+  "h": 736,
   "widths": [
-   405
+   437
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: individuazione dei punti di presa dei render.",
   "src": "villa-regina-disegno-15.png",
-  "lqip": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAADQBQCdASoYAC4APu1qrFAppiQisBVYATAdiWIAzId1uEAFm1aS/5bhhFrT1pZnyfllJ26srWwAAP7tcmuJZWBWZt3PCaec6yPalObphmIKLRJ92tf9HnMGmwpkxld+N6/LNpXwxGJMYd4REGNvF9NocvpDBZ8AnPhI5dsvUQ/pAP+AIZvjCPSpog3ABSOItpneCEhXDywPGYQQHRUzQE8nsaEHbcvjjtHF5BESFX/9WIL8esueIAAA",
+  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAABwBQCdASoYACgAPu1oqk6ppiOiMBqoATAdiWIAzuwWZ17DjT8feeLtgFbACmNPyZHtZm+QAP7rFk2woCtmn+rZJp2jfZ8FIjwmyh0dGUsyCbEgPMoSmFeBUtDiQmuTvf4y0i3uLQFeoXgaCvdL5kX2bZgOgu5Hhn7WLskCLLTyimntgEjd9qFcfNEWNiYPLI8kIXXUzc00hqo4SYm5Hlhqd4x7hsLBe0ruClYMQ5wc/JAAAAA=",
   "color": "rgb(248,248,248)",
   "avif": true
  },
@@ -2461,16 +2461,16 @@
   "avif": true
  },
  "progetti/concorso-villa-della-regina/vista-06": {
-  "w": 922,
+  "w": 892,
   "h": 688,
   "widths": [
    480,
    800,
-   922
+   892
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: i due accessi alla struttura.",
   "src": "villa-regina-vista-06.png",
-  "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAwBQCdASoYABIAPu1qrFEppaQiqAqpMB2JaQAD5yELAfZ14UIML5DuNoe3HAehv4cqAAD+0rMo2lFJ3MIT2hevB3K7s+g+5E176Yh62TkDTW5fVmoUX5/Ci5JaW+a/wUJs7PVCHK7QsFhd1b2C8FLusKXeFkukG2Shc6VEqg9GaxaE/H8kP1ciq/xOai2zan2Yz8EoWmhz2P7sAY0suY9df83rWPzM5KcM1kqLkhfdvSmvVFtbvRdAiA5oAAAA",
+  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAACwBACdASoYABMAPu1urlIppiQiqAgBMB2JaQAD5YkGbNeFi2xOWCQzQfaLCNhYAP7tI9kl9X3eiqkjkPW8t+xBbY2B0N82inJZxu8Bu8XFVZrL6DLaLJtvj7985SzwAngf82WrFbsjkLBUYnj/1fs4dceHpyKnSQ/4YVWdtHPIQ0f0/plZdEygNUJfzgy6QW8q1G2/VouBZV4vIgUE1GDxfINX4iut2XTfsXSpEjByXWAs/uEPHSsYYkiFPqogQEGvAAAA",
   "color": "rgb(248,248,248)",
   "avif": true
  },
@@ -2489,27 +2489,27 @@
  },
  "progetti/concorso-villa-della-regina/vista-08": {
   "w": 607,
-  "h": 553,
+  "h": 548,
   "widths": [
    480,
    607
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: il giardino verticale sulla terrazza.",
   "src": "villa-regina-vista-08.png",
-  "lqip": "data:image/webp;base64,UklGRhwBAABXRUJQVlA4IBABAADQBQCdASoYABYAPu1srlIppaQiqAgBMB2JYgC3vagSAQQRaFxU0mtEYrHEbPEgILk45ofPyK4AAP7VuSg4kblzH0TvcClaTkSimQgAg/iKnWf7+kuwcAZjQ0ao1X2gPl8HlUnIoEG2QwMUpJGjvqVTHB75RlvXn5ZuUnAigse+tvgnaJP40sZ2MxPNV/vIxZU8YY6KrlkWveEAp0lhQBWeW+MHzQuzCDghCGl10a412HBcQd8ezWl1ueuwN4DtXYmI0h4TyV/MdG1fSAtn7KjqsYMcIGn7PMzFuA+F+TBGAi2BIcp9aLSy6iDrjQ9eXB3nX1cxd/sIaaXJts7BX/FEpMHb/jDW0u817hxUBnpAAA==",
+  "lqip": "data:image/webp;base64,UklGRgoBAABXRUJQVlA4IP4AAADQBQCdASoYABYAPu1qqFAppiOiqA1RMB2JZADDVFzgwAwUFcNHObQc4WLWZKRvXOGOSWa+pLjgAP7VuSgKzz46XsLV0jzYNwxiArT6Gv8yXnIMIPTPUG1HeQOEDQ1Df0uNnWUtYgsTc+dCWoqEE+D1NZWvEZ40PuZcXORAy76JwEFUUg/lsmKle64vrYT/ls5jxpU3MoVO0UMXBjVFxqj+m1k/zAksW8fEwT4goYl2GSe09i2yGA5G9qGtt68fB6SWBJG7kgS2D48a7UwjnlptaWQ4ibpg9tbMx2eg4tr2Ta/daPhJhKGAaaxQWvTRBcZqO1raqeDpBYVOCigAAA==",
   "color": "rgb(8,8,8)",
   "avif": true
  },
  "progetti/concorso-villa-della-regina/vista-09": {
-  "w": 720,
-  "h": 570,
+  "w": 733,
+  "h": 574,
   "widths": [
    480,
-   720
+   733
   ],
   "alt": "Concorso per Villa della Regina, “Torino Green Terrace 297”: studi dell’illuminazione notturna dell’edificio.",
   "src": "villa-regina-vista-09.png",
-  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAABwBACdASoYABMAPu1oqk+ppiOiKA1RMB2JZQAAKPKtQThPGNtQtoBPn+yEAAD+8D88NNim/Cm12cZb3OE986mJVDW6JwEE7JQFiRWTecllMJ6HeU581l7S8tHCj6BhUr73bFW8QiCKQncD2N7SDlg9WUtdT4n307rTWTbCBEFSlydHthgzd99koCWEoaaCHK0OnbhX/sjq1u68DWDclMa/BEmKoQMbhqklo1vBA9QtijnHAAA=",
+  "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACwBACdASoYABMAPu1mqk8ppaOiKA1RMB2JZQAD5PjovD5Z8F8A9dY4v2qVJgSAAP7yMzBMn5sf+NzLw76n/Y6zBov3Y+9lpjaYLdpgGtrR05mEZYKcxcQ5KbTJLRNA4Q2M12aP5pWTz7w0yR7hgsvM3sgYNDPpsk8CFsi2XCHhsio+zHBe45M86vF6h9mCLZ7Lcj2ID2xOqWfjooKMu1ptXHRKOlpv+bxADl2LJtBQAA==",
   "color": "rgb(248,248,248)",
   "avif": true
  },
